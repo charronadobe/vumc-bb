@@ -1,250 +1,280 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
-    <channel>
+<channel>
                     <title>Medical Xpress - latest medical and health news stories</title>
             <link>https://medicalxpress.com/</link>
-            <language>en-us</language>
+            <language>en-us</language> 
             <description>Medical Xpress internet news portal provides the latest news on science including: Physics, Nanotechnology, Life Sciences, Space Science, Earth Science, Environment, Health and Medicine.</description>
 
                             <item>
-                    <title>Using only body shape, AI model predicts disease risk</title>
-                    <description>A newly developed AI model can estimate an individual&#039;s visceral fat and risk for heart failure, kidney disease, high blood pressure and other health conditions using only measurements from the 3D surface shape of the abdomen. The model was introduced at the annual meeting of the Radiological Society of North America (RSNA).</description>
-                    <link>https://medicalxpress.com/news/2026-11-body-ai-disease.html</link>
-                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Mon, 30 Nov 2026 05:00:13 EST</pubDate>
-                    <guid isPermaLink="false">news714978927</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/using-only-body-shape.jpg" width="90" height="90" />
+                    <title>Fighting back against Japanese cedar pollinosis: Q&amp;A on sublingual immunotherapy</title>
+                    <description>In the spring of 2023, the Ministry of Environment reported an extremely high forecast for pollen scattering in the Northern, Eastern, and Central parts of Japan. Below, Dr. Tomohisa Iinuma from the Department of Otorhinolaryngology, Head and Neck Surgery at the Chiba University Hospital speaks about Sublingual Immunotherapy as a potential treatment for improvement.</description>
+                    <link>https://medicalxpress.com/news/2026-11-japanese-cedar-pollinosis-qa-sublingual.html</link>
+                    <category></category>
+                    <pubDate>Mon, 30 Nov 2026 21:00:04 EST</pubDate>
+                    <guid isPermaLink="false">news715253421</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/fighting-back-against.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>&#039;Pregnancy brain&#039; effects may continue 2 years after delivery</title>
-                    <description>Pregnancy can reroute the way fluid flows around the brain, and changes to the brain&#039;s &quot;waste clearance&quot; system can last long after the baby is born. Results from a new study, presented at the annual meeting of the Radiological Society of North America (RSNA), reveal the first MRI maps of these changes.</description>
-                    <link>https://medicalxpress.com/news/2026-11-pregnancy-brain-effects-years-delivery.html</link>
-                    <category>Pregnancy</category>                    <pubDate>Mon, 30 Nov 2026 05:00:11 EST</pubDate>
-                    <guid isPermaLink="false">news714978686</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/pregnancy-brain-effect.jpg" width="90" height="90" />
+                    <title>How space medicine research could drive disability inclusion</title>
+                    <description>TMU researcher Dr. Farhan Asrar explores how innovations developed for space could inform new approaches to accessibility and rehabilitation ahead of the International Day of Persons with Disabilities on Dec. 3.</description>
+                    <link>https://medicalxpress.com/news/2026-11-space-medicine-disability-inclusion.html</link>
+                    <category></category>
+                    <pubDate>Mon, 30 Nov 2026 20:20:05 EST</pubDate>
+                    <guid isPermaLink="false">news715254190</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2025/disable.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Personality disorder diagnoses soar fivefold</title>
-                    <description>Personality disorder diagnoses recorded by general practitioners in England have risen fivefold, according to a study by researchers at The University of Manchester that also found stark differences between men and women. The recorded diagnoses increased between 2007 and 2021, before falling slightly after 2021. Women were much more likely than men to be diagnosed, while rates were also higher among young adults, people from mixed or multiple ethnic backgrounds and those living in poorer areas.</description>
-                    <link>https://medicalxpress.com/news/2026-11-personality-disorder-soar-fivefold.html</link>
-                    <category>Psychology &amp; Mental health</category>                    <pubDate>Mon, 30 Nov 2026 05:00:08 EST</pubDate>
-                    <guid isPermaLink="false">news714998663</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2025/borderline-personality.jpg" width="90" height="90" />
+                    <title>US-born Black and Hispanic adults face higher overdose mortality than foreign-born adults in Florida</title>
+                    <description>When we discuss the drug overdose crisis in the United States, we often describe disparities using broad racial and ethnic categories. But what if these categories conceal some of the most striking differences in overdose mortality?</description>
+                    <link>https://medicalxpress.com/news/2026-11-born-black-hispanic-adults-higher.html</link>
+                    <category></category>
+                    <pubDate>Mon, 30 Nov 2026 19:20:05 EST</pubDate>
+                    <guid isPermaLink="false">news715252243</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/us-born-black-and-hisp.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Boosting cellular energy may help restore protein production in aging sensory neurons</title>
-                    <description>Have you ever felt the pain of a stubbed toe? To carry such signals from the foot to the brain, our bodies contain specialized neurons, some of which can stretch over a meter (3.3 feet) in length. While electrical signals travel along these cells at a breakneck pace, molecular transport—whereby important cellular components such as proteins, vesicles or mitochondria are moved throughout the cell—occurs much more slowly. Therefore, to maintain cell function, neurons rely on a process called axonal translation, in which proteins are locally synthesized within the cell&#039;s axon, reducing the distance that some of these large molecules must move.</description>
-                    <link>https://medicalxpress.com/news/2026-11-boosting-cellular-energy-protein-production.html</link>
-                    <category>Healthy aging</category>                    <pubDate>Mon, 30 Nov 2026 05:00:06 EST</pubDate>
-                    <guid isPermaLink="false">news715008721</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/alleviating-aging-effe.jpg" width="90" height="90" />
+                    <title>Night shifts not associated with breast cancer risk in Dutch nurses</title>
+                    <description>A large Dutch study involving more than 55,000 female nurses found no link between working night shifts and their risk of breast cancer. Researchers from the Netherlands Cancer Institute and Utrecht University found no overall association after a follow-up of 13 years. They publish their findings in the Journal of the National Cancer Institute, providing important evidence for a research question that has long been plagued by conflicting results.</description>
+                    <link>https://medicalxpress.com/news/2026-11-night-shifts-breast-cancer-dutch.html</link>
+                    <category></category>
+                    <pubDate>Mon, 30 Nov 2026 18:20:04 EST</pubDate>
+                    <guid isPermaLink="false">news715254172</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/night-shifts-not-assoc.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Unpredictable access to tap water affects child health far more than previously thought, new study shows</title>
-                    <description>Intermittent but predictable tap water supply in homes may protect pediatric public health just as well as continuous 24/7 service, challenging longstanding assumptions about water access in urban developing countries. When intermittent tap water didn&#039;t arrive as scheduled, children were 47% more likely to experience diarrhea, according to the new study published in Nature Water, led by engineers at the University of Massachusetts Amherst.</description>
-                    <link>https://medicalxpress.com/news/2026-11-unpredictable-access-affects-child-health.html</link>
-                    <category>Children&#039;s health</category>                    <pubDate>Mon, 30 Nov 2026 05:00:03 EST</pubDate>
-                    <guid isPermaLink="false">news715007900</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2024/tap-water-1.jpg" width="90" height="90" />
+                    <title>The warning signs of work burnout and how to start the conversation</title>
+                    <description>Burnout: It&#039;s a common enough concept, but how do you know if you&#039;re experiencing it at work and at home? If you are, you&#039;re not alone.</description>
+                    <link>https://medicalxpress.com/news/2026-11-burnout-conversation.html</link>
+                    <category></category>
+                    <pubDate>Mon, 30 Nov 2026 18:00:06 EST</pubDate>
+                    <guid isPermaLink="false">news715276476</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2025/burnout.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Post-COVID depression, anxiety linked to higher white matter volume</title>
-                    <description>People who experience lasting neurological symptoms after having COVID-19 may show subtle brain changes linked to thinking skills and mental health, according to new research being presented today at the annual meeting of the Radiological Society of North America (RSNA).</description>
-                    <link>https://medicalxpress.com/news/2026-11-covid-depression-anxiety-linked-higher.html</link>
-                    <category>Psychology &amp; Mental health</category>                    <pubDate>Mon, 30 Nov 2026 05:00:01 EST</pubDate>
-                    <guid isPermaLink="false">news714977180</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/post-covid-depression.jpg" width="90" height="90" />
+                    <title>AI can predict a patient&#039;s risk of death simply by looking at a photograph</title>
+                    <description>A single photograph of a patient&#039;s face can contain surprisingly accurate information about their health. In fact, it may reveal enough to predict their risk of death and when they are likely to die.</description>
+                    <link>https://medicalxpress.com/news/2026-11-ai-patient-death-simply.html</link>
+                    <category></category>
+                    <pubDate>Mon, 30 Nov 2026 17:40:11 EST</pubDate>
+                    <guid isPermaLink="false">news715279261</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/ai-can-predict-a-patie.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Ebola deaths in DR Congo top 6,000: Health authorities</title>
-                    <description>Ebola has killed more than 6,000 people in the Democratic Republic of Congo since the country&#039;s worst-ever outbreak was declared just over six months ago, according to official data AFP reviewed Sunday.</description>
-                    <link>https://medicalxpress.com/news/2026-11-ebola-deaths-dr-congo-health.html</link>
-                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Mon, 30 Nov 2026 04:34:48 EST</pubDate>
-                    <guid isPermaLink="false">news715235653</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/ebola-1.jpg" width="90" height="90" />
+                    <title>Fewer newborns are getting the hepatitis B shot at birth, leaving some babies at risk</title>
+                    <description>The share of U.S. newborns getting a hepatitis B shot at birth has dropped sharply over a few years, falling from about 80% to under 66%.</description>
+                    <link>https://medicalxpress.com/news/2026-11-newborns-hepatitis-shot-birth-babies.html</link>
+                    <category></category>
+                    <pubDate>Mon, 30 Nov 2026 17:40:06 EST</pubDate>
+                    <guid isPermaLink="false">news715276305</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2023/newborn.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Tonsil surgery reduces pain, symptoms more effectively than conservative management</title>
-                    <description>For people with chronic or recurrent tonsillitis, partial or full surgery can alleviate symptoms compared with treatment using pain relievers, mouth rinses and other nonsurgical approaches, according to a Finnish study in CMAJ (Canadian Medical Association Journal) .</description>
-                    <link>https://medicalxpress.com/news/2026-11-tonsil-surgery-pain-symptoms-effectively.html</link>
-                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Mon, 30 Nov 2026 00:10:01 EST</pubDate>
-                    <guid isPermaLink="false">news714978274</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2024/tonsils-1.jpg" width="90" height="90" />
+                    <title>Number of missing or replaced teeth tied to chronic kidney disease risk</title>
+                    <description>There is a significant dose-response relationship between the number of missing or replaced teeth and chronic kidney disease (CKD) risk, according to a study recently published in BMC Oral Health.</description>
+                    <link>https://medicalxpress.com/news/2026-11-teeth-chronic-kidney-disease.html</link>
+                    <category></category>
+                    <pubDate>Mon, 30 Nov 2026 17:20:06 EST</pubDate>
+                    <guid isPermaLink="false">news715276804</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2024/teeth.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Thousands of training trials reveal how motor skills improve beyond initial gains</title>
-                    <description>Learning to move in unfamiliar conditions, for instance while using a new tool or after a physical injury, often involves a trial-and-error process. This learning can be done via sensorimotor adaptation, which entails adjusting movements based on information gathered via the senses.</description>
-                    <link>https://medicalxpress.com/news/2026-11-thousands-trials-reveal-motor-skills.html</link>
-                                        <pubDate>Sun, 29 Nov 2026 08:00:04 EST</pubDate>
-                    <guid isPermaLink="false">news715010655</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/motor-skills-improve-w.jpg" width="90" height="90" />
+                    <title>Drug duo clears aging cells and cuts liver tumor rates in preclinical models</title>
+                    <description>Worldwide, liver cancer is the third-leading cause of cancer death, claiming more than 730,000 lives each year. Because the disease is frequently diagnosed at an advanced stage when treatment options are limited, identifying ways to prevent it in high-risk aging adults is a major public health priority. To investigate this, a research team from the University of Minnesota focused on senescent cells, which are aging cells that can no longer divide to create healthy new tissue but continue to linger in the body rather than dying off.</description>
+                    <link>https://medicalxpress.com/news/2026-11-drug-duo-aging-cells-liver.html</link>
+                    <category></category>
+                    <pubDate>Mon, 30 Nov 2026 17:20:04 EST</pubDate>
+                    <guid isPermaLink="false">news715276201</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/new-university-of-minn.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Why a common cold can trigger an asthma flare: A single protein may fuel two kinds of inflammation</title>
-                    <description>A common cold can quickly trigger an asthma episode, with respiratory viruses such as rhinovirus being among the most common culprits. During these viral flare-ups, levels of G-CSF (granulocyte colony-stimulating factor) rise in the body. This growth factor protein regulates the production, release and survival of neutrophils, a type of white blood cell that helps fight infections. A recent study investigated how the single protein G-CSF acts as a master driver of severe lung inflammation during viral asthma flare-ups and whether blocking it could lead to a powerful new treatment.</description>
-                    <link>https://medicalxpress.com/news/2026-11-common-cold-trigger-asthma-flare.html</link>
-                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Sat, 28 Nov 2026 13:40:01 EST</pubDate>
-                    <guid isPermaLink="false">news715002885</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/new-study-reveals-the.jpg" width="90" height="90" />
+                    <title>Live imaging reveals how skin cells seal the gap over the developing spinal cord</title>
+                    <description>Researchers at UCL have used live imaging to watch, for the first time, how cells coordinate the final stages of spinal cord closure in mice, revealing a key mechanism that helps prevent spina bifida. The study, published in PLOS Biology, shows how cells that will form the skin meet at the midline as the spinal neural tube closes. This process of neural tube closure starts in the third week of gestation in humans and in the second week in mouse embryos.</description>
+                    <link>https://medicalxpress.com/news/2026-11-imaging-reveals-skin-cells-gap.html</link>
+                    <category></category>
+                    <pubDate>Mon, 30 Nov 2026 17:00:06 EST</pubDate>
+                    <guid isPermaLink="false">news715276161</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/world-first-images-sho.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>The hippocampus helps people infer new relationships from familiar patterns, experiments suggest</title>
-                    <description>When trying to understand a new situation or scenario, humans usually try to work out connections between the different elements involved. If they recognize a familiar pattern, they can use mental connections established from past experiences to guide their interpretation and decisions.</description>
-                    <link>https://medicalxpress.com/news/2026-11-hippocampus-people-infer-relationships-familiar.html</link>
-                    <category>Psychology &amp; Mental health</category>                    <pubDate>Sat, 28 Nov 2026 10:00:01 EST</pubDate>
-                    <guid isPermaLink="false">news714828918</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/the-hippocampus-helps.jpg" width="90" height="90" />
+                    <title>Alcohol use has complex associations with mortality</title>
+                    <description>A prospective cohort study found that long-term, moderate alcohol consumption was associated with a lower risk of all-cause and cardiovascular mortality compared with low alcohol consumption. However, people who never drank alcohol had the lowest risk of all-cause, cardiovascular and cancer mortality. Heavy drinking was associated with a substantially increased risk of death from liver disease.</description>
+                    <link>https://medicalxpress.com/news/2026-11-alcohol-complex-associations-mortality.html</link>
+                    <category></category>
+                    <pubDate>Mon, 30 Nov 2026 17:00:02 EST</pubDate>
+                    <guid isPermaLink="false">news715235992</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2025/beer.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>The sleepy sickness in Vilhelmina—100-year-old mystery investigated</title>
-                    <description>Researchers at CEDAR have studied and perhaps found an important piece in understanding one of the biggest medicinal mysteries of our time: the Sleepy Sickness that swept over Europe in the early 1900´s. During the 1920&#039;s, Sweden was one of the hardest-hit countries in the world, with the highest number of reported cases in Västerbotten, and especially the inland community of Vilhelmina.</description>
-                    <link>https://medicalxpress.com/news/2026-11-sleepy-sickness-vilhelmina-year-mystery.html</link>
-                                        <pubDate>Fri, 27 Nov 2026 22:40:02 EST</pubDate>
-                    <guid isPermaLink="false">news714997238</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/the-sleepy-sickness-in.jpg" width="90" height="90" />
+                    <title>Global lung cancer trial shows potential path to reduce recurrence after surgery</title>
+                    <description>Promising results from a global clinical trial co-led by Trinity College Dublin professor Patrick Forde show a potential new path to reducing cancer recurrence in lung cancer patients after surgery.</description>
+                    <link>https://medicalxpress.com/news/2026-11-global-lung-cancer-trial-potential.html</link>
+                    <category></category>
+                    <pubDate>Mon, 30 Nov 2026 16:40:17 EST</pubDate>
+                    <guid isPermaLink="false">news715276082</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/clinical-trial-shows-p.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Board game brings oral health inequalities research to life</title>
-                    <description>A new board game developed by University of Liverpool researchers is creating opportunities for students, health professionals and other stakeholders to explore the social factors that influence oral health and access to dental care.</description>
-                    <link>https://medicalxpress.com/news/2026-11-board-game-oral-health-inequalities.html</link>
-                                        <pubDate>Fri, 27 Nov 2026 20:20:01 EST</pubDate>
-                    <guid isPermaLink="false">news714997253</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/boardgame-brings-oral.jpg" width="90" height="90" />
+                    <title>Reliable electricity reduces deaths in health facilities: Study shows how much is enough to save lives</title>
+                    <description>Electricity is central to almost everything a modern health facility does. It keeps the lights on, powers refrigeration so vaccines stay cold and is needed for sterilization, diagnostic equipment and other essential services.</description>
+                    <link>https://medicalxpress.com/news/2026-11-reliable-electricity-deaths-health-facilities.html</link>
+                    <category></category>
+                    <pubDate>Mon, 30 Nov 2026 16:40:01 EST</pubDate>
+                    <guid isPermaLink="false">news715270583</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/small-rural-operating.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>New analysis: Swedish aid for access to contraception saves women&#039;s lives</title>
-                    <description>Swedish aid for modern contraceptives is estimated to have prevented 1.3 million unintended pregnancies and about 1,500 maternal deaths in low- and middle-income countries in 2024, according to a new analysis from Karolinska Institutet, the ONE Campaign and the Guttmacher Institute.</description>
-                    <link>https://medicalxpress.com/news/2026-11-analysis-swedish-aid-access-contraception.html</link>
-                    <category>Reproductive health</category>                    <pubDate>Fri, 27 Nov 2026 18:20:06 EST</pubDate>
-                    <guid isPermaLink="false">news714997359</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2022/contraceptive-1.jpg" width="90" height="90" />
+                    <title>New X-ray tech points to clearer medical scans</title>
+                    <description>RMIT University researchers and collaborators have developed a prototype X-ray detector about the size of a postage stamp that could help make future medical scans more accurate and reliable.</description>
+                    <link>https://medicalxpress.com/news/2026-11-ray-tech-clearer-medical-scans.html</link>
+                    <category></category>
+                    <pubDate>Mon, 30 Nov 2026 16:20:10 EST</pubDate>
+                    <guid isPermaLink="false">news715274821</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/new-x-ray-tech-points.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Cancer can evade immune attack by disrupting the teamwork of immune cells</title>
-                    <description>The immune system&#039;s attack on cancer depends on more than cells capable of killing tumors. It also requires a coordinated effort in which some immune cells recognize danger, rally reinforcements and help train other components in a vast disease-fighting network.</description>
-                    <link>https://medicalxpress.com/news/2026-11-cancer-evade-immune-disrupting-teamwork.html</link>
-                                        <pubDate>Fri, 27 Nov 2026 15:50:02 EST</pubDate>
-                    <guid isPermaLink="false">news714995304</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/cancer-can-evade-immun.jpg" width="90" height="90" />
+                    <title>Spanish-language vaccine misinformation on TikTok reveals gaps in automated moderation</title>
+                    <description>Research from Universidad Carlos III de Madrid (UC3M) analyzing Spanish-language anti-vaccine videos on TikTok reveals the strategies content creators use to evade the platform&#039;s moderation systems through &quot;linguistic evasion&quot; techniques, such as using coded words. The study also identifies other tactics that facilitate the spread of these messages, including false scientific references and conspiracy theories. Understanding how these elements combine can help design more effective responses to health misinformation.</description>
+                    <link>https://medicalxpress.com/news/2026-11-spanish-language-vaccine-misinformation-tiktok.html</link>
+                    <category></category>
+                    <pubDate>Mon, 30 Nov 2026 16:20:01 EST</pubDate>
+                    <guid isPermaLink="false">news715270556</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/tiktok.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Artificial protein activates faulty insulin receptors and lowers blood sugar in mice</title>
-                    <description>The body relies on a finely tuned network of receptors that unlock their docking sites in response to specific chemical signals. In some genetic diseases, however, mutations can leave these receptors unable to do their job. A recent study published in Science Translational Medicine has offered a way around this problem with an artificial protein designed to activate one such mutated receptor.</description>
-                    <link>https://medicalxpress.com/news/2026-11-artificial-protein-faulty-insulin-receptors.html</link>
-                                        <pubDate>Fri, 27 Nov 2026 14:00:12 EST</pubDate>
-                    <guid isPermaLink="false">news715000967</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/artificial-protein-des.jpg" width="90" height="90" />
+                    <title>AI uses routine tumor slides to predict who may benefit from ovarian cancer drugs</title>
+                    <description>Artificial intelligence could soon help doctors determine which ovarian cancer treatments are most likely to work for an individual patient, using information hidden in routine tumor samples.</description>
+                    <link>https://medicalxpress.com/news/2026-11-ai-routine-tumor-benefit-ovarian.html</link>
+                    <category></category>
+                    <pubDate>Mon, 30 Nov 2026 16:00:15 EST</pubDate>
+                    <guid isPermaLink="false">news715274581</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/ai-predicts-ovarian-ca.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>mRNA Ebola vaccine trial starts in Uganda: Institute</title>
-                    <description>Trials of an experimental Ebola vaccine aimed at the strain behind the current outbreak in the Democratic Republic of Congo have begun in neighboring Uganda, its virus research institute said Friday.</description>
-                    <link>https://medicalxpress.com/news/2026-11-mrna-ebola-vaccine-trial-uganda.html</link>
-                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Fri, 27 Nov 2026 13:25:44 EST</pubDate>
-                    <guid isPermaLink="false">news715008312</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/ebola-2.jpg" width="90" height="90" />
+                    <title>How molecules from people with type 2 diabetes change how genes behave in prostate cancer cells</title>
+                    <description>More than 120 million Americans have diabetes or prediabetes, and nearly one in eight men will be diagnosed with prostate cancer during their lifetime. Although clinical data clearly show that type 2 diabetes speeds up the development and spread of prostate cancer and reduces its responsiveness to treatment, scientists do not yet fully understand why or how this happens at the cellular level.</description>
+                    <link>https://medicalxpress.com/news/2026-11-molecules-people-diabetes-genes-prostate.html</link>
+                    <category></category>
+                    <pubDate>Mon, 30 Nov 2026 16:00:04 EST</pubDate>
+                    <guid isPermaLink="false">news715270412</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-identify-h-3.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>In a first, ultrasound maps blood flow through an entire human kidney in 3D</title>
-                    <description>For the first time, a research team at the Inserm Institute of Physics for Medicine (Inserm/ESPCI Paris-PSL/CNRS) in Paris has succeeded in visualizing the entire vascular network and blood flow in a human kidney. This breakthrough opens up promising clinical prospects: improving our understanding and diagnosis of kidney diseases linked to vascular defects. To achieve this, the researchers used a new ultrasound technique developed in their laboratory and previously tested in animals, which could eventually be extended to other organs. The results are published in The Lancet Medical Imaging &amp; Theranostics.</description>
-                    <link>https://medicalxpress.com/news/2026-11-ultrasound-blood-entire-human-kidney.html</link>
-                                        <pubDate>Fri, 27 Nov 2026 13:20:08 EST</pubDate>
-                    <guid isPermaLink="false">news715007851</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/kidney-as-youve-never.jpg" width="90" height="90" />
+                    <title>Nearly one in three US adults struggle to interpret a simple cancer risk question</title>
+                    <description>Imagine that your doctor tells you that your chance of developing cancer is 1 in 100. Another person is told that their chance is 1 in 1,000. Who has the greater risk? Although this question may seem straightforward, my recent research suggests that interpreting numerical information about cancer risk is not easy for a substantial proportion of U.S. adults.</description>
+                    <link>https://medicalxpress.com/news/2026-11-adults-struggle-simple-cancer.html</link>
+                    <category></category>
+                    <pubDate>Mon, 30 Nov 2026 15:40:11 EST</pubDate>
+                    <guid isPermaLink="false">news715254070</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/nearly-one-in-three-us.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>A new map reveals how individual brain cells use different RNA versions of the same genes</title>
-                    <description>In complex organisms such as humans, the same gene can produce different RNA molecules. This is known as alternative splicing. The differently spliced RNA molecules, called isoforms, may in turn result in different proteins.</description>
-                    <link>https://medicalxpress.com/news/2026-11-reveals-individual-brain-cells-rna.html</link>
-                                        <pubDate>Fri, 27 Nov 2026 13:18:21 EST</pubDate>
-                    <guid isPermaLink="false">news715007840</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2022/brain-mri-1.jpg" width="90" height="90" />
+                    <title>Team demonstrates evidence of regeneration in a completely severed optic nerve</title>
+                    <description>University of Colorado Anschutz researchers, along with a multi-institutional team of scientists, have demonstrated promising evidence of optic nerve axonal regeneration following complete nerve transection in preclinical models, marking a significant advancement toward the long-term goal of restoring vision.</description>
+                    <link>https://medicalxpress.com/news/2026-11-team-evidence-regeneration-severed-optic.html</link>
+                    <category></category>
+                    <pubDate>Mon, 30 Nov 2026 15:40:01 EST</pubDate>
+                    <guid isPermaLink="false">news715270454</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/team-demonstrates-evid.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Scientists identify brain circuit behind sensory hypersensitivity in autism</title>
-                    <description>For many people with autism spectrum disorder (ASD), ordinary sensory experiences can be unusually intense or overwhelming. A light touch or a mildly uncomfortable sensation may provoke a disproportionately strong response, making everyday activities difficult.</description>
-                    <link>https://medicalxpress.com/news/2026-11-scientists-brain-circuit-sensory-hypersensitivity.html</link>
-                    <category>Psychology &amp; Mental health</category>                    <pubDate>Fri, 27 Nov 2026 13:00:08 EST</pubDate>
-                    <guid isPermaLink="false">news715005661</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2023/brain-scan-2.jpg" width="90" height="90" />
+                    <title>Study reveals improving trends for treatment of opioid use disorder before surgery</title>
+                    <description>A recent study published in JAMA Health Forum points to good news surrounding the use of medications to treat opioid use disorder (OUD) in some of the most vulnerable patients—even when confronted with the need for surgery.</description>
+                    <link>https://medicalxpress.com/news/2026-11-reveals-trends-treatment-opioid-disorder.html</link>
+                    <category></category>
+                    <pubDate>Mon, 30 Nov 2026 15:20:01 EST</pubDate>
+                    <guid isPermaLink="false">news715268358</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/surgery-12.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>PROLIFIC risk score made publicly available to pulmonary fibrosis researchers</title>
-                    <description>The Pulmonary Fibrosis Foundation and Prognostic Lung Fibrosis Consortium (PROLIFIC) have published a paper in The Lancet Respiratory Medicine detailing the development and validation of the PROLIFIC Risk Score, a novel blood biomarker-based tool designed to predict disease progression in people with idiopathic pulmonary fibrosis (IPF).</description>
-                    <link>https://medicalxpress.com/news/2026-11-prolific-score-pulmonary-fibrosis.html</link>
-                                        <pubDate>Fri, 27 Nov 2026 12:40:06 EST</pubDate>
-                    <guid isPermaLink="false">news715005301</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/blood-biomarker.jpg" width="90" height="90" />
+                    <title>New insights into how PAF, a mediator of inflammation and allergic responses, triggers bladder contraction</title>
+                    <description>A research team from the Department of Chemical Pharmacology, Faculty of Pharmaceutical Sciences, Toho University, has found that the calcium (Ca²⁺) channel Orai1 plays an important role in bladder contraction induced by platelet-activating factor (PAF), a bioactive lipid mediator involved in inflammation and allergic responses. Orai1 is a Ca²⁺ channel that mediates Ca²⁺ entry into cells.</description>
+                    <link>https://medicalxpress.com/news/2026-11-insights-paf-inflammation-allergic-responses.html</link>
+                    <category></category>
+                    <pubDate>Mon, 30 Nov 2026 15:00:07 EST</pubDate>
+                    <guid isPermaLink="false">news715266801</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/new-insights-into-how-11.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Plant‑based &#039;tuna&#039; or pea chips? Focus groups suggest new recipes for local, sustainable protein alternatives</title>
-                    <description>People prefer plant-based products to be local and sustainable, minimally processed and familiar, according to our latest research. This is alongside typical consumer expectations for food products such as taste and value.</description>
-                    <link>https://medicalxpress.com/news/2026-11-plantbased-tuna-pea-chips-focus.html</link>
-                    <category>Nutrition &amp; Healthy eating</category>                    <pubDate>Fri, 27 Nov 2026 12:20:09 EST</pubDate>
-                    <guid isPermaLink="false">news715003825</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/frozen-peas.jpg" width="90" height="90" />
+                    <title>Millions of gamers help researchers identify a link between certain gut bacteria and IBD</title>
+                    <description>Two microbial signatures of inflammatory bowel disease have been identified by a McGill–led research team that used artificial intelligence to analyze game results generated by players of Borderlands Science.</description>
+                    <link>https://medicalxpress.com/news/2026-11-millions-gamers-link-gut-bacteria.html</link>
+                    <category></category>
+                    <pubDate>Mon, 30 Nov 2026 15:00:01 EST</pubDate>
+                    <guid isPermaLink="false">news715271882</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/millions-of-gamers-hel.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>No, eating celery won&#039;t make you lose weight. How we fell for the myth of negative calories</title>
-                    <description>Back in my early days as a dietitian, I used to hear about the miracle properties of celery.</description>
-                    <link>https://medicalxpress.com/news/2026-11-celery-wont-weight-fell-myth.html</link>
-                    <category>Weight management</category>                    <pubDate>Fri, 27 Nov 2026 12:00:08 EST</pubDate>
-                    <guid isPermaLink="false">news715000223</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2024/celery.jpg" width="90" height="90" />
+                    <title>Wildfire smoke, very hot days a deadly combination for kidney failure patients</title>
+                    <description>Both the waves of wildfires along the West Coast and extreme heat lead to a very high risk of hospitalization and death for people with kidney failure, already a vulnerable group. Now a study out in the December 2026 edition of Environmental Epidemiology, led by researchers at the University of Maryland School of Public Health, shows for the first time just how risky wildfire smoke and extreme heat can be for people with kidney failure on dialysis when the two hazards occur together.</description>
+                    <link>https://medicalxpress.com/news/2026-11-wildfire-hot-days-deadly-combination.html</link>
+                    <category></category>
+                    <pubDate>Mon, 30 Nov 2026 14:40:08 EST</pubDate>
+                    <guid isPermaLink="false">news715270275</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/wildfire-smoke-very-ho.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Does drinking raw milk actually deliver extra health benefits? Here&#039;s the science</title>
-                    <description>The popularity of raw milk in Google searches and Instagram post topics has soared over the past 10 years, spurred on by influencers claiming there are benefits to consuming raw milk.</description>
-                    <link>https://medicalxpress.com/news/2026-11-raw-extra-health-benefits-science.html</link>
-                    <category>Nutrition &amp; Healthy eating</category>                    <pubDate>Fri, 27 Nov 2026 11:40:07 EST</pubDate>
-                    <guid isPermaLink="false">news714999505</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2023/milk-cows.jpg" width="90" height="90" />
+                    <title>Novel targeted therapy shows antitumor activity in patients with solid tumors harboring rare genomic alterations</title>
+                    <description>Results from the phase II DAY101-102a substudy of FIRELIGHT-1, published in JCO Precision Oncology, show that tovorafenib, an oral, selective inhibitor of BRAF and CRAF, achieved antitumor activity in patients with recurrent or refractory solid tumors that exhibit specific alterations in the genes encoding these proteins. Tovorafenib monotherapy achieved responses in 10 (43%) of the 23 patients enrolled in the study and had a manageable safety profile.</description>
+                    <link>https://medicalxpress.com/news/2026-11-therapy-antitumor-patients-solid-tumors.html</link>
+                    <category></category>
+                    <pubDate>Mon, 30 Nov 2026 14:40:01 EST</pubDate>
+                    <guid isPermaLink="false">news715265664</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/novel-targeted-therapy.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Got a frozen shoulder? It could be due to your blood sugar and genes</title>
-                    <description>Frozen shoulder can develop seemingly out of nowhere. One day your shoulder feels uncomfortable. A few months later, even putting on a coat or reaching into a cupboard can be difficult. Research on blood sugar offers a clue to why some people are more likely to develop it, particularly those living with diabetes.</description>
-                    <link>https://medicalxpress.com/news/2026-11-frozen-shoulder-due-blood-sugar.html</link>
-                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Fri, 27 Nov 2026 11:20:13 EST</pubDate>
-                    <guid isPermaLink="false">news714999381</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2022/shoulder-2.jpg" width="90" height="90" />
+                    <title>Women need better follow‑up care and emotional support after miscarriage</title>
+                    <description>&quot;There was no private clinic space for me to process the bad news,&quot; a woman in Hong Kong told us of her loss at nine weeks. &quot;It would be better if the health care staff could provide emotional support and validate my feelings,&quot; said another woman, who had lost her pregnancy at 10 weeks.</description>
+                    <link>https://medicalxpress.com/news/2026-11-women-followup-emotional-miscarriage.html</link>
+                    <category></category>
+                    <pubDate>Mon, 30 Nov 2026 14:20:08 EST</pubDate>
+                    <guid isPermaLink="false">news715265118</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/doctor-care-hands.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Brainstem atlas reveals possible REM sleep center in humans</title>
-                    <description>During REM sleep, we dream and our muscles relax into a temporary paralysis called atonia. People with isolated REM sleep behavior disorder—or iRBD—lack atonia, causing them to shout or violently move their arms and legs during REM sleep. This disorder may also be an early symptom of neurodegenerative diseases such as Parkinson&#039;s or dementia with Lewy bodies, as many people with iRBD later develop these disorders.</description>
-                    <link>https://medicalxpress.com/news/2026-11-brainstem-atlas-reveals-rem-center.html</link>
-                    <category>Sleep &amp; Recovery</category>                    <pubDate>Fri, 27 Nov 2026 11:20:08 EST</pubDate>
-                    <guid isPermaLink="false">news715000381</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/dreaming-1.jpg" width="90" height="90" />
+                    <title>AI identifies high-risk group following a &#039;healthy&#039; mammogram</title>
+                    <description>Artificial intelligence (AI) can identify women at increased risk of having breast cancer missed during mammography, according to a randomized study from Karolinska Institutet and Karolinska University Hospital, published in The Lancet. When these women were offered a supplemental MRI scan, the risk of delayed cancer detection was significantly reduced.</description>
+                    <link>https://medicalxpress.com/news/2026-11-ai-high-group-healthy-mammogram.html</link>
+                    <category></category>
+                    <pubDate>Mon, 30 Nov 2026 14:20:06 EST</pubDate>
+                    <guid isPermaLink="false">news715269635</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/group-of-women-1.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Should you correct a friend&#039;s health myth? Ask yourself this question first</title>
-                    <description>&quot;You must drink eight glasses of water a day&quot; is the kind of advice a friend might offer. But what the advice leaves out is that our daily fluid intake comes from a variety of sources, including other drinks and food.</description>
-                    <link>https://medicalxpress.com/news/2026-11-friend-health-myth.html</link>
-                    <category>Healthy living</category>                    <pubDate>Fri, 27 Nov 2026 11:10:01 EST</pubDate>
-                    <guid isPermaLink="false">news714998083</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2025/drinking-water.jpg" width="90" height="90" />
+                    <title>Weight-loss drugs linked to reduced risk of death and cancer recurrence in breast cancer survivors with obesity</title>
+                    <description>Breast cancer survivors with obesity who took a weight-loss medication from a class including Ozempic, Wegovy and Mounjaro were less likely to die or have their cancer come back than those who did not take a drug, a new study shows.</description>
+                    <link>https://medicalxpress.com/news/2026-11-weight-loss-drugs-linked-death.html</link>
+                    <category></category>
+                    <pubDate>Mon, 30 Nov 2026 14:00:01 EST</pubDate>
+                    <guid isPermaLink="false">news715007894</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/glp-1-medications.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Liver protein as a potential biomarker for treatment-resistant schizophrenia</title>
-                    <description>A key factor in identifying a biomarker for treatment-resistant schizophrenia (TRS) is understanding whether there are biological differences between treatment-resistant and non-treatment-resistant patients. Approximately 25% of all schizophrenia patients do not respond to medication. To better treat these patients, scientists at the Max Planck Institute of Psychiatry (MPIP) collected comprehensive data on cell distributions and proteins from cerebrospinal fluid (CSF) samples taken from patients with and without TRS. When they compared these concentrations with those in the blood, they found elevated levels of the protein albumin in the CSF.</description>
-                    <link>https://medicalxpress.com/news/2026-11-liver-protein-potential-biomarker-treatment.html</link>
-                    <category>Psychology &amp; Mental health</category>                    <pubDate>Fri, 27 Nov 2026 11:00:04 EST</pubDate>
-                    <guid isPermaLink="false">news714997406</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/a-lumbar-puncture-allo.jpg" width="90" height="90" />
+                    <title>Battery-free patch tracks three signs of pressure injury risk at once</title>
+                    <description>Pressure injuries pose a serious threat to patients who remain bedridden for long periods, but now their warning signs can be monitored in advance using a single thin patch. A KAIST–led research team has developed a wireless sensor that simultaneously measures forces pressing down on and pushing sideways against the skin, as well as changes in skin redness. Because it operates without a battery, the technology is expected to help reduce concerns about pressure injuries for patients and their families.</description>
+                    <link>https://medicalxpress.com/news/2026-11-battery-free-patch-tracks-pressure.html</link>
+                    <category></category>
+                    <pubDate>Mon, 30 Nov 2026 13:40:03 EST</pubDate>
+                    <guid isPermaLink="false">news715267262</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/kaist-develops-thin-pa.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>New approach could make curative lung cancer treatment possible for more patients</title>
-                    <description>Despite significant advances in treatment, lung cancer remains the leading cause of cancer-related deaths worldwide. A clinical trial recently published in Nature Medicine suggests that a more flexible approach to treating locally advanced non-small-cell lung cancer could open up new treatment options for patients. By starting with a combination of chemotherapy and immunotherapy (durvalumab), followed by reassessment by a multidisciplinary team, doctors may be able to offer curative surgery to more patients. The study also suggests that patients who remain ineligible for surgery after this initial treatment may still have another potentially curative option: a combination of chemotherapy and radiation therapy.</description>
-                    <link>https://medicalxpress.com/news/2026-11-approach-curative-lung-cancer-treatment.html</link>
-                                        <pubDate>Fri, 27 Nov 2026 10:40:17 EST</pubDate>
-                    <guid isPermaLink="false">news714997372</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/new-approach-could-mak.jpg" width="90" height="90" />
+                    <title>They aren&#039;t looking for diets—weight-loss content on TikTok reaches girls aged 9 to 12</title>
+                    <description>Ask a 9- or 10-year-old girl if she watches diet or nutrition videos on TikTok, and she will likely say no. Ask her if she watches What I Eat in a Day vlogs, microwave mug-cake tutorials or competitive fast-food challenges, and the answer is an enthusiastic yes.</description>
+                    <link>https://medicalxpress.com/news/2026-11-diets-weight-loss-content-tiktok.html</link>
+                    <category></category>
+                    <pubDate>Mon, 30 Nov 2026 13:40:01 EST</pubDate>
+                    <guid isPermaLink="false">news715264530</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/preteen-on-phone.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Dreaming of better sleep? Personalized mathematical modeling may help turn that dream into reality</title>
-                    <description>It&#039;s something we&#039;re all familiar with—the frustration of a bad night&#039;s sleep. But what is a bad night&#039;s sleep, exactly? For some, it might look like lying awake, being unable to fall asleep. For others, sleep may come quickly, only to be interrupted by unwanted early-morning wake-ups.</description>
-                    <link>https://medicalxpress.com/news/2026-11-personalized-mathematical-reality.html</link>
-                    <category>Sleep &amp; Recovery</category>                    <pubDate>Fri, 27 Nov 2026 10:40:02 EST</pubDate>
-                    <guid isPermaLink="false">news714997939</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/a-screenshot-of-the-un.jpg" width="90" height="90" />
+                    <title>Gut acidity may explain how dietary fiber helps keep blood pressure down</title>
+                    <description>High blood pressure is a leading risk factor for death. Eating more fiber helps reduce the risk. Now, new research has found a surprising reason why: how acidic the gut becomes and how the body listens to this.</description>
+                    <link>https://medicalxpress.com/news/2026-11-gut-acidity-dietary-fiber-blood.html</link>
+                    <category></category>
+                    <pubDate>Mon, 30 Nov 2026 13:20:09 EST</pubDate>
+                    <guid isPermaLink="false">news715266002</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/gut-acidity-confirms-d.jpg" width="90" height="90" />
                                     </item>
-                        </channel>
+                    </channel>
 </rss>
