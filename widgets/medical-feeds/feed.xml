@@ -1,16 +1,62 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
-    <channel>
+<channel>
                     <title>Medical Xpress - latest medical and health news stories</title>
             <link>https://medicalxpress.com/</link>
-            <language>en-us</language>
+            <language>en-us</language> 
             <description>Medical Xpress internet news portal provides the latest news on science including: Physics, Nanotechnology, Life Sciences, Space Science, Earth Science, Environment, Health and Medicine.</description>
 
+                            <item>
+                    <title>Health minister declares Nigeria Ebola-free after 42 days with no new cases</title>
+                    <description>Nigeria&#039;s health minister on Monday declared Africa&#039;s most populous country free of Ebola after 42 days without a new case of the deadly disease.</description>
+                    <link>https://medicalxpress.com/news/2026-12-health-minister-declares-nigeria-ebola.html</link>
+                    <category></category>
+                    <pubDate>Mon, 07 Dec 2026 05:56:21 EST</pubDate>
+                    <guid isPermaLink="false">news715845359</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/ebola-2.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>Patient&#039;s intestinal tract freed of a 10-kilo tumor after medical feat</title>
+                    <description>Surgeon Sijbrand Hofker explains that an enormous abnormality in the man&#039;s abdomen was discovered by chance. &quot;He was admitted to another hospital for pneumonia. At the time, he had absolutely no symptoms that would have indicated the massive abnormality in his abdomen. During a physical examination, the doctor felt a large mass that occupied virtually the entire abdominal cavity.&quot;</description>
+                    <link>https://medicalxpress.com/news/2026-12-patient-intestinal-tract-freed-kilo.html</link>
+                    <category></category>
+                    <pubDate>Mon, 07 Dec 2026 05:20:04 EST</pubDate>
+                    <guid isPermaLink="false">news715842928</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/patients-intestinal-tr.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>Lab-grown pericytes help restore the blood-brain barrier in mice</title>
+                    <description>New research from USC shows that lab-grown pericytes made from human stem cells have molecular machinery similar to that of cultured primary human brain pericytes, which are isolated from human brain tissue and grown in the lab. When transplanted into the brains of mice, these stem cell–derived pericytes functioned much like natural pericytes, helping to protect neurons.</description>
+                    <link>https://medicalxpress.com/news/2026-12-lab-grown-pericytes-blood-brain.html</link>
+                    <category></category>
+                    <pubDate>Mon, 07 Dec 2026 05:00:13 EST</pubDate>
+                    <guid isPermaLink="false">news715611281</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/lab-grown-pericytes-he.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>A synthetic sugar helps direct mRNA cancer vaccines to immune cells</title>
+                    <description>Researchers at Kyushu University and collaborating institutions have developed a new nanoparticle that improves mRNA (messenger RNA) vaccine delivery. The nanoparticle is modified with a new synthetic sugar-linked lipid that is more readily recognized by immune cells. In tests in mice with triple-negative breast cancer, the nanoparticles slowed tumor growth and extended survival. The study was published in the journal Advanced Science.</description>
+                    <link>https://medicalxpress.com/news/2026-12-synthetic-sugar-mrna-cancer-vaccines.html</link>
+                    <category></category>
+                    <pubDate>Mon, 07 Dec 2026 05:00:01 EST</pubDate>
+                    <guid isPermaLink="false">news715601581</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/a-synthetic-sugar-help.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>How genetics and lifestyle interact to influence colorectal cancer risk</title>
+                    <description>New research reveals that higher genetic susceptibility and an unhealthy lifestyle are jointly linked with elevated risk of colorectal cancer, suggesting that individuals with certain genetic variants may derive the greatest benefits from lifestyle interventions for colorectal cancer prevention. The findings are published online in Cancer.</description>
+                    <link>https://medicalxpress.com/news/2026-12-genetics-lifestyle-interact-colorectal-cancer.html</link>
+                    <category></category>
+                    <pubDate>Mon, 07 Dec 2026 03:10:01 EST</pubDate>
+                    <guid isPermaLink="false">news715581471</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/unhealthy-food.jpg" width="90" height="90" />
+                                    </item>
                             <item>
                     <title>&#039;It&#039;s never too late to seek help&#039;: Study challenges belief that long-standing eating disorders are harder to treat</title>
                     <description>People who have lived with an eating disorder for years, or even decades, can benefit from treatment just as much as those with a more recent illness, finds a McGill-led study that challenges a common misconception.</description>
                     <link>https://medicalxpress.com/news/2026-12-late-belief-disorders-harder.html</link>
-                    <category>Psychology &amp; Mental health</category>                    <pubDate>Sun, 06 Dec 2026 20:30:04 EST</pubDate>
+                    <category></category>
+                    <pubDate>Sun, 06 Dec 2026 20:30:04 EST</pubDate>
                     <guid isPermaLink="false">news715602356</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/person-in-therapy.jpg" width="90" height="90" />
                                     </item>
@@ -18,7 +64,8 @@
                     <title>Largest genetic study of suicidal thoughts and behaviors finds new genomic links</title>
                     <description>Researchers at the Icahn School of Medicine at Mount Sinai led an international genetic study that identified 77 regions of the human genome associated with suicidal thoughts and behaviors, including 59 not previously linked to suicide risk.</description>
                     <link>https://medicalxpress.com/news/2026-12-largest-genetic-suicidal-thoughts-behaviors.html</link>
-                    <category>Psychology &amp; Mental health</category>                    <pubDate>Sun, 06 Dec 2026 17:00:01 EST</pubDate>
+                    <category></category>
+                    <pubDate>Sun, 06 Dec 2026 17:00:01 EST</pubDate>
                     <guid isPermaLink="false">news715357647</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2022/suicidal.jpg" width="90" height="90" />
                                     </item>
@@ -26,7 +73,8 @@
                     <title>Researchers find early cell changes that may predict future gut damage in Crohn&#039;s disease</title>
                     <description>For many people with Crohn&#039;s disease, one of the biggest threats is scarring in the intestine. This scarring can create tight, narrowed areas called strictures that block the bowel and often lead to surgery, sometimes even when inflammation is under control.</description>
                     <link>https://medicalxpress.com/news/2026-12-early-cell-future-gut-crohn.html</link>
-                    <category>Digestive health</category>                    <pubDate>Sun, 06 Dec 2026 14:00:06 EST</pubDate>
+                    <category></category>
+                    <pubDate>Sun, 06 Dec 2026 14:00:06 EST</pubDate>
                     <guid isPermaLink="false">news715609824</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2024/stomach-pain-1.jpg" width="90" height="90" />
                                     </item>
@@ -34,7 +82,8 @@
                     <title>American Indian and Alaska Native adults in California face higher rates of mental distress</title>
                     <description>American Indian and Alaska Native (AIAN) adults in California were more likely than adults statewide to experience serious psychological distress, have ever seriously considered suicide, have attempted suicide and experience severe life impairments, according to a new policy brief from the UCLA Center for Health Policy Research (CHPR).</description>
                     <link>https://medicalxpress.com/news/2026-12-american-indian-alaska-native-adults.html</link>
-                    <category>Psychology &amp; Mental health</category>                    <pubDate>Sun, 06 Dec 2026 14:00:01 EST</pubDate>
+                    <category></category>
+                    <pubDate>Sun, 06 Dec 2026 14:00:01 EST</pubDate>
                     <guid isPermaLink="false">news715602422</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/american-indian-and-al-1.jpg" width="90" height="90" />
                                     </item>
@@ -42,7 +91,8 @@
                     <title>Engineers uncover how some cancer drugs accidentally help cancer cells survive</title>
                     <description>Drug resistance is one of the greatest challenges in treating cancer. Even when targeted therapies successfully block the signals of specific cancer-driving proteins that spur tumor growth, some cancer cells can still find alternate ways to survive.</description>
                     <link>https://medicalxpress.com/news/2026-12-uncover-cancer-drugs-accidentally-cells.html</link>
-                                        <pubDate>Sun, 06 Dec 2026 12:00:01 EST</pubDate>
+                    <category></category>
+                    <pubDate>Sun, 06 Dec 2026 12:00:01 EST</pubDate>
                     <guid isPermaLink="false">news715524808</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/penn-engineers-uncover-1.jpg" width="90" height="90" />
                                     </item>
@@ -50,7 +100,8 @@
                     <title>Brain scans offer clues to altered fear learning in anxiety disorders</title>
                     <description>Anxiety disorders (ADs) are mental health conditions characterized by intense and persistent fear, dread and worry about present or future situations. They are among the most common psychiatric disorders and affected an estimated 470 million people worldwide in 2023, according to the World Health Organization.</description>
                     <link>https://medicalxpress.com/news/2026-12-brain-scans-clues-anxiety-disorders.html</link>
-                    <category>Psychology &amp; Mental health</category>                    <pubDate>Sun, 06 Dec 2026 09:20:01 EST</pubDate>
+                    <category></category>
+                    <pubDate>Sun, 06 Dec 2026 09:20:01 EST</pubDate>
                     <guid isPermaLink="false">news715608193</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/brain-scans-offer-clue-2.jpg" width="90" height="90" />
                                     </item>
@@ -58,7 +109,8 @@
                     <title>FDA grants breakthrough device designation to technology that tests cancer drugs on a child&#039;s own cancer cells</title>
                     <description>Children with hard-to-treat cancers are a step closer to treatments chosen for their own tumors. The U.S. Food and Drug Administration (FDA) has granted breakthrough device designation to First Ascent Biomedical&#039;s xDRIVE system, which is based on functional precision medicine technology developed by scientists at Florida International University (FIU) and licensed to the company.</description>
                     <link>https://medicalxpress.com/news/2026-12-fda-grants-breakthrough-device-technology.html</link>
-                    <category>Children&#039;s health</category>                    <pubDate>Sat, 05 Dec 2026 20:30:03 EST</pubDate>
+                    <category></category>
+                    <pubDate>Sat, 05 Dec 2026 20:30:03 EST</pubDate>
                     <guid isPermaLink="false">news715602390</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/fda-grants-breakthroug.jpg" width="90" height="90" />
                                     </item>
@@ -66,7 +118,8 @@
                     <title>Starting HPV vaccination at age 9 could help more children complete cancer-preventing vaccine series</title>
                     <description>Recommending HPV vaccination at ages 9 to 10 instead of 11 to 12 could significantly improve earlier vaccine completion rates and, in turn, help prevent HPV-related cancers, according to new research from the University of Colorado Anschutz.</description>
                     <link>https://medicalxpress.com/news/2026-12-hpv-vaccination-age-children-cancer.html</link>
-                    <category>Children&#039;s health</category>                    <pubDate>Sat, 05 Dec 2026 17:00:04 EST</pubDate>
+                    <category></category>
+                    <pubDate>Sat, 05 Dec 2026 17:00:04 EST</pubDate>
                     <guid isPermaLink="false">news715443107</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/starting-hpv-vaccinati.jpg" width="90" height="90" />
                                     </item>
@@ -74,7 +127,8 @@
                     <title>Exposure to fine particulate matter from wildfires may be associated with breast cancer risk</title>
                     <description>Long-term exposure to fine particulate matter (PM₂.₅) generated from wildfires may be associated with a higher risk of breast cancer, according to a new study by researchers at the National Institutes of Health (NIH). The findings add to the growing evidence that wildfire smoke, an increasingly widespread source of air pollution, may have important consequences for long-term health.</description>
                     <link>https://medicalxpress.com/news/2026-12-exposure-fine-particulate-wildfires-breast.html</link>
-                    <category>Women&#039;s health</category>                    <pubDate>Sat, 05 Dec 2026 14:00:08 EST</pubDate>
+                    <category></category>
+                    <pubDate>Sat, 05 Dec 2026 14:00:08 EST</pubDate>
                     <guid isPermaLink="false">news715608021</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/wildfires.jpg" width="90" height="90" />
                                     </item>
@@ -82,7 +136,8 @@
                     <title>Tracking bodies in motion to treat lower limb injuries</title>
                     <description>A pregnant woman walks into a lab, ready to volunteer for a research study. But instead of a prenatal checkup or a blood draw, she&#039;s there to have her every move recorded by researchers at Penn Medicine&#039;s Human Motion Lab. The woman&#039;s job, for the next 45 minutes or so? To perform gentle exercises while wearable sensors and motion capture technologies collect previously unobtainable data on the underlying causes of pregnancy-related foot pain.</description>
                     <link>https://medicalxpress.com/news/2026-12-tracking-bodies-motion-limb-injuries.html</link>
-                    <category>Fitness &amp; Physical activity</category>                    <pubDate>Sat, 05 Dec 2026 14:00:06 EST</pubDate>
+                    <category></category>
+                    <pubDate>Sat, 05 Dec 2026 14:00:06 EST</pubDate>
                     <guid isPermaLink="false">news715602671</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/tracking-bodies-in-mot.jpg" width="90" height="90" />
                                     </item>
@@ -90,7 +145,8 @@
                     <title>Lab model puts both steps of HIV &#039;shock and kill&#039; approach to the test</title>
                     <description>Researchers at Liverpool School of Tropical Medicine (LSTM) exploring the &quot;shock and kill&quot; method have brought a cure for HIV one step closer. Recent rollbacks in international aid funding have resulted in lower- and middle-income countries experiencing disruptions to the supply chains of antiretroviral therapy (ART), a highly effective treatment for preventing the development of AIDS in people living with HIV.</description>
                     <link>https://medicalxpress.com/news/2026-12-lab-hiv-approach.html</link>
-                    <category>HIV &amp; AIDS</category>                    <pubDate>Sat, 05 Dec 2026 12:00:01 EST</pubDate>
+                    <category></category>
+                    <pubDate>Sat, 05 Dec 2026 12:00:01 EST</pubDate>
                     <guid isPermaLink="false">news715533223</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/lstm-research-improves.jpg" width="90" height="90" />
                                     </item>
@@ -98,7 +154,8 @@
                     <title>The genetics of pain: Large-scale study uncovers new links across the genome</title>
                     <description>People can experience pain of varying intensity in different parts of their bodies and for longer or shorter periods. In addition, distinct individuals may experience and tolerate pain differently.</description>
                     <link>https://medicalxpress.com/news/2026-12-genetics-pain-large-scale-uncovers.html</link>
-                                        <pubDate>Sat, 05 Dec 2026 10:00:01 EST</pubDate>
+                    <category></category>
+                    <pubDate>Sat, 05 Dec 2026 10:00:01 EST</pubDate>
                     <guid isPermaLink="false">news715601351</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2025/leg-pain-1.jpg" width="90" height="90" />
                                     </item>
@@ -106,7 +163,8 @@
                     <title>Expanding access to opioid treatment associated with hundreds of saved lives</title>
                     <description>Medications such as buprenorphine and methadone are known to substantially reduce the risk of overdose for people with opioid use disorder, but many people who could benefit don&#039;t receive them. A new study published in the International Journal of Drug Policy offers a look at what can happen at the population level when barriers to these treatments are broadly addressed.</description>
                     <link>https://medicalxpress.com/news/2026-12-access-opioid-treatment-hundreds.html</link>
-                    <category>Psychology &amp; Mental health</category>                    <pubDate>Sat, 05 Dec 2026 08:00:08 EST</pubDate>
+                    <category></category>
+                    <pubDate>Sat, 05 Dec 2026 08:00:08 EST</pubDate>
                     <guid isPermaLink="false">news715356271</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/expanding-access-to-op.jpg" width="90" height="90" />
                                     </item>
@@ -114,7 +172,8 @@
                     <title>Whole‑body MRI scans are all over social media. Tempted? Maybe read this first</title>
                     <description>What do Kim Kardashian, Chris Hemsworth and Gwyneth Paltrow have in common? All three celebrities have promoted whole-body MRIs to healthy people.</description>
                     <link>https://medicalxpress.com/news/2026-12-wholebody-mri-scans-social-media.html</link>
-                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Sat, 05 Dec 2026 08:00:04 EST</pubDate>
+                    <category></category>
+                    <pubDate>Sat, 05 Dec 2026 08:00:04 EST</pubDate>
                     <guid isPermaLink="false">news715356362</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/mri-1.jpg" width="90" height="90" />
                                     </item>
@@ -122,7 +181,8 @@
                     <title>Flu is surging across the US, fueled by shopping and holiday gatherings</title>
                     <description>Flu season is intensifying, with more than half the states reporting high levels of viral activity.</description>
                     <link>https://medicalxpress.com/news/2026-12-flu-surging-fueled-holiday.html</link>
-                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Sat, 05 Dec 2026 05:30:57 EST</pubDate>
+                    <category></category>
+                    <pubDate>Sat, 05 Dec 2026 05:30:57 EST</pubDate>
                     <guid isPermaLink="false">news715671024</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/flu-season-3.jpg" width="90" height="90" />
                                     </item>
@@ -130,7 +190,8 @@
                     <title>These 4 superbugs are urgent threats to public health: Q&amp;A with infectious disease expert</title>
                     <description>A recent report from the Centers for Disease Control and Prevention (CDC) flagged four superbugs—in this case, three bacteria resistant to antibiotics and a fungus resistant to antifungal drugs—as urgent threats to public health. It&#039;s the first Antimicrobial Resistance Threats Report published since before the COVID-19 pandemic, and it states the pathogens cause 9.7 million infections and more than 50,000 deaths in the U.S. per year.</description>
                     <link>https://medicalxpress.com/news/2026-12-superbugs-urgent-threats-health-qa.html</link>
-                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Fri, 04 Dec 2026 23:20:02 EST</pubDate>
+                    <category></category>
+                    <pubDate>Fri, 04 Dec 2026 23:20:02 EST</pubDate>
                     <guid isPermaLink="false">news715601682</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2021/escherichiac.jpg" width="90" height="90" />
                                     </item>
@@ -138,7 +199,8 @@
                     <title>New tools could improve breast cancer detection and help doctors tailor treatment</title>
                     <description>Breast cancer remains one of the most devastating diseases worldwide. Approximately 1 in 8 women will be diagnosed with breast cancer during her lifetime, and the disease claims hundreds of thousands of lives each year.</description>
                     <link>https://medicalxpress.com/news/2026-12-tools-breast-cancer-doctors-tailor.html</link>
-                    <category>Women&#039;s health</category>                    <pubDate>Fri, 04 Dec 2026 22:20:04 EST</pubDate>
+                    <category></category>
+                    <pubDate>Fri, 04 Dec 2026 22:20:04 EST</pubDate>
                     <guid isPermaLink="false">news715589725</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/hope-on-the-horizon.jpg" width="90" height="90" />
                                     </item>
@@ -146,7 +208,8 @@
                     <title>Lung cancer survival in NSW has nearly doubled in the last 25 years. Here&#039;s what&#039;s changed</title>
                     <description>Lung cancer has long been one of Australia&#039;s deadliest cancers. But a new study reveals that more people are living longer after diagnosis than ever before, thanks to advancements such as earlier detection and progress in tobacco control.</description>
                     <link>https://medicalxpress.com/news/2026-12-lung-cancer-survival-nsw-years.html</link>
-                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Fri, 04 Dec 2026 21:40:01 EST</pubDate>
+                    <category></category>
+                    <pubDate>Fri, 04 Dec 2026 21:40:01 EST</pubDate>
                     <guid isPermaLink="false">news715602442</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2023/lung-cancer.jpg" width="90" height="90" />
                                     </item>
@@ -154,7 +217,8 @@
                     <title>Lifestyle-linked disease rates are dropping among First Nations people</title>
                     <description>The rate of disease burden attributable to risk factors among First Nations people fell by 12% between 2011 and 2022, after accounting for population growth and aging, according to new modeling from the Australian Institute of Health and Welfare (AIHW).</description>
                     <link>https://medicalxpress.com/news/2026-12-lifestyle-linked-disease-nations-people.html</link>
-                    <category>Healthy living</category>                    <pubDate>Fri, 04 Dec 2026 21:20:01 EST</pubDate>
+                    <category></category>
+                    <pubDate>Fri, 04 Dec 2026 21:20:01 EST</pubDate>
                     <guid isPermaLink="false">news715601671</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/lifestyle-linked-disea.jpg" width="90" height="90" />
                                     </item>
@@ -162,7 +226,8 @@
                     <title>Global temperatures have soared to a new—and worrisome—record</title>
                     <description>Global warming has entered alarming new territory, scientists say. Average global temperatures have stayed more than 2 degrees Celsius (3.6 degrees Fahrenheit) above preindustrial levels for 12 straight days, the first streak of its kind on record, The New York Times reports.</description>
                     <link>https://medicalxpress.com/news/2026-12-global-temperatures-soared-worrisome.html</link>
-                                        <pubDate>Fri, 04 Dec 2026 20:20:03 EST</pubDate>
+                    <category></category>
+                    <pubDate>Fri, 04 Dec 2026 20:20:03 EST</pubDate>
                     <guid isPermaLink="false">news715589865</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2024/hot-day-1.jpg" width="90" height="90" />
                                     </item>
@@ -170,7 +235,8 @@
                     <title>Study explores vision health trends in diabetes over two decades</title>
                     <description>From 1997 to 2006, there was a decline in the prevalence of vision difficulty among U.S. adults with diabetes, followed by a period of stability through 2024, according to a study published online in JAMA Ophthalmology.</description>
                     <link>https://medicalxpress.com/news/2026-12-explores-vision-health-trends-diabetes.html</link>
-                                        <pubDate>Fri, 04 Dec 2026 19:40:02 EST</pubDate>
+                    <category></category>
+                    <pubDate>Fri, 04 Dec 2026 19:40:02 EST</pubDate>
                     <guid isPermaLink="false">news715590784</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2025/eye-exam-2.jpg" width="90" height="90" />
                                     </item>
@@ -178,7 +244,8 @@
                     <title>Conflicts accelerate the rise of multidrug-resistant pathogens</title>
                     <description>Conflicts increase both the emergence and spread of pathogens that are resistant to antibiotics. This is largely due to their negative impact on health care systems: large numbers of wounded patients, unnecessary antibiotic use, limited hygiene measures and disrupted water supplies in conflict zones.</description>
                     <link>https://medicalxpress.com/news/2026-12-conflicts-multidrug-resistant-pathogens.html</link>
-                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Fri, 04 Dec 2026 18:30:01 EST</pubDate>
+                    <category></category>
+                    <pubDate>Fri, 04 Dec 2026 18:30:01 EST</pubDate>
                     <guid isPermaLink="false">news715585115</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/conflicts-accelerate-t.jpg" width="90" height="90" />
                                     </item>
@@ -186,7 +253,8 @@
                     <title>Metastatic breast cancer patients survive years longer after experimental treatment</title>
                     <description>Patients with an advanced form of metastatic breast cancer had a median survival more than eight times the historical median in a new clinical trial led by Northwestern University, Moffitt Cancer Center in Florida and the University of Utah.</description>
                     <link>https://medicalxpress.com/news/2026-12-metastatic-breast-cancer-patients-survive.html</link>
-                    <category>Women&#039;s health</category>                    <pubDate>Fri, 04 Dec 2026 17:40:01 EST</pubDate>
+                    <category></category>
+                    <pubDate>Fri, 04 Dec 2026 17:40:01 EST</pubDate>
                     <guid isPermaLink="false">news715613603</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/injection-6.jpg" width="90" height="90" />
                                     </item>
@@ -194,7 +262,8 @@
                     <title>Ultra-processed food gets a draft federal definition, and school meals could get more protein</title>
                     <description>For the first time, the federal government has spelled out what makes a food ultra-processed.</description>
                     <link>https://medicalxpress.com/news/2026-12-ultra-food-federal-definition-school.html</link>
-                    <category>Nutrition &amp; Healthy eating</category>                    <pubDate>Fri, 04 Dec 2026 17:00:01 EST</pubDate>
+                    <category></category>
+                    <pubDate>Fri, 04 Dec 2026 17:00:01 EST</pubDate>
                     <guid isPermaLink="false">news715590310</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/ultra-processed-food-g.jpg" width="90" height="90" />
                                     </item>
@@ -202,49 +271,10 @@
                     <title>Decoding dysfunction in aging lungs</title>
                     <description>The lungs&#039; most important immune cells responsible for maintaining healthy airways—alveolar macrophages—become more inflammatory with age, likely explaining why older adults have a harder time fighting off infections, a team led by Texas Biomedical Research Institute reports in Nature Communications.</description>
                     <link>https://medicalxpress.com/news/2026-12-decoding-dysfunction-aging-lungs.html</link>
-                    <category>Healthy aging</category>                    <pubDate>Fri, 04 Dec 2026 16:20:06 EST</pubDate>
+                    <category></category>
+                    <pubDate>Fri, 04 Dec 2026 16:20:06 EST</pubDate>
                     <guid isPermaLink="false">news715615424</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/decoding-dysfunction-i.jpg" width="90" height="90" />
                                     </item>
-                            <item>
-                    <title>Continuous glucose monitoring improves HbA1c in adults with insulin-requiring type 2 diabetes</title>
-                    <description>For adults with type 2 diabetes (T2D) receiving insulin, continuous glucose monitoring (CGM) modestly improves hemoglobin A1c (HbA1c) compared with fingerstick blood glucose monitoring (BGM), according to a study published online in the Annals of Internal Medicine.</description>
-                    <link>https://medicalxpress.com/news/2026-12-glucose-hba1c-adults-insulin-requiring.html</link>
-                                        <pubDate>Fri, 04 Dec 2026 16:00:06 EST</pubDate>
-                    <guid isPermaLink="false">news715590789</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/continuous-glucose-mon.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>Acoustic &#039;paint&#039; uses tiny air pockets to reveal brain tumors on ultrasound</title>
-                    <description>Glioblastoma, a common, highly malignant brain cancer, is particularly tricky to treat: The tumors often advance quickly, invading brain tissue with tentacle-like growths that make them hard to fully remove, meaning recurrence is all too common, often occurring within months despite aggressive treatment.</description>
-                    <link>https://medicalxpress.com/news/2026-12-acoustic-tiny-air-pockets-reveal.html</link>
-                                        <pubDate>Fri, 04 Dec 2026 15:20:08 EST</pubDate>
-                    <guid isPermaLink="false">news715608064</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/an-image-of-a-mouse-br.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>Review suggests benefit from invitations to PSA screening at 55 to 69 years of age</title>
-                    <description>Moderate-certainty evidence shows benefit from multiple invitations to prostate-specific antigen (PSA)-based screening starting at ages 55 to 69 years, according to a review published online in the Annals of Internal Medicine.</description>
-                    <link>https://medicalxpress.com/news/2026-12-benefit-psa-screening-years-age.html</link>
-                    <category>Men&#039;s health</category>                    <pubDate>Fri, 04 Dec 2026 15:00:06 EST</pubDate>
-                    <guid isPermaLink="false">news715590777</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2025/psa-test.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>How does the uterus self-renew? Research demystifies the process</title>
-                    <description>Most human organs cannot regenerate, but one major exception hides within half the population—the uterus.</description>
-                    <link>https://medicalxpress.com/news/2026-12-uterus-renew-demystifies.html</link>
-                    <category>Women&#039;s health</category>                    <pubDate>Fri, 04 Dec 2026 15:00:03 EST</pubDate>
-                    <guid isPermaLink="false">news715613461</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/microscopic-cross-sect.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>Blocking a blood-clotting protein may delay aggressive breast cancer spread</title>
-                    <description>New research led by RCSI University of Medicine and Health Sciences has identified a promising new strategy to limit the spread of aggressive breast cancer by targeting a protein involved in the body&#039;s natural blood-clotting system.</description>
-                    <link>https://medicalxpress.com/news/2026-12-blocking-blood-clotting-protein-delay.html</link>
-                    <category>Women&#039;s health</category>                    <pubDate>Fri, 04 Dec 2026 14:40:07 EST</pubDate>
-                    <guid isPermaLink="false">news715612861</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/breast-cancer-7.jpg" width="90" height="90" />
-                                    </item>
-                        </channel>
+                    </channel>
 </rss>
