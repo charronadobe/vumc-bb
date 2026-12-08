@@ -1,280 +1,250 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
-<channel>
+    <channel>
                     <title>Medical Xpress - latest medical and health news stories</title>
             <link>https://medicalxpress.com/</link>
-            <language>en-us</language> 
+            <language>en-us</language>
             <description>Medical Xpress internet news portal provides the latest news on science including: Physics, Nanotechnology, Life Sciences, Space Science, Earth Science, Environment, Health and Medicine.</description>
 
                             <item>
-                    <title>Health minister declares Nigeria Ebola-free after 42 days with no new cases</title>
-                    <description>Nigeria&#039;s health minister on Monday declared Africa&#039;s most populous country free of Ebola after 42 days without a new case of the deadly disease.</description>
-                    <link>https://medicalxpress.com/news/2026-12-health-minister-declares-nigeria-ebola.html</link>
-                    <category></category>
-                    <pubDate>Mon, 07 Dec 2026 05:56:21 EST</pubDate>
-                    <guid isPermaLink="false">news715845359</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/ebola-2.jpg" width="90" height="90" />
+                    <title>No difference seen in MACE risk with TNFi, IL-6Ri in rheumatoid arthritis</title>
+                    <description>For patients with rheumatoid arthritis (RA), there is no significant difference in the risk for major adverse cardiovascular events (MACE) between those receiving tumor necrosis factor inhibitors (TNFi) and interleukin-6 receptor inhibitors (IL-6Ri), according to a study published online Nov. 25 in Rheumatology.</description>
+                    <link>https://medicalxpress.com/news/2026-12-difference-mace-tnfi-il-6ri.html</link>
+                                        <pubDate>Mon, 07 Dec 2026 21:00:04 EST</pubDate>
+                    <guid isPermaLink="false">news715877635</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2025/rheumatoid-arthritis-1.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Patient&#039;s intestinal tract freed of a 10-kilo tumor after medical feat</title>
-                    <description>Surgeon Sijbrand Hofker explains that an enormous abnormality in the man&#039;s abdomen was discovered by chance. &quot;He was admitted to another hospital for pneumonia. At the time, he had absolutely no symptoms that would have indicated the massive abnormality in his abdomen. During a physical examination, the doctor felt a large mass that occupied virtually the entire abdominal cavity.&quot;</description>
-                    <link>https://medicalxpress.com/news/2026-12-patient-intestinal-tract-freed-kilo.html</link>
-                    <category></category>
-                    <pubDate>Mon, 07 Dec 2026 05:20:04 EST</pubDate>
-                    <guid isPermaLink="false">news715842928</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/patients-intestinal-tr.jpg" width="90" height="90" />
+                    <title>Migraine, smoking both associated with premature stroke</title>
+                    <description>Migraine and smoking are both associated with an increased risk for premature stroke, with the highest risk seen with both exposures, according to a study published online Nov. 18 in Neurology.</description>
+                    <link>https://medicalxpress.com/news/2026-12-migraine-premature.html</link>
+                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Mon, 07 Dec 2026 20:40:01 EST</pubDate>
+                    <guid isPermaLink="false">news715877509</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2020/2-stroke.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Lab-grown pericytes help restore the blood-brain barrier in mice</title>
-                    <description>New research from USC shows that lab-grown pericytes made from human stem cells have molecular machinery similar to that of cultured primary human brain pericytes, which are isolated from human brain tissue and grown in the lab. When transplanted into the brains of mice, these stem cell–derived pericytes functioned much like natural pericytes, helping to protect neurons.</description>
-                    <link>https://medicalxpress.com/news/2026-12-lab-grown-pericytes-blood-brain.html</link>
-                    <category></category>
-                    <pubDate>Mon, 07 Dec 2026 05:00:13 EST</pubDate>
-                    <guid isPermaLink="false">news715611281</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/lab-grown-pericytes-he.jpg" width="90" height="90" />
+                    <title>Your dinner affects the planet, new guidelines stress. Here&#039;s why this is such a big deal</title>
+                    <description>Picture the weekly grocery run. Ground meat or lentils? Whole food or ultra-processed? Juice or water? For the first time, Australia&#039;s official advice on what we eat and drink isn&#039;t only about human health. It&#039;s about the planet&#039;s too.</description>
+                    <link>https://medicalxpress.com/news/2026-12-dinner-affects-planet-guidelines-stress.html</link>
+                    <category>Nutrition &amp; Healthy eating</category>                    <pubDate>Mon, 07 Dec 2026 20:20:04 EST</pubDate>
+                    <guid isPermaLink="false">news715856679</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/your-dinner-affects-th.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>A synthetic sugar helps direct mRNA cancer vaccines to immune cells</title>
-                    <description>Researchers at Kyushu University and collaborating institutions have developed a new nanoparticle that improves mRNA (messenger RNA) vaccine delivery. The nanoparticle is modified with a new synthetic sugar-linked lipid that is more readily recognized by immune cells. In tests in mice with triple-negative breast cancer, the nanoparticles slowed tumor growth and extended survival. The study was published in the journal Advanced Science.</description>
-                    <link>https://medicalxpress.com/news/2026-12-synthetic-sugar-mrna-cancer-vaccines.html</link>
-                    <category></category>
-                    <pubDate>Mon, 07 Dec 2026 05:00:01 EST</pubDate>
-                    <guid isPermaLink="false">news715601581</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/a-synthetic-sugar-help.jpg" width="90" height="90" />
+                    <title>Can the air we breathe affect our brain health?</title>
+                    <description>Can the air we breathe affect our memory? Could years of exposure to air pollution influence how our brains age? And what does this mean for families in Kentucky?</description>
+                    <link>https://medicalxpress.com/news/2026-12-air-affect-brain-health.html</link>
+                    <category>Healthy aging</category>                    <pubDate>Mon, 07 Dec 2026 20:00:04 EST</pubDate>
+                    <guid isPermaLink="false">news715874406</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/bad-air.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>How genetics and lifestyle interact to influence colorectal cancer risk</title>
-                    <description>New research reveals that higher genetic susceptibility and an unhealthy lifestyle are jointly linked with elevated risk of colorectal cancer, suggesting that individuals with certain genetic variants may derive the greatest benefits from lifestyle interventions for colorectal cancer prevention. The findings are published online in Cancer.</description>
-                    <link>https://medicalxpress.com/news/2026-12-genetics-lifestyle-interact-colorectal-cancer.html</link>
-                    <category></category>
-                    <pubDate>Mon, 07 Dec 2026 03:10:01 EST</pubDate>
-                    <guid isPermaLink="false">news715581471</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/unhealthy-food.jpg" width="90" height="90" />
+                    <title>&#039;Troublemaker&#039; cells behind long-term transplant rejection point to more precise therapies</title>
+                    <description>Scientists at Houston Methodist Research Institute have discovered how the immune system can continue attacking transplanted organs even a decade after transplantation, providing new insight into why rejection can remain a threat years after surgery.</description>
+                    <link>https://medicalxpress.com/news/2026-12-troublemaker-cells-term-transplant-precise.html</link>
+                                        <pubDate>Mon, 07 Dec 2026 19:40:06 EST</pubDate>
+                    <guid isPermaLink="false">news715877041</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/houston-methodist-stud-2.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>&#039;It&#039;s never too late to seek help&#039;: Study challenges belief that long-standing eating disorders are harder to treat</title>
-                    <description>People who have lived with an eating disorder for years, or even decades, can benefit from treatment just as much as those with a more recent illness, finds a McGill-led study that challenges a common misconception.</description>
-                    <link>https://medicalxpress.com/news/2026-12-late-belief-disorders-harder.html</link>
-                    <category></category>
-                    <pubDate>Sun, 06 Dec 2026 20:30:04 EST</pubDate>
-                    <guid isPermaLink="false">news715602356</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/person-in-therapy.jpg" width="90" height="90" />
+                    <title>Menstrual cycle and vaccines: Why you notice side effects more at certain times and shouldn&#039;t delay your shot</title>
+                    <description>It&#039;s normal to experience some side effects after being vaccinated. Pain or soreness at the injection site, fatigue, aches and headaches are all common—and can be a signal that the immune system is responding and the vaccine is working.</description>
+                    <link>https://medicalxpress.com/news/2026-12-menstrual-vaccines-side-effects-shouldnt.html</link>
+                    <category>Women&#039;s health</category>                    <pubDate>Mon, 07 Dec 2026 19:40:01 EST</pubDate>
+                    <guid isPermaLink="false">news715872923</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/womann-getting-vaccine.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Largest genetic study of suicidal thoughts and behaviors finds new genomic links</title>
-                    <description>Researchers at the Icahn School of Medicine at Mount Sinai led an international genetic study that identified 77 regions of the human genome associated with suicidal thoughts and behaviors, including 59 not previously linked to suicide risk.</description>
-                    <link>https://medicalxpress.com/news/2026-12-largest-genetic-suicidal-thoughts-behaviors.html</link>
-                    <category></category>
-                    <pubDate>Sun, 06 Dec 2026 17:00:01 EST</pubDate>
-                    <guid isPermaLink="false">news715357647</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2022/suicidal.jpg" width="90" height="90" />
+                    <title>Can we trust our sunscreen? Australia&#039;s SPF scandal has raised some burning questions</title>
+                    <description>Few things should be less contentious than sunscreen. Particularly in Australia, where UV levels are among the highest in the world.</description>
+                    <link>https://medicalxpress.com/news/2026-12-sunscreen-australia-spf-scandal.html</link>
+                    <category>Skin &amp; Hair care</category>                    <pubDate>Mon, 07 Dec 2026 19:20:06 EST</pubDate>
+                    <guid isPermaLink="false">news715856803</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/sunscreen-2.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Researchers find early cell changes that may predict future gut damage in Crohn&#039;s disease</title>
-                    <description>For many people with Crohn&#039;s disease, one of the biggest threats is scarring in the intestine. This scarring can create tight, narrowed areas called strictures that block the bowel and often lead to surgery, sometimes even when inflammation is under control.</description>
-                    <link>https://medicalxpress.com/news/2026-12-early-cell-future-gut-crohn.html</link>
-                    <category></category>
-                    <pubDate>Sun, 06 Dec 2026 14:00:06 EST</pubDate>
-                    <guid isPermaLink="false">news715609824</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2024/stomach-pain-1.jpg" width="90" height="90" />
+                    <title>A serotonin circuit may help the brain adapt to changing rules</title>
+                    <description>Columbia scientists have discovered a brain circuit in mice that acts like a dimmer switch for tuning cognitive flexibility up and down, a finding that could help people break out of rigid and harmful thought patterns. The paper, &quot;Medial prefrontal cortex serotonin input regulates cognitive flexibility in mice,&quot; was published in Science Advances.</description>
+                    <link>https://medicalxpress.com/news/2026-12-serotonin-circuit-brain.html</link>
+                    <category>Psychology &amp; Mental health</category>                    <pubDate>Mon, 07 Dec 2026 19:20:01 EST</pubDate>
+                    <guid isPermaLink="false">news715876502</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/this-brain-switch-cont.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>American Indian and Alaska Native adults in California face higher rates of mental distress</title>
-                    <description>American Indian and Alaska Native (AIAN) adults in California were more likely than adults statewide to experience serious psychological distress, have ever seriously considered suicide, have attempted suicide and experience severe life impairments, according to a new policy brief from the UCLA Center for Health Policy Research (CHPR).</description>
-                    <link>https://medicalxpress.com/news/2026-12-american-indian-alaska-native-adults.html</link>
-                    <category></category>
-                    <pubDate>Sun, 06 Dec 2026 14:00:01 EST</pubDate>
-                    <guid isPermaLink="false">news715602422</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/american-indian-and-al-1.jpg" width="90" height="90" />
+                    <title>School health centers boost preventive care</title>
+                    <description>School-based health centers can increase the chances children receive routine preventive health care, according to new research.</description>
+                    <link>https://medicalxpress.com/news/2026-12-school-health-centers-boost-1.html</link>
+                    <category>Children&#039;s health</category>                    <pubDate>Mon, 07 Dec 2026 19:00:04 EST</pubDate>
+                    <guid isPermaLink="false">news715872020</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/school-health.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Engineers uncover how some cancer drugs accidentally help cancer cells survive</title>
-                    <description>Drug resistance is one of the greatest challenges in treating cancer. Even when targeted therapies successfully block the signals of specific cancer-driving proteins that spur tumor growth, some cancer cells can still find alternate ways to survive.</description>
-                    <link>https://medicalxpress.com/news/2026-12-uncover-cancer-drugs-accidentally-cells.html</link>
-                    <category></category>
-                    <pubDate>Sun, 06 Dec 2026 12:00:01 EST</pubDate>
-                    <guid isPermaLink="false">news715524808</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/penn-engineers-uncover-1.jpg" width="90" height="90" />
+                    <title>How a toxic metabolic byproduct mimics aging to undermine the kidney&#039;s filtration system</title>
+                    <description>As we grow older, the kidneys gradually lose their ability to filter waste products from the blood. This decline in filtration is a hallmark of aging and contributes to the increased risk of kidney disease in later life. Methylglyoxal (MG) is a well-known uremic toxin and a reactive byproduct of normal metabolism that accumulates with aging and in kidney disease. Scientists have long suspected that MG may play a role in the process of kidney aging and contribute to systemic aging. However, whether MG damages cells through the same mechanisms that drive natural aging has remained unclear.</description>
+                    <link>https://medicalxpress.com/news/2026-12-toxic-metabolic-byproduct-mimics-aging.html</link>
+                    <category>Healthy aging</category>                    <pubDate>Mon, 07 Dec 2026 19:00:01 EST</pubDate>
+                    <guid isPermaLink="false">news715876201</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/methylglyoxal-mimics-a.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Brain scans offer clues to altered fear learning in anxiety disorders</title>
-                    <description>Anxiety disorders (ADs) are mental health conditions characterized by intense and persistent fear, dread and worry about present or future situations. They are among the most common psychiatric disorders and affected an estimated 470 million people worldwide in 2023, according to the World Health Organization.</description>
-                    <link>https://medicalxpress.com/news/2026-12-brain-scans-clues-anxiety-disorders.html</link>
-                    <category></category>
-                    <pubDate>Sun, 06 Dec 2026 09:20:01 EST</pubDate>
-                    <guid isPermaLink="false">news715608193</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/brain-scans-offer-clue-2.jpg" width="90" height="90" />
+                    <title>Predictors of inadequate response to methotrexate identified in RA</title>
+                    <description>For patients with rheumatoid arthritis (RA), predictors associated with inadequate response to methotrexate (MTX-IR) have been identified in a study published online in Rheumatology.</description>
+                    <link>https://medicalxpress.com/news/2026-12-predictors-inadequate-response-methotrexate-ra.html</link>
+                                        <pubDate>Mon, 07 Dec 2026 18:40:03 EST</pubDate>
+                    <guid isPermaLink="false">news715855981</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2025/rheumatoid-arthritis-1.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>FDA grants breakthrough device designation to technology that tests cancer drugs on a child&#039;s own cancer cells</title>
-                    <description>Children with hard-to-treat cancers are a step closer to treatments chosen for their own tumors. The U.S. Food and Drug Administration (FDA) has granted breakthrough device designation to First Ascent Biomedical&#039;s xDRIVE system, which is based on functional precision medicine technology developed by scientists at Florida International University (FIU) and licensed to the company.</description>
-                    <link>https://medicalxpress.com/news/2026-12-fda-grants-breakthrough-device-technology.html</link>
-                    <category></category>
-                    <pubDate>Sat, 05 Dec 2026 20:30:03 EST</pubDate>
-                    <guid isPermaLink="false">news715602390</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/fda-grants-breakthroug.jpg" width="90" height="90" />
+                    <title>Women hardest hit as 635 million people worldwide live with low back pain, the world&#039;s leading cause of disability</title>
+                    <description>A  study published in The Lancet Rheumatology, conducted by an international team of researchers, estimated the global burden of low back pain across 204 countries and territories from 1990 to 2023. It is the first global assessment of low back pain since the COVID-19 pandemic. In 2023, low back pain accounted for 70.4 million years of healthy life lost to disability—7.1% of all health loss to disability worldwide.</description>
+                    <link>https://medicalxpress.com/news/2026-12-women-hardest-million-people-worldwide.html</link>
+                    <category>Women&#039;s health</category>                    <pubDate>Mon, 07 Dec 2026 18:30:04 EST</pubDate>
+                    <guid isPermaLink="false">news715864142</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2025/back-pain-2.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Starting HPV vaccination at age 9 could help more children complete cancer-preventing vaccine series</title>
-                    <description>Recommending HPV vaccination at ages 9 to 10 instead of 11 to 12 could significantly improve earlier vaccine completion rates and, in turn, help prevent HPV-related cancers, according to new research from the University of Colorado Anschutz.</description>
-                    <link>https://medicalxpress.com/news/2026-12-hpv-vaccination-age-children-cancer.html</link>
-                    <category></category>
-                    <pubDate>Sat, 05 Dec 2026 17:00:04 EST</pubDate>
-                    <guid isPermaLink="false">news715443107</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/starting-hpv-vaccinati.jpg" width="90" height="90" />
+                    <title>Obesity staging system assesses disease severity beyond BMI</title>
+                    <description>Mayo Clinic researchers have developed a new framework for assessing obesity severity that looks beyond body mass index (BMI) to consider organ damage and whole-system impairment. The Mayo Obesity Staging Index (MOSI) aims to provide clinicians with a practical, shared language for describing how obesity affects a patient&#039;s health. By classifying patients into stages of disease severity, it could support more personalized treatment planning.</description>
+                    <link>https://medicalxpress.com/news/2026-12-obesity-staging-disease-severity-bmi.html</link>
+                    <category>Weight management</category>                    <pubDate>Mon, 07 Dec 2026 18:20:06 EST</pubDate>
+                    <guid isPermaLink="false">news715871482</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/obesity-staging-system.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Exposure to fine particulate matter from wildfires may be associated with breast cancer risk</title>
-                    <description>Long-term exposure to fine particulate matter (PM₂.₅) generated from wildfires may be associated with a higher risk of breast cancer, according to a new study by researchers at the National Institutes of Health (NIH). The findings add to the growing evidence that wildfire smoke, an increasingly widespread source of air pollution, may have important consequences for long-term health.</description>
-                    <link>https://medicalxpress.com/news/2026-12-exposure-fine-particulate-wildfires-breast.html</link>
-                    <category></category>
-                    <pubDate>Sat, 05 Dec 2026 14:00:08 EST</pubDate>
-                    <guid isPermaLink="false">news715608021</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/wildfires.jpg" width="90" height="90" />
+                    <title>Natural-language-guided AI foundation model streamlines pathology image segmentation</title>
+                    <description>Pathology image segmentation is a cornerstone of quantitative disease assessment, enabling clinicians and researchers to measure tumors, analyze tissue morphology and count cells and nuclei at the pixel level. A research team led by Professor Chen Hao, an assistant professor in the Department of Computer Science and Engineering and director of the Collaborative Center for Medical and Engineering Innovation and the SmartX Lab at The Hong Kong University of Science and Technology (HKUST), has recently developed PathSegmentor, a natural-language-prompted AI foundation model. The model allows users to segment diverse pathological structures—from whole tumor regions to individual cells and nuclei—simply by typing a medical description, substantially streamlining labor-intensive manual annotation.</description>
+                    <link>https://medicalxpress.com/news/2026-12-natural-language-ai-foundation-pathology.html</link>
+                                        <pubDate>Mon, 07 Dec 2026 18:20:01 EST</pubDate>
+                    <guid isPermaLink="false">news715876021</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-develop-na.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Tracking bodies in motion to treat lower limb injuries</title>
-                    <description>A pregnant woman walks into a lab, ready to volunteer for a research study. But instead of a prenatal checkup or a blood draw, she&#039;s there to have her every move recorded by researchers at Penn Medicine&#039;s Human Motion Lab. The woman&#039;s job, for the next 45 minutes or so? To perform gentle exercises while wearable sensors and motion capture technologies collect previously unobtainable data on the underlying causes of pregnancy-related foot pain.</description>
-                    <link>https://medicalxpress.com/news/2026-12-tracking-bodies-motion-limb-injuries.html</link>
-                    <category></category>
-                    <pubDate>Sat, 05 Dec 2026 14:00:06 EST</pubDate>
-                    <guid isPermaLink="false">news715602671</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/tracking-bodies-in-mot.jpg" width="90" height="90" />
+                    <title>New cancer studies strengthen hope for predicting which patients are most at risk</title>
+                    <description>New studies by University of Chester cancer researchers have strengthened the evidence that a protein called CIP2A could help identify patients whose cancer is more likely to progress and assist doctors in personalizing their care.</description>
+                    <link>https://medicalxpress.com/news/2026-12-cancer-patients.html</link>
+                                        <pubDate>Mon, 07 Dec 2026 18:10:01 EST</pubDate>
+                    <guid isPermaLink="false">news715870666</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/multichannel-pipette.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Lab model puts both steps of HIV &#039;shock and kill&#039; approach to the test</title>
-                    <description>Researchers at Liverpool School of Tropical Medicine (LSTM) exploring the &quot;shock and kill&quot; method have brought a cure for HIV one step closer. Recent rollbacks in international aid funding have resulted in lower- and middle-income countries experiencing disruptions to the supply chains of antiretroviral therapy (ART), a highly effective treatment for preventing the development of AIDS in people living with HIV.</description>
-                    <link>https://medicalxpress.com/news/2026-12-lab-hiv-approach.html</link>
-                    <category></category>
-                    <pubDate>Sat, 05 Dec 2026 12:00:01 EST</pubDate>
-                    <guid isPermaLink="false">news715533223</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/lstm-research-improves.jpg" width="90" height="90" />
+                    <title>Experimental compound shows promise against drug-resistant fungal infections</title>
+                    <description>Fungal disease affects millions of people worldwide every year. Treating these infections can be challenging. Some fungal pathogens—such as the yeast Candidozyma auris, formerly known as Candida auris—can be resistant to existing medications. Other fungi are developing resistance to current treatments.</description>
+                    <link>https://medicalxpress.com/news/2026-12-experimental-compound-drug-resistant-fungal.html</link>
+                                        <pubDate>Mon, 07 Dec 2026 18:00:06 EST</pubDate>
+                    <guid isPermaLink="false">news715875781</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/a-potential-new-tool-a.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>The genetics of pain: Large-scale study uncovers new links across the genome</title>
-                    <description>People can experience pain of varying intensity in different parts of their bodies and for longer or shorter periods. In addition, distinct individuals may experience and tolerate pain differently.</description>
-                    <link>https://medicalxpress.com/news/2026-12-genetics-pain-large-scale-uncovers.html</link>
-                    <category></category>
-                    <pubDate>Sat, 05 Dec 2026 10:00:01 EST</pubDate>
-                    <guid isPermaLink="false">news715601351</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2025/leg-pain-1.jpg" width="90" height="90" />
+                    <title>Engineered immune cells open new possibilities for treating Alzheimer&#039;s and other diseases</title>
+                    <description>The healthy brain is home to very few T cells—immune cells that play a central role in protecting the body from disease. Scientists long assumed these cells were being kept out by the protective blood-brain barrier. But a landmark study by researchers at Gladstone Institutes and UC San Francisco reveals a different explanation: T cells enter easily, but most can&#039;t survive there for long.</description>
+                    <link>https://medicalxpress.com/news/2026-12-immune-cells-possibilities-alzheimer-diseases.html</link>
+                    <category>Healthy aging</category>                    <pubDate>Mon, 07 Dec 2026 17:50:04 EST</pubDate>
+                    <guid isPermaLink="false">news715886161</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/engineered-immune-cell-3.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Expanding access to opioid treatment associated with hundreds of saved lives</title>
-                    <description>Medications such as buprenorphine and methadone are known to substantially reduce the risk of overdose for people with opioid use disorder, but many people who could benefit don&#039;t receive them. A new study published in the International Journal of Drug Policy offers a look at what can happen at the population level when barriers to these treatments are broadly addressed.</description>
-                    <link>https://medicalxpress.com/news/2026-12-access-opioid-treatment-hundreds.html</link>
-                    <category></category>
-                    <pubDate>Sat, 05 Dec 2026 08:00:08 EST</pubDate>
-                    <guid isPermaLink="false">news715356271</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/expanding-access-to-op.jpg" width="90" height="90" />
+                    <title>Lung cancer stigma reveals the dangers of blaming people for their illness</title>
+                    <description>More than 1 in 4 people in Ireland believe that people with lung cancer who have never smoked should be given priority for treatment over those who smoke.</description>
+                    <link>https://medicalxpress.com/news/2026-12-lung-cancer-stigma-reveals-dangers.html</link>
+                    <category>Psychology &amp; Mental health</category>                    <pubDate>Mon, 07 Dec 2026 17:50:01 EST</pubDate>
+                    <guid isPermaLink="false">news715869520</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2023/lung.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Whole‑body MRI scans are all over social media. Tempted? Maybe read this first</title>
-                    <description>What do Kim Kardashian, Chris Hemsworth and Gwyneth Paltrow have in common? All three celebrities have promoted whole-body MRIs to healthy people.</description>
-                    <link>https://medicalxpress.com/news/2026-12-wholebody-mri-scans-social-media.html</link>
-                    <category></category>
-                    <pubDate>Sat, 05 Dec 2026 08:00:04 EST</pubDate>
-                    <guid isPermaLink="false">news715356362</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/mri-1.jpg" width="90" height="90" />
+                    <title>Studies reveal nearly 10-fold higher neurodegeneration risk in sleep behavior disorder</title>
+                    <description>The Faculty of Medicine (CU Medicine) at The Chinese University of Hong Kong (CUHK) has revealed in its latest prospective study that patients with &quot;idiopathic/isolated rapid eye movement sleep behavior disorder&quot; (iRBD) face a nearly 10-fold higher risk of developing neurodegenerative diseases—such as Parkinson&#039;s disease (PD) and dementia. Nearly 80% of iRBD patients developed a neurodegenerative disease after 13 years of follow-up. Further research also found that changes in the gut microbiome and dietary habits in iRBD patients are associated with neurodegenerative disease progression.</description>
+                    <link>https://medicalxpress.com/news/2026-12-reveal-higher-neurodegeneration-behavior-disorder.html</link>
+                    <category>Sleep &amp; Recovery</category>                    <pubDate>Mon, 07 Dec 2026 17:40:04 EST</pubDate>
+                    <guid isPermaLink="false">news715875422</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/neurodegenerative-diso-1.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Flu is surging across the US, fueled by shopping and holiday gatherings</title>
-                    <description>Flu season is intensifying, with more than half the states reporting high levels of viral activity.</description>
-                    <link>https://medicalxpress.com/news/2026-12-flu-surging-fueled-holiday.html</link>
-                    <category></category>
-                    <pubDate>Sat, 05 Dec 2026 05:30:57 EST</pubDate>
-                    <guid isPermaLink="false">news715671024</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/flu-season-3.jpg" width="90" height="90" />
+                    <title>Estrogen helps bladder cells fend off bacteria that cause most UTIs</title>
+                    <description>Estrogen delivered directly into bladder cells using targeted nanogels strengthens the cells&#039; natural defenses against bacteria that cause urinary tract infections (UTIs), according to a new study by researchers at the University of Colorado Anschutz. The findings could help scientists develop new ways to prevent recurring infections, particularly in postmenopausal women.</description>
+                    <link>https://medicalxpress.com/news/2026-12-estrogen-bladder-cells-fend-bacteria.html</link>
+                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Mon, 07 Dec 2026 17:30:03 EST</pubDate>
+                    <guid isPermaLink="false">news715885681</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/hand-on-bladder.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>These 4 superbugs are urgent threats to public health: Q&amp;A with infectious disease expert</title>
-                    <description>A recent report from the Centers for Disease Control and Prevention (CDC) flagged four superbugs—in this case, three bacteria resistant to antibiotics and a fungus resistant to antifungal drugs—as urgent threats to public health. It&#039;s the first Antimicrobial Resistance Threats Report published since before the COVID-19 pandemic, and it states the pathogens cause 9.7 million infections and more than 50,000 deaths in the U.S. per year.</description>
-                    <link>https://medicalxpress.com/news/2026-12-superbugs-urgent-threats-health-qa.html</link>
-                    <category></category>
-                    <pubDate>Fri, 04 Dec 2026 23:20:02 EST</pubDate>
-                    <guid isPermaLink="false">news715601682</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2021/escherichiac.jpg" width="90" height="90" />
+                    <title>E-cigarette use linked to greater subfoveal choroidal thickness, thinner outer retina</title>
+                    <description>Exclusive electronic cigarette use is associated with greater subfoveal choroidal thickness (SFCT) and lower outer retinal thickness compared with nonsmoking, according to a study published in JAMA Ophthalmology.</description>
+                    <link>https://medicalxpress.com/news/2026-12-cigarette-linked-greater-subfoveal-choroidal.html</link>
+                    <category>Healthy living</category>                    <pubDate>Mon, 07 Dec 2026 17:20:08 EST</pubDate>
+                    <guid isPermaLink="false">news715855984</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2022/e-cigarette.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>New tools could improve breast cancer detection and help doctors tailor treatment</title>
-                    <description>Breast cancer remains one of the most devastating diseases worldwide. Approximately 1 in 8 women will be diagnosed with breast cancer during her lifetime, and the disease claims hundreds of thousands of lives each year.</description>
-                    <link>https://medicalxpress.com/news/2026-12-tools-breast-cancer-doctors-tailor.html</link>
-                    <category></category>
-                    <pubDate>Fri, 04 Dec 2026 22:20:04 EST</pubDate>
-                    <guid isPermaLink="false">news715589725</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/hope-on-the-horizon.jpg" width="90" height="90" />
+                    <title>New 3D‑printed sensor may distinguish dengue from Zika and chikungunya in just 15 minutes</title>
+                    <description>For anyone who arrives at a health clinic during the summer in Brazil with a high fever, body aches and skin rashes, the question seems simple: Is it dengue? In practice, it&#039;s hard to answer.</description>
+                    <link>https://medicalxpress.com/news/2026-12-3dprinted-sensor-distinguish-dengue-zika.html</link>
+                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Mon, 07 Dec 2026 17:20:01 EST</pubDate>
+                    <guid isPermaLink="false">news715875337</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/new-3dprinted-sensor-m.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Lung cancer survival in NSW has nearly doubled in the last 25 years. Here&#039;s what&#039;s changed</title>
-                    <description>Lung cancer has long been one of Australia&#039;s deadliest cancers. But a new study reveals that more people are living longer after diagnosis than ever before, thanks to advancements such as earlier detection and progress in tobacco control.</description>
-                    <link>https://medicalxpress.com/news/2026-12-lung-cancer-survival-nsw-years.html</link>
-                    <category></category>
-                    <pubDate>Fri, 04 Dec 2026 21:40:01 EST</pubDate>
-                    <guid isPermaLink="false">news715602442</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2023/lung-cancer.jpg" width="90" height="90" />
+                    <title>Research highlights airline food accessibility challenges for passengers with dysphagia</title>
+                    <description>For millions of people who have trouble swallowing food, even eating on a plane can pose a challenge other travelers may not think about. Most foods look perfectly fine but are very hard to eat, limiting travelers&#039; options when airlines don&#039;t meet their needs.</description>
+                    <link>https://medicalxpress.com/news/2026-12-highlights-airline-food-accessibility-passengers.html</link>
+                    <category>Nutrition &amp; Healthy eating</category>                    <pubDate>Mon, 07 Dec 2026 17:10:03 EST</pubDate>
+                    <guid isPermaLink="false">news715883761</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/research-highlights-ai.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Lifestyle-linked disease rates are dropping among First Nations people</title>
-                    <description>The rate of disease burden attributable to risk factors among First Nations people fell by 12% between 2011 and 2022, after accounting for population growth and aging, according to new modeling from the Australian Institute of Health and Welfare (AIHW).</description>
-                    <link>https://medicalxpress.com/news/2026-12-lifestyle-linked-disease-nations-people.html</link>
-                    <category></category>
-                    <pubDate>Fri, 04 Dec 2026 21:20:01 EST</pubDate>
-                    <guid isPermaLink="false">news715601671</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/lifestyle-linked-disea.jpg" width="90" height="90" />
+                    <title>Study sheds light on MIC60 protein&#039;s essential function in mitochondria</title>
+                    <description>Removing the protein MIC60, a cornerstone of mitochondrial architecture, from cells is lethal, making the protein tremendously difficult to study. To address this challenge, St. Jude Children&#039;s Research Hospital scientists created a model system that allows for tissue-specific control of MIC60 expression. Using this model, the researchers determined that removing MIC60 in the liver causes liver damage and misshapen mitochondria. They also evaluated MIC60&#039;s different structural components to identify which were essential to its function.</description>
+                    <link>https://medicalxpress.com/news/2026-12-mic60-protein-essential-function-mitochondria.html</link>
+                                        <pubDate>Mon, 07 Dec 2026 17:00:05 EST</pubDate>
+                    <guid isPermaLink="false">news715875241</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/study-sheds-light-on-m.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Global temperatures have soared to a new—and worrisome—record</title>
-                    <description>Global warming has entered alarming new territory, scientists say. Average global temperatures have stayed more than 2 degrees Celsius (3.6 degrees Fahrenheit) above preindustrial levels for 12 straight days, the first streak of its kind on record, The New York Times reports.</description>
-                    <link>https://medicalxpress.com/news/2026-12-global-temperatures-soared-worrisome.html</link>
-                    <category></category>
-                    <pubDate>Fri, 04 Dec 2026 20:20:03 EST</pubDate>
-                    <guid isPermaLink="false">news715589865</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2024/hot-day-1.jpg" width="90" height="90" />
+                    <title>How soon should you eat after exercising? Here&#039;s what a fitness expert wants you to know</title>
+                    <description>What you eat after you work out may be just as important as the workout itself if you have certain goals you want to achieve. But how soon after your workout do you need to eat? This is a question that continues to be hotly debated by fitness fanatics. Many insist you need to refuel between 30 minutes and two hours after a workout—otherwise all of your hard work will go to waste.</description>
+                    <link>https://medicalxpress.com/news/2026-12-expert.html</link>
+                    <category>Nutrition &amp; Healthy eating</category>                    <pubDate>Mon, 07 Dec 2026 17:00:03 EST</pubDate>
+                    <guid isPermaLink="false">news715869441</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/senior-with-protein-sh.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Study explores vision health trends in diabetes over two decades</title>
-                    <description>From 1997 to 2006, there was a decline in the prevalence of vision difficulty among U.S. adults with diabetes, followed by a period of stability through 2024, according to a study published online in JAMA Ophthalmology.</description>
-                    <link>https://medicalxpress.com/news/2026-12-explores-vision-health-trends-diabetes.html</link>
-                    <category></category>
-                    <pubDate>Fri, 04 Dec 2026 19:40:02 EST</pubDate>
-                    <guid isPermaLink="false">news715590784</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2025/eye-exam-2.jpg" width="90" height="90" />
+                    <title>AI tools have limits when interpreting medical research, study shows</title>
+                    <description>AI tools are widely used in medicine, but can they parse and interpret medical findings? Only sometimes, according to new research from Princeton Engineering posted to the arXiv preprint server.</description>
+                    <link>https://medicalxpress.com/news/2026-12-ai-tools-limits-medical.html</link>
+                                        <pubDate>Mon, 07 Dec 2026 16:40:06 EST</pubDate>
+                    <guid isPermaLink="false">news715874905</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2022/doctors-in-hallway.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Conflicts accelerate the rise of multidrug-resistant pathogens</title>
-                    <description>Conflicts increase both the emergence and spread of pathogens that are resistant to antibiotics. This is largely due to their negative impact on health care systems: large numbers of wounded patients, unnecessary antibiotic use, limited hygiene measures and disrupted water supplies in conflict zones.</description>
-                    <link>https://medicalxpress.com/news/2026-12-conflicts-multidrug-resistant-pathogens.html</link>
-                    <category></category>
-                    <pubDate>Fri, 04 Dec 2026 18:30:01 EST</pubDate>
-                    <guid isPermaLink="false">news715585115</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/conflicts-accelerate-t.jpg" width="90" height="90" />
+                    <title>Greener anesthesia without compromising patient care</title>
+                    <description>An international collaboration of pediatric anesthesia groups reduced greenhouse gas emissions from inhaled anesthetics by 63%, on average, according to findings published in November in the journal Anesthesiology. Their efforts show that coordinated changes in clinical practices can substantially lower emissions.</description>
+                    <link>https://medicalxpress.com/news/2026-12-greener-anesthesia-compromising-patient.html</link>
+                                        <pubDate>Mon, 07 Dec 2026 16:40:02 EST</pubDate>
+                    <guid isPermaLink="false">news715869146</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/greener-anesthesia-wit.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Metastatic breast cancer patients survive years longer after experimental treatment</title>
-                    <description>Patients with an advanced form of metastatic breast cancer had a median survival more than eight times the historical median in a new clinical trial led by Northwestern University, Moffitt Cancer Center in Florida and the University of Utah.</description>
-                    <link>https://medicalxpress.com/news/2026-12-metastatic-breast-cancer-patients-survive.html</link>
-                    <category></category>
-                    <pubDate>Fri, 04 Dec 2026 17:40:01 EST</pubDate>
-                    <guid isPermaLink="false">news715613603</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/injection-6.jpg" width="90" height="90" />
+                    <title>Shortage of primary care physicians hits rural communities hardest</title>
+                    <description>Dr. Shannon Dowler lives on the side of a mountain in western North Carolina, working as a family doctor in a very rural region of the United States.</description>
+                    <link>https://medicalxpress.com/news/2026-12-shortage-primary-physicians-rural-communities.html</link>
+                                        <pubDate>Mon, 07 Dec 2026 16:30:04 EST</pubDate>
+                    <guid isPermaLink="false">news715880761</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2024/health.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Ultra-processed food gets a draft federal definition, and school meals could get more protein</title>
-                    <description>For the first time, the federal government has spelled out what makes a food ultra-processed.</description>
-                    <link>https://medicalxpress.com/news/2026-12-ultra-food-federal-definition-school.html</link>
-                    <category></category>
-                    <pubDate>Fri, 04 Dec 2026 17:00:01 EST</pubDate>
-                    <guid isPermaLink="false">news715590310</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/ultra-processed-food-g.jpg" width="90" height="90" />
+                    <title>Population shift underlying recent decline in major depressive episode prevalence in teens</title>
+                    <description>The decline in the prevalence of major depressive episodes (MDE) among adolescents from 2021 to 2024 suggests a broad-based population shift, according to a research letter published online in JAMA Psychiatry.</description>
+                    <link>https://medicalxpress.com/news/2026-12-population-shift-underlying-decline-major.html</link>
+                    <category>Psychology &amp; Mental health</category>                    <pubDate>Mon, 07 Dec 2026 16:20:08 EST</pubDate>
+                    <guid isPermaLink="false">news715848725</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/depressed-teenager.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Decoding dysfunction in aging lungs</title>
-                    <description>The lungs&#039; most important immune cells responsible for maintaining healthy airways—alveolar macrophages—become more inflammatory with age, likely explaining why older adults have a harder time fighting off infections, a team led by Texas Biomedical Research Institute reports in Nature Communications.</description>
-                    <link>https://medicalxpress.com/news/2026-12-decoding-dysfunction-aging-lungs.html</link>
-                    <category></category>
-                    <pubDate>Fri, 04 Dec 2026 16:20:06 EST</pubDate>
-                    <guid isPermaLink="false">news715615424</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/decoding-dysfunction-i.jpg" width="90" height="90" />
+                    <title>How nerve fibers can be protected in multiple sclerosis</title>
+                    <description>A study conducted in mice has identified a protein in nerve fibers that could offer a promising new target for protecting against the lasting neurological damage caused by multiple sclerosis—a chronic autoimmune condition in which signals between the brain and the rest of the body are disrupted.</description>
+                    <link>https://medicalxpress.com/news/2026-12-nerve-fibers-multiple-sclerosis.html</link>
+                                        <pubDate>Mon, 07 Dec 2026 16:20:04 EST</pubDate>
+                    <guid isPermaLink="false">news715874795</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/how-nerve-fibers-can-b.jpg" width="90" height="90" />
                                     </item>
-                    </channel>
+                        </channel>
 </rss>
