@@ -487,8 +487,7 @@ async function invokeExternalService(token, context, onProgress = () => { }) {
   onProgress('Creating project in Workfront…');
   // eslint-disable-next-line no-console
   console.log('[task-management] Calling service →', resolvedUrl);
-  alert(resolvedUrl);
-  alert(JSON.stringify(resolvedPayload));
+
   const resp = await fetch(resolvedUrl, {
     method: 'POST',
     headers: {
