@@ -437,15 +437,14 @@ const REVIEW_SLOW_HINT = 'About to finish... just a few more seconds...';
 /* ── External service call ───────────────────────────────────────────── */
 
 async function invokeExternalService(token, context, onProgress = () => { }) {
-alert("0");
   onProgress('Fetching page details…');
   // eslint-disable-next-line no-console
   console.log('[task-management] DA SDK context →', JSON.stringify(context, null, 2));
-alert("1");
+
   const { org, repo, path } = resolveOrgRepo(context);
   // eslint-disable-next-line no-console
   console.log('[task-management] Resolved →', { org, repo, path });
-alert("2");
+
   onProgress('Collecting user details…');
   const [profile, config] = await Promise.all([
     fetchUserProfile(token),
@@ -455,14 +454,14 @@ alert("2");
       return { externalServiceUrl: '', externalServicePayload: '' };
     }),
   ]);
-alert("3");
+
   const resolvedUrl = config.externalServiceUrl;
   if (!resolvedUrl) {
     throw new Error(
       'External service URL is not configured. Add an "external-service-url" entry to /config/placeholders.json.',
     );
   }
-alert("4");
+
   let resolvedPayload;
   if (config.externalServicePayload) {
     try {
@@ -472,7 +471,7 @@ alert("4");
       console.warn('[task-management] Failed to parse custom payload, using default:', e);
     }
   }
-alert("5");
+
   if (!resolvedPayload) {
     resolvedPayload = {
       org,
@@ -482,13 +481,14 @@ alert("5");
       'user-email': profile.userEmail,
     };
   }
-alert("6");
+
   resolvedPayload.aemPageUrl = buildAemPageUrl(org, repo, path);
-alert("7");
+
   onProgress('Creating project in Workfront…');
   // eslint-disable-next-line no-console
   console.log('[task-management] Calling service →', resolvedUrl);
-alert("8");
+  alert(resolvedUrl);
+  alert(JSON.stringify(resolvedPayload));
   const resp = await fetch(resolvedUrl, {
     method: 'POST',
     headers: {
@@ -496,12 +496,12 @@ alert("8");
     },
     body: JSON.stringify(resolvedPayload),
   });
-alert("9");
+
   if (!resp.ok) {
     const errorBody = await resp.text();
     throw new Error(`External service error: ${resp.status} – ${errorBody}`);
   }
-alert("10");
+
   onProgress('Creating review task…');
   const result = await resp.json();
   onProgress('Assigning it to the user…');
