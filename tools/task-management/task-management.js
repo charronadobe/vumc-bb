@@ -440,11 +440,11 @@ async function invokeExternalService(token, context, onProgress = () => { }) {
   onProgress('Fetching page details…');
   // eslint-disable-next-line no-console
   console.log('[task-management] DA SDK context →', JSON.stringify(context, null, 2));
-
+alert("1");
   const { org, repo, path } = resolveOrgRepo(context);
   // eslint-disable-next-line no-console
   console.log('[task-management] Resolved →', { org, repo, path });
-
+alert("2");
   onProgress('Collecting user details…');
   const [profile, config] = await Promise.all([
     fetchUserProfile(token),
@@ -454,14 +454,14 @@ async function invokeExternalService(token, context, onProgress = () => { }) {
       return { externalServiceUrl: '', externalServicePayload: '' };
     }),
   ]);
-
+alert("3");
   const resolvedUrl = config.externalServiceUrl;
   if (!resolvedUrl) {
     throw new Error(
       'External service URL is not configured. Add an "external-service-url" entry to /config/placeholders.json.',
     );
   }
-
+alert("4");
   let resolvedPayload;
   if (config.externalServicePayload) {
     try {
@@ -471,7 +471,7 @@ async function invokeExternalService(token, context, onProgress = () => { }) {
       console.warn('[task-management] Failed to parse custom payload, using default:', e);
     }
   }
-
+alert("5");
   if (!resolvedPayload) {
     resolvedPayload = {
       org,
@@ -481,13 +481,13 @@ async function invokeExternalService(token, context, onProgress = () => { }) {
       'user-email': profile.userEmail,
     };
   }
-
+alert("6");
   resolvedPayload.aemPageUrl = buildAemPageUrl(org, repo, path);
-
+alert("7");
   onProgress('Creating project in Workfront…');
   // eslint-disable-next-line no-console
   console.log('[task-management] Calling service →', resolvedUrl);
-
+alert("8");
   const resp = await fetch(resolvedUrl, {
     method: 'POST',
     headers: {
@@ -495,12 +495,12 @@ async function invokeExternalService(token, context, onProgress = () => { }) {
     },
     body: JSON.stringify(resolvedPayload),
   });
-
+alert("9");
   if (!resp.ok) {
     const errorBody = await resp.text();
     throw new Error(`External service error: ${resp.status} – ${errorBody}`);
   }
-
+alert("10");
   onProgress('Creating review task…');
   const result = await resp.json();
   onProgress('Assigning it to the user…');
@@ -732,7 +732,6 @@ class RefDemoTaskManagement extends LitElement {
         this.context,
         (message) => this.handleServiceProgress(message),
       );
-      alert("run succeeded");
       this.advanceProgressTo(REVIEW_PROGRESS_SEQUENCE.length - 1);
       this.setLoadingMessage('Done.');
       this._isSuccess = true;
