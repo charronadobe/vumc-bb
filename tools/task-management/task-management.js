@@ -732,6 +732,7 @@ class RefDemoTaskManagement extends LitElement {
         this.context,
         (message) => this.handleServiceProgress(message),
       );
+      alert("run succeeded");
       this.advanceProgressTo(REVIEW_PROGRESS_SEQUENCE.length - 1);
       this.setLoadingMessage('Done.');
       this._isSuccess = true;
