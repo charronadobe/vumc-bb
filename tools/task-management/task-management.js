@@ -437,6 +437,7 @@ const REVIEW_SLOW_HINT = 'About to finish... just a few more seconds...';
 /* ── External service call ───────────────────────────────────────────── */
 
 async function invokeExternalService(token, context, onProgress = () => { }) {
+alert("0");
   onProgress('Fetching page details…');
   // eslint-disable-next-line no-console
   console.log('[task-management] DA SDK context →', JSON.stringify(context, null, 2));
