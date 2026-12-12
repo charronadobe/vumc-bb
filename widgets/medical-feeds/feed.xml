@@ -1,280 +1,250 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
-<channel>
+    <channel>
                     <title>Medical Xpress - latest medical and health news stories</title>
             <link>https://medicalxpress.com/</link>
-            <language>en-us</language> 
+            <language>en-us</language>
             <description>Medical Xpress internet news portal provides the latest news on science including: Physics, Nanotechnology, Life Sciences, Space Science, Earth Science, Environment, Health and Medicine.</description>
 
                             <item>
-                    <title>Widely used pancreatic cancer biomarker may actually help deadly cancer spread</title>
-                    <description>Pancreatic cancer tops the list of cancers with the highest mortality rates. In the United States, the five-year survival rate is only 13%. Surprisingly, most of these deaths are not because of the pancreatic tumors themselves—they are because the cancer spreads, taking root in other nearby organs like the liver, in a process called metastasis.</description>
-                    <link>https://medicalxpress.com/news/2026-12-widely-pancreatic-cancer-biomarker-deadly.html</link>
-                    <category></category>
-                    <pubDate>Fri, 11 Dec 2026 04:16:06 EST</pubDate>
-                    <guid isPermaLink="false">news716184905</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/widely-used-pancreatic.jpg" width="90" height="90" />
+                    <title>Following the 4Ms: &#039;Age-friendly&#039; hospital care linked to better outcomes for older patients</title>
+                    <description>When an older adult is admitted to the hospital, clinicians aim to do more than treat the illness that brought them in. Care teams also want to help patients leave the hospital as strong, sharp and independent as possible.</description>
+                    <link>https://medicalxpress.com/news/2026-12-4ms-age-friendly-hospital-linked.html</link>
+                    <category>Healthy aging</category>                    <pubDate>Fri, 11 Dec 2026 22:20:01 EST</pubDate>
+                    <guid isPermaLink="false">news716218261</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/older-patient-hospital.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Study examines behavioral and neurophysiological indices of inhibitory control in amateur soccer players</title>
-                    <description>Inhibitory control is a critical component of executive function that may contribute to athletic performance. However, neurocognitive research in soccer has largely relied on general, non-sport-specific tasks. In a study published in Frontiers in Sports and Active Living, an Osaka Metropolitan University–led research group examined behavioral and neurophysiological indices of inhibitory control, specifically the N2 and P3 components of event-related potentials (ERPs), using visual, auditory and soccer-specific Go/No-go tasks, and investigated their relationships with physical fitness and technical–tactical performance in amateur collegiate soccer players.</description>
-                    <link>https://medicalxpress.com/news/2026-12-behavioral-neurophysiological-indices-inhibitory-amateur.html</link>
-                    <category></category>
-                    <pubDate>Thu, 10 Dec 2026 23:20:01 EST</pubDate>
-                    <guid isPermaLink="false">news716108358</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/to-go-or-not-to-go-stu.jpg" width="90" height="90" />
+                    <title>How to talk to a loved one about substance use: Lead with support</title>
+                    <description>A conversation with a family member or loved one struggling with addiction can prompt them to seek help.</description>
+                    <link>https://medicalxpress.com/news/2026-12-substance.html</link>
+                    <category>Psychology &amp; Mental health</category>                    <pubDate>Fri, 11 Dec 2026 22:00:04 EST</pubDate>
+                    <guid isPermaLink="false">news716216639</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/family-talk-1.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Q&amp;A: What happens when local anesthesia enters the bloodstream?</title>
-                    <description>Many people think of anesthesia as going to sleep. However, a large part of modern pain care relies on regional anesthesia, which involves numbing only the part of the body that needs it while the patient remains awake.</description>
-                    <link>https://medicalxpress.com/news/2026-12-qa-local-anesthesia-bloodstream.html</link>
-                    <category></category>
-                    <pubDate>Thu, 10 Dec 2026 21:40:04 EST</pubDate>
-                    <guid isPermaLink="false">news716116648</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/anesthesia-1.jpg" width="90" height="90" />
+                    <title>Coconut oil skin care does not reduce late-onset sepsis in extremely preterm babies, trial finds</title>
+                    <description>A large Australia–New Zealand trial led by researchers at The Kids Research Institute Australia, published in JAMA Network Open, has found that applying coconut oil to the skin of babies born before 28 weeks of pregnancy did not reduce their risk of late-onset sepsis.</description>
+                    <link>https://medicalxpress.com/news/2026-12-coconut-oil-skin-late-onset.html</link>
+                    <category>Children&#039;s health</category>                    <pubDate>Fri, 11 Dec 2026 21:40:04 EST</pubDate>
+                    <guid isPermaLink="false">news716217902</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2020/coconutoil.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Emergency departments rarely prescribe alcohol use disorder medications, study finds</title>
-                    <description>A new study by investigators from Mass General Brigham found that fewer than 1% of alcohol-related emergency department visits ended with a prescription for one or more of three medications used to treat alcohol use disorder (AUD). Results are published in Annals of Emergency Medicine.</description>
-                    <link>https://medicalxpress.com/news/2026-12-emergency-departments-rarely-alcohol-disorder.html</link>
-                    <category></category>
-                    <pubDate>Thu, 10 Dec 2026 21:00:01 EST</pubDate>
-                    <guid isPermaLink="false">news716143141</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2024/hospital-emergency-dep-1.jpg" width="90" height="90" />
+                    <title>Closing gaps in health between communities could cut Australia&#039;s disease burden by 14%</title>
+                    <description>Australia&#039;s total disease burden could be 14% lower if everyone experienced the same rate of disease burden as people living in the least socioeconomically disadvantaged areas, according to a new national study.</description>
+                    <link>https://medicalxpress.com/news/2026-12-gaps-health-communities-australia-disease.html</link>
+                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Fri, 11 Dec 2026 21:20:01 EST</pubDate>
+                    <guid isPermaLink="false">news716193702</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/addressing-disadvantag.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>WHO warns &#039;fragile&#039; progress against malaria could be lost</title>
-                    <description>Since the turn of the century, efforts to combat malaria have resulted in significant victories, most notably the prevention of 2.5 billion cases and 15 million deaths.</description>
-                    <link>https://medicalxpress.com/news/2026-12-fragile-malaria-lost.html</link>
-                    <category></category>
-                    <pubDate>Thu, 10 Dec 2026 20:40:04 EST</pubDate>
-                    <guid isPermaLink="false">news716137324</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/a-chart-explaining-the.jpg" width="90" height="90" />
+                    <title>Routine HIV care can also help patients manage high blood pressure</title>
+                    <description>In Africa, people with HIV are living much longer due to expanded access to antiretroviral therapy. However, this increase in life expectancy is accompanied by a rise in other chronic conditions, including cardiovascular disease (CVD), such as heart attack, stroke, heart failure and peripheral arterial disease.</description>
+                    <link>https://medicalxpress.com/news/2026-12-routine-hiv-patients-high-blood.html</link>
+                    <category>HIV &amp; AIDS</category>                    <pubDate>Fri, 11 Dec 2026 21:00:03 EST</pubDate>
+                    <guid isPermaLink="false">news716217483</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2019/1-lagosnigeria.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Six changes families can make to help kids move more</title>
-                    <description>One of many challenges of parenting can be getting your kids to move more. We know this is important for their health and mental well-being. It&#039;s also linked to reduced aggressive behavior in children and teens.</description>
-                    <link>https://medicalxpress.com/news/2026-12-families-kids.html</link>
-                    <category></category>
-                    <pubDate>Thu, 10 Dec 2026 20:20:01 EST</pubDate>
-                    <guid isPermaLink="false">news716127765</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/child-on-playground.jpg" width="90" height="90" />
+                    <title>Florida set to avoid the cost of new federal health insurance rules—but only because it insures fewer people</title>
+                    <description>More than 5 million U.S. adults could lose Medicaid coverage by 2034 because of new work requirements in the 44 expansion and waiver states. That&#039;s according to an estimate from the Congressional Budget Office.</description>
+                    <link>https://medicalxpress.com/news/2026-12-florida-federal-health-people.html</link>
+                                        <pubDate>Fri, 11 Dec 2026 20:40:01 EST</pubDate>
+                    <guid isPermaLink="false">news716216703</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/the-gap-between-new-yo.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>The toll of adversity in childhood is already apparent by age 8, research shows</title>
-                    <description>Researchers have long explored how troubled childhoods can leave people facing higher health risks as adults—whether for addiction, depression or heart disease.</description>
-                    <link>https://medicalxpress.com/news/2026-12-toll-adversity-childhood-apparent-age.html</link>
-                    <category></category>
-                    <pubDate>Thu, 10 Dec 2026 20:00:02 EST</pubDate>
-                    <guid isPermaLink="false">news716130319</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/upset-kid-1.jpg" width="90" height="90" />
+                    <title>Comorbidity profiles linked to increased major depression risk in psoriasis</title>
+                    <description>Baseline comorbidity profiles are associated with an increased risk for major depressive disorder (MDD) in patients with psoriasis, according to a study published online Dec. 7 in the Journal of Affective Disorders.</description>
+                    <link>https://medicalxpress.com/news/2026-12-comorbidity-profiles-linked-major-depression.html</link>
+                    <category>Psychology &amp; Mental health</category>                    <pubDate>Fri, 11 Dec 2026 20:20:02 EST</pubDate>
+                    <guid isPermaLink="false">news716216581</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2025/psoriasis.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>AI scribes are coming to your hospital bedside, raising questions about privacy, accuracy and consent</title>
-                    <description>Imagine you&#039;re recovering from surgery in the hospital. Your nurse comes in to check your incision, takes out a hospital-provided smartphone and asks if it&#039;s OK to record your conversation using an AI scribe. The nurse explains that this software listens as the two of you talk and uses artificial intelligence to draft notes for your medical record, so nurses can spend less time typing.</description>
-                    <link>https://medicalxpress.com/news/2026-12-ai-scribes-hospital-bedside-privacy.html</link>
-                    <category></category>
-                    <pubDate>Thu, 10 Dec 2026 19:50:01 EST</pubDate>
-                    <guid isPermaLink="false">news716129622</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/bedside-nurse-with-pho.jpg" width="90" height="90" />
+                    <title>Cheaper diagnostic panel can reveal mosquito-borne viruses</title>
+                    <description>When widespread fever breaks out in rural parts of sub-Saharan Africa, clinics rarely test for anything but malaria and sometimes typhoid fever.</description>
+                    <link>https://medicalxpress.com/news/2026-12-cheaper-diagnostic-panel-reveal-mosquito.html</link>
+                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Fri, 11 Dec 2026 20:00:01 EST</pubDate>
+                    <guid isPermaLink="false">news716216286</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/mosquito-1.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>A new potential therapeutic target to understand and treat a rare leukodystrophy</title>
-                    <description>Identifying a new therapeutic target is one of the first steps in transforming basic scientific knowledge into future treatments. A recent study led by Raúl Estévez, from IDIBELL, the Faculty of Medicine and Health Sciences and the Institute of Neurosciences (UBneuro), and the CIBER for Rare Diseases (CIBERER), identified a new molecular mechanism that regulates the activity of the VRAC channel, which is essential for maintaining fluid balance and cell volume in the brain.</description>
-                    <link>https://medicalxpress.com/news/2026-12-potential-therapeutic-rare-leukodystrophy.html</link>
-                    <category></category>
-                    <pubDate>Thu, 10 Dec 2026 19:20:05 EST</pubDate>
-                    <guid isPermaLink="false">news716129286</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/a-new-potential-therap.jpg" width="90" height="90" />
+                    <title>Fatigue measurements highlight driving risks for trainee doctors heading home after night shifts</title>
+                    <description>New research from Australia shows that, in a group of young anesthesiology trainees who wore actigraphy devices to accurately estimate their alertness in real time, up to a third of overnight hospital shifts end with the trainees&#039; alertness severely impaired just as they would drive home. The impairment is similar to that caused by unsafe blood alcohol levels.</description>
+                    <link>https://medicalxpress.com/news/2026-12-fatigue-highlight-trainee-doctors-home.html</link>
+                    <category>Sleep &amp; Recovery</category>                    <pubDate>Fri, 11 Dec 2026 19:40:03 EST</pubDate>
+                    <guid isPermaLink="false">news716215861</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/tired-doctor-1.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Our immune systems remember viruses, but we can still get infected again</title>
-                    <description>If you&#039;ve ever spent a week recovering from the flu only to catch it again the following winter, you might wonder why your immune system hasn&#039;t learned from the experience.</description>
-                    <link>https://medicalxpress.com/news/2026-12-immune-viruses-infected.html</link>
-                    <category></category>
-                    <pubDate>Thu, 10 Dec 2026 19:00:02 EST</pubDate>
-                    <guid isPermaLink="false">news716128995</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/sore-throat.jpg" width="90" height="90" />
+                    <title>The promise—and potential perils—of peptides</title>
+                    <description>Peptides are the latest buzzword in health and wellness. The U.S. Department of Health and Human Services recently relaxed its enforcement rules, allowing compounding pharmacies to produce and distribute six peptides that have not been approved by the Food and Drug Administration (FDA).</description>
+                    <link>https://medicalxpress.com/news/2026-12-potential-perils-peptides.html</link>
+                    <category>Healthy living</category>                    <pubDate>Fri, 11 Dec 2026 19:20:04 EST</pubDate>
+                    <guid isPermaLink="false">news716215082</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/peptides-1.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Childhood obesity threatens the long‑term health of younger generations—and it&#039;s on the rise around the world</title>
-                    <description>In the U.S., more than 21% of children and adolescents ages 2 through 19 have obesity—that is, excessive fat accumulation that presents a risk to a person&#039;s health.</description>
-                    <link>https://medicalxpress.com/news/2026-12-childhood-obesity-threatens-longterm-health.html</link>
-                    <category></category>
-                    <pubDate>Thu, 10 Dec 2026 18:40:01 EST</pubDate>
-                    <guid isPermaLink="false">news716128416</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/cereal.jpg" width="90" height="90" />
+                    <title>CDC report captures pertussis incidence from 2010 to 2025</title>
+                    <description>Following a peak in pertussis cases in 2012, incidence declined during the COVID-19 pandemic, then increased, while disease severity remained unchanged, according to research published in the U.S. Centers for Disease Control and Prevention&#039;s Morbidity and Mortality Weekly Report.</description>
+                    <link>https://medicalxpress.com/news/2026-12-cdc-captures-pertussis-incidence.html</link>
+                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Fri, 11 Dec 2026 19:00:04 EST</pubDate>
+                    <guid isPermaLink="false">news716193096</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2016/56def3c60929b.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Brain stimulation combined with nutrition education reduces food cravings in women with obesity</title>
-                    <description>Just five days of noninvasive brain stimulation, combined with nutrition education sessions, reduced intense food cravings in women with obesity. The results come from a pilot study conducted by researchers at the Ribeirão Preto Medical School of the University of São Paulo (FMRP-USP) in Brazil and published in the journal Physiology &amp; Behavior.</description>
-                    <link>https://medicalxpress.com/news/2026-12-brain-combined-nutrition-food-cravings.html</link>
-                    <category></category>
-                    <pubDate>Thu, 10 Dec 2026 18:30:05 EST</pubDate>
-                    <guid isPermaLink="false">news716128372</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/brain-stimulation-comb.jpg" width="90" height="90" />
+                    <title>Patients&#039; struggle with pain after heart failure represents a considerable additional burden in everyday life</title>
+                    <description>Erlend Holthe from the Department of Public Health and Nursing at the Norwegian University of Science and Technology (NTNU) has conducted a study to investigate changes in pain levels for patients before and after attending an outpatient program following an acute heart failure event. &quot;This kind of pain can worsen the condition and should be addressed more effectively during follow-up care,&quot; says Holthe.</description>
+                    <link>https://medicalxpress.com/news/2026-12-patients-struggle-pain-heart-failure.html</link>
+                                        <pubDate>Fri, 11 Dec 2026 18:40:02 EST</pubDate>
+                    <guid isPermaLink="false">news716214961</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/chest-pain-1.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Scientists establish new vivax malaria research model to accelerate development of vaccines and treatments</title>
-                    <description>Scientists at the Department of Paediatrics at the University of Oxford and Radboud university medical center (Radboudumc) in the Netherlands, as part of the OptiViVax Consortium, have developed a new experimental model of Plasmodium vivax malaria, overcoming a longstanding challenge in efforts to develop vaccines and treatments against the disease.</description>
-                    <link>https://medicalxpress.com/news/2026-12-scientists-vivax-malaria-vaccines-treatments.html</link>
-                    <category></category>
-                    <pubDate>Thu, 10 Dec 2026 18:30:01 EST</pubDate>
-                    <guid isPermaLink="false">news715513953</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-establish-n-1.jpg" width="90" height="90" />
+                    <title>Researchers identify SMYD3-driven GSDMD methylation as key switch for pyroptosis and inflammatory responses</title>
+                    <description>Gasdermin D (GSDMD) serves as the core executioner of pyroptosis downstream of inflammasome activation. Its activation must be tightly regulated to trigger pyroptosis efficiently while preventing excessive inflammation. Although multiple post-translational modifications (PTMs) modulate GSDMD function, the contribution of methylation to its activation remains incompletely understood.</description>
+                    <link>https://medicalxpress.com/news/2026-12-smyd3-driven-gsdmd-methylation-key.html</link>
+                                        <pubDate>Fri, 11 Dec 2026 18:20:04 EST</pubDate>
+                    <guid isPermaLink="false">news716214904</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-identify-s-5.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Common drugs promote cell death pathway that could be utilized to overcome radiation resistance</title>
-                    <description>New findings from researchers at The University of Texas MD Anderson Cancer Center reveal a strategy to overcome resistance to radiation therapy using medications already approved by the Food and Drug Administration (FDA) for other conditions.</description>
-                    <link>https://medicalxpress.com/news/2026-12-common-drugs-cell-death-pathway.html</link>
-                    <category></category>
-                    <pubDate>Thu, 10 Dec 2026 18:20:01 EST</pubDate>
-                    <guid isPermaLink="false">news716143021</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/new-understanding-of-c.jpg" width="90" height="90" />
+                    <title>Q&amp;A: Fewer Illinois kids are ending up in the ER for mental health crises, study finds</title>
+                    <description>After years of alarming headlines about the mental health of children and teens, there may finally be a bit of good news. Acute mental health–related hospital visits among Illinois youth fell 13% between 2016 and 2024, reports a new Northwestern University study published in the Western Journal of Emergency Medicine.</description>
+                    <link>https://medicalxpress.com/news/2026-12-qa-illinois-kids-er-mental.html</link>
+                    <category>Children&#039;s health</category>                    <pubDate>Fri, 11 Dec 2026 18:00:04 EST</pubDate>
+                    <guid isPermaLink="false">news716213304</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/city-kids.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Who am I now? How chronic pain shapes a young person&#039;s sense of self</title>
-                    <description>A new way to measure how chronic pain affects young people&#039;s sense of who they are, capturing aspects of living with pain that conventional assessments overlook, has been developed by researchers at the University of Bath.</description>
-                    <link>https://medicalxpress.com/news/2026-12-chronic-pain-young-person.html</link>
-                    <category></category>
-                    <pubDate>Thu, 10 Dec 2026 18:10:01 EST</pubDate>
-                    <guid isPermaLink="false">news716128062</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/young-person-upset.jpg" width="90" height="90" />
+                    <title>Genetic study of idiopathic nephrotic syndrome reveals new path toward precision medicine</title>
+                    <description>Genetic testing in patients with idiopathic nephrotic syndrome (INS) uncovered hidden inherited causes of disease, identified patients at higher risk of kidney failure and helped predict serious complications such as blood clots and heart disease.</description>
+                    <link>https://medicalxpress.com/news/2026-12-genetic-idiopathic-nephrotic-syndrome-reveals.html</link>
+                                        <pubDate>Fri, 11 Dec 2026 17:40:06 EST</pubDate>
+                    <guid isPermaLink="false">news716212861</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/genetic-study-of-idiop.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Nearly 30% of US adolescents and young adults spend 9 or more hours a day on screens for entertainment</title>
-                    <description>Nearly one in three U.S. adolescents and young adults engage in heavy screen use, with some spending nine or more hours on screens for entertainment in a single day or at least 60 hours during the previous week, according to new research in JAMA Pediatrics.</description>
-                    <link>https://medicalxpress.com/news/2026-12-adolescents-young-adults-hours-day.html</link>
-                    <category></category>
-                    <pubDate>Thu, 10 Dec 2026 18:00:10 EST</pubDate>
-                    <guid isPermaLink="false">news716140621</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2025/teen-phone.jpg" width="90" height="90" />
+                    <title>Health insurer denied your claim? Here&#039;s how to file and win your appeal</title>
+                    <description>Health insurers deny about 1 in 5 claims, and while many appeals will succeed, most patients never file them, a physician who runs an insurance appeals company says. HealthDay sat down for an interview at the HLTH 2026 conference with Dr. Warris Bokhari, CEO and co-founder of the appeals company Claimable, to learn why denials happen and what patients can do about them. Bokhari is a physician who worked as an anesthesiologist in an intensive care unit in London before leaving day-to-day practice for the technology sector.</description>
+                    <link>https://medicalxpress.com/news/2026-12-health-denied-appeal.html</link>
+                                        <pubDate>Fri, 11 Dec 2026 17:20:02 EST</pubDate>
+                    <guid isPermaLink="false">news716193107</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/health-insurance-2.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Robot holds probe steadier than human operators in optical tissue scans</title>
-                    <description>During cancer surgery, removing diseased tissue while preserving healthy structures can depend on accurately identifying where one ends and the other begins. Optical techniques such as diffuse reflectance spectroscopy can help by measuring how tissue absorbs and scatters light. But bringing these methods into robotic surgery presents a practical problem: the pressure of the optical probe against tissue can affect the measurement. Too much force can also damage tissue.</description>
-                    <link>https://medicalxpress.com/news/2026-12-robot-probe-steadier-human-optical.html</link>
-                    <category></category>
-                    <pubDate>Thu, 10 Dec 2026 17:40:03 EST</pubDate>
-                    <guid isPermaLink="false">news716127961</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/a-steadier-touch-for-r.jpg" width="90" height="90" />
+                    <title>How scientists are helping hospitals catch infections before they spread</title>
+                    <description>Two hospitalized patients develop infections caused by the same kind of bacterium. They were treated in different hospital units, perhaps days apart. Their infections may seem unrelated. But what if both patients were infected by the same contaminated medical device, water source or batch of medication?</description>
+                    <link>https://medicalxpress.com/news/2026-12-scientists-hospitals-infections.html</link>
+                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Fri, 11 Dec 2026 17:10:01 EST</pubDate>
+                    <guid isPermaLink="false">news716212117</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/infection-scientist.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>A symphony against diabetes: Two molecular pathways unite to safeguard insulin-producing cells</title>
-                    <description>Every meal sets off a molecular symphony within our bodies. Beyond their traditional role in digesting dietary fats, bile acids act as powerful signaling molecules that help regulate metabolism. But could these same molecular signals also hold the key to protecting insulin-producing cells from diabetes-related damage? By uncovering how FXR, a bile acid–responsive receptor, and BET proteins, regulators of gene expression, can be targeted together, researchers have identified a promising new strategy to protect pancreatic β cells from inflammatory stress.</description>
-                    <link>https://medicalxpress.com/news/2026-12-symphony-diabetes-molecular-pathways-safeguard.html</link>
-                    <category></category>
-                    <pubDate>Thu, 10 Dec 2026 17:40:01 EST</pubDate>
-                    <guid isPermaLink="false">news716135882</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/a-symphony-against-dia.jpg" width="90" height="90" />
+                    <title>Why your holiday memories keep changing—and how misremembering together can be a gift</title>
+                    <description>The roast is carved, the green beans are making their way around the table, and your brother, with a mouthful of mashed potatoes, says, &quot;Remember the year the yams caught fire?&quot;</description>
+                    <link>https://medicalxpress.com/news/2026-12-holiday-memories-misremembering-gift.html</link>
+                    <category>Psychology &amp; Mental health</category>                    <pubDate>Fri, 11 Dec 2026 16:40:04 EST</pubDate>
+                    <guid isPermaLink="false">news716211863</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/holiday-memories.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>&#039;Super peas&#039; uncover new link between gut microbiome and appetite control</title>
-                    <description>Wrinkled &quot;super peas&quot; can shape the microbiome in the first part of the small intestine in a way that triggers beneficial gut hormone changes, according to a unique analysis of this microbial community. Researchers from the Quadram Institute, Imperial College London and the John Innes Centre were involved in a study of the microbiome in the duodenum, the very first part of the small intestine, before and after people ate meals containing whole peas or meals made from pea flour.</description>
-                    <link>https://medicalxpress.com/news/2026-12-super-peas-uncover-link-gut.html</link>
-                    <category></category>
-                    <pubDate>Thu, 10 Dec 2026 17:20:08 EST</pubDate>
-                    <guid isPermaLink="false">news716130962</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/super-peas-uncover-new.jpg" width="90" height="90" />
+                    <title>Nearly 1 in 5 U.S. adults report depression: Do you know the signs?</title>
+                    <description>Think you might be struggling with depression? It&#039;s not always easy to recognize, but identifying the symptoms is the first step toward getting the help you need. Depression is a common mental health condition that affects millions of people, and U.S. rates remain close to record highs.</description>
+                    <link>https://medicalxpress.com/news/2026-12-adults-depression.html</link>
+                    <category>Psychology &amp; Mental health</category>                    <pubDate>Fri, 11 Dec 2026 16:20:01 EST</pubDate>
+                    <guid isPermaLink="false">news716193113</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2019/depression.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Phase 2 trial results lead to FDA approval of new brain cancer treatment</title>
-                    <description>The FDA granted accelerated approval on Dec. 3, 2026, to tirabrutinib, a targeted therapy for adults with relapsed or refractory primary central nervous system lymphoma (PCNSL), a rare and aggressive form of non-Hodgkin lymphoma that affects the central nervous system. Tracy Batchelor, MD, MPH, chair of the Department of Neurology at Mass General Brigham, served as the overall principal investigator of the multicenter clinical trial that provided the basis for the FDA approval.</description>
-                    <link>https://medicalxpress.com/news/2026-12-phase-trial-results-fda-brain.html</link>
-                    <category></category>
-                    <pubDate>Thu, 10 Dec 2026 17:20:06 EST</pubDate>
-                    <guid isPermaLink="false">news716127683</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/blister-pack-2.jpg" width="90" height="90" />
+                    <title>Financial difficulties linked to poorer sleep among students</title>
+                    <description>Students experiencing financial difficulties sleep less, are more likely to suffer from insomnia, and use sleeping medication more frequently than other students, according to a study from the Norwegian Institute of Public Health (NIPH) published in Sleep Epidemiology.</description>
+                    <link>https://medicalxpress.com/news/2026-12-financial-difficulties-linked-poorer-students.html</link>
+                    <category>Sleep &amp; Recovery</category>                    <pubDate>Fri, 11 Dec 2026 16:00:04 EST</pubDate>
+                    <guid isPermaLink="false">news716210362</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/young-person-studying.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Does the body remember lost weight? Inflammation in fat regained by former bariatric patients</title>
-                    <description>A new study from Ben-Gurion University of the Negev offers insights into the biological consequences associated with weight cycling (yo-yo dieting). Increased inflammation was found in the fat tissue regained by women who had lost a substantial amount of weight as a result of weight loss (bariatric) surgery. These women showed inflammation in their adipose tissue even though their tissue structure and clinical metabolic profiles were largely similar to those of women living with obesity but without such a history.</description>
-                    <link>https://medicalxpress.com/news/2026-12-body-lost-weight-inflammation-fat.html</link>
-                    <category></category>
-                    <pubDate>Thu, 10 Dec 2026 17:10:04 EST</pubDate>
-                    <guid isPermaLink="false">news716127642</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/does-the-body-remember.jpg" width="90" height="90" />
+                    <title>Neurology academy creates guidance designed to regain trust in science, medicine</title>
+                    <description>The American Academy of Neurology (AAN) has released guidance that uses the mnemonic TRUST to help clinicians restore patient confidence during visits.</description>
+                    <link>https://medicalxpress.com/news/2026-12-neurology-academy-guidance-regain-science.html</link>
+                                        <pubDate>Fri, 11 Dec 2026 15:40:03 EST</pubDate>
+                    <guid isPermaLink="false">news716210240</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/person-reading-news.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Biopsies detect significant prostate cancer in roughly half of patients tested 18 months after focal therapy</title>
-                    <description>New research from investigators at the UCLA Health Jonsson Comprehensive Cancer Center suggests that combining follow-up biopsies with clinical outcomes may provide a more complete picture of treatment effectiveness for men undergoing focal therapy, a less invasive treatment for prostate cancer that targets only the cancerous portion of the prostate.</description>
-                    <link>https://medicalxpress.com/news/2026-12-biopsies-significant-prostate-cancer-roughly.html</link>
-                    <category></category>
-                    <pubDate>Thu, 10 Dec 2026 17:00:04 EST</pubDate>
-                    <guid isPermaLink="false">news716129522</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/biopsies-and-patient-o.jpg" width="90" height="90" />
+                    <title>3 in 4 US adults agree that flu shots protect against severe influenza</title>
+                    <description>Some 73% of U.S. adults say this season&#039;s influenza vaccine reduces the risk of getting a severe case of flu, compared with 53% who say the same about the updated COVID-19 vaccine, according to a poll by the Annenberg Public Policy Center at the University of Pennsylvania.</description>
+                    <link>https://medicalxpress.com/news/2026-12-adults-flu-shots-severe-influenza.html</link>
+                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Fri, 11 Dec 2026 15:20:04 EST</pubDate>
+                    <guid isPermaLink="false">news716193215</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/3-in-4-us-adults-agree.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>AI models outperform human graders for predicting glaucoma status</title>
-                    <description>Machine learning (ML)-derived vertical cup-disk ratios (VCDRs) outperformed those from trained human graders in predicting glaucoma status from fundus images, according to a study published in Ophthalmology.</description>
-                    <link>https://medicalxpress.com/news/2026-12-ai-outperform-human-graders-glaucoma.html</link>
-                    <category></category>
-                    <pubDate>Thu, 10 Dec 2026 16:40:07 EST</pubDate>
-                    <guid isPermaLink="false">news716108899</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2025/eye-exam-2.jpg" width="90" height="90" />
+                    <title>Kansas law enforcement faces challenges in responding to substance use disorder</title>
+                    <description>Substance use-related calls are placing increasing pressure on already limited public safety resources as law enforcement officers and other public safety professionals frequently encounter people experiencing substance use-related difficulties.</description>
+                    <link>https://medicalxpress.com/news/2026-12-kansas-law-substance-disorder.html</link>
+                    <category>Psychology &amp; Mental health</category>                    <pubDate>Fri, 11 Dec 2026 15:10:01 EST</pubDate>
+                    <guid isPermaLink="false">news716209535</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2024/police-car.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Large sleep apnea genetics study uncovers risk factors beyond body weight</title>
-                    <description>An international study led by QIMR Berghofer researchers has revealed the most detailed picture yet of the genetic factors contributing to obstructive sleep apnea, finding more than 140 regions of DNA newly linked to the common but frequently undiagnosed condition. The research, published in Nature Genetics, is the largest ever genetic study of the sleep disorder.</description>
-                    <link>https://medicalxpress.com/news/2026-12-large-apnea-genetics-uncovers-factors.html</link>
-                    <category></category>
-                    <pubDate>Thu, 10 Dec 2026 16:40:03 EST</pubDate>
-                    <guid isPermaLink="false">news716129341</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/sleep-apnea.jpg" width="90" height="90" />
+                    <title>High school senior uncovers hidden bias in AI models for brain cancer</title>
+                    <description>Samarth Khandelwal is a senior at Walnut Hills High School. His paper, &quot;Benchmarking Relational Graph Convolutional Networks for Glioblastoma Biomarker Discovery via ceRNA and Copy Number Variation Analysis,&quot; was accepted by the journal Frontiers in Bioinformatics this fall.</description>
+                    <link>https://medicalxpress.com/news/2026-12-high-school-senior-uncovers-hidden.html</link>
+                                        <pubDate>Fri, 11 Dec 2026 15:00:02 EST</pubDate>
+                    <guid isPermaLink="false">news716219986</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/high-school-senior-unc.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Some less common respiratory viruses more often lead to hospitalization than SARS-CoV-2 in nursing homes</title>
-                    <description>A virus was detected in more than half of suspected respiratory tract infection (RTI) episodes among nursing home residents in eight U.S. states, with SARS-CoV-2 the most common. But infections with SARS-CoV-2 were less likely to lead to hospitalization than infections with human metapneumovirus (HMPV) or human parainfluenza viruses (HPIVs), linking viruses without available vaccines or antiviral drugs to more severe illness.</description>
-                    <link>https://medicalxpress.com/news/2026-12-common-respiratory-viruses-hospitalization-sars.html</link>
-                    <category></category>
-                    <pubDate>Thu, 10 Dec 2026 16:20:08 EST</pubDate>
-                    <guid isPermaLink="false">news716129102</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/some-less-common-respi.jpg" width="90" height="90" />
+                    <title>Q&amp;A: Researcher discusses statistical methods for studying what health data cannot show directly</title>
+                    <description>In a new thesis from Karolinska Institutet, statistical methods have been developed for health data in which important parts of the disease process are never observed directly, such as when a cancer starts, and in which what gets recorded depends on earlier test results. The methods were applied to data from PSA testing for prostate cancer in Stockholm and to survival data in which some patients are cured. The research was completed by Ph.D. student Birzhan Akynkozhayev at the Department of Medical Epidemiology and Biostatistics.</description>
+                    <link>https://medicalxpress.com/news/2026-12-qa-discusses-statistical-methods-health.html</link>
+                    <category>Men&#039;s health</category>                    <pubDate>Fri, 11 Dec 2026 14:40:06 EST</pubDate>
+                    <guid isPermaLink="false">news716207780</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/health-data-1.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Digital treatment tools may not serve patients with multiple chronic conditions</title>
-                    <description>You can speak to a physical therapist via video, follow an exercise program on your phone and get help managing your condition through an app. More and more health care services are going digital, and under a national political agreement in Denmark, around a third of municipal rehabilitation programs following hospital admission are expected to be predominantly digital by 2028.</description>
-                    <link>https://medicalxpress.com/news/2026-12-digital-treatment-tools-patients-multiple.html</link>
-                    <category></category>
-                    <pubDate>Thu, 10 Dec 2026 16:20:06 EST</pubDate>
-                    <guid isPermaLink="false">news716125699</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/person-on-phone-3.jpg" width="90" height="90" />
+                    <title>Applying aviation lessons to safer AI in medicine</title>
+                    <description>During screening colonoscopies, physicians and polyp-spotting AI make a formidable team, finding more precancerous polyps than doctors working without AI tools. But what impact does assigning work to AI have on the doctors themselves?</description>
+                    <link>https://medicalxpress.com/news/2026-12-aviation-lessons-safer-ai-medicine.html</link>
+                    <category>Digestive health</category>                    <pubDate>Fri, 11 Dec 2026 14:40:04 EST</pubDate>
+                    <guid isPermaLink="false">news716218021</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/autopilot.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>International report on ADHD summarizes what researchers know today</title>
-                    <description>What do we know today about genetic and environmental factors in ADHD, its impact on health and functioning, and the effects of different treatments? A new international consensus report brings together findings from meta-analyses and large cohort studies published in recent years, presenting 252 research-based statements.</description>
-                    <link>https://medicalxpress.com/news/2026-12-international-adhd-today.html</link>
-                    <category></category>
-                    <pubDate>Thu, 10 Dec 2026 16:00:15 EST</pubDate>
-                    <guid isPermaLink="false">news716125648</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/person-distracted.jpg" width="90" height="90" />
+                    <title>Why Lewy body dementia is more difficult to diagnose in women</title>
+                    <description>Women are less likely to exhibit the characteristic symptoms of Lewy body dementia than men, potentially increasing their risk of misdiagnosis and inappropriate, or even harmful, treatments, according to a new study led by University of Colorado Anschutz researchers.</description>
+                    <link>https://medicalxpress.com/news/2026-12-lewy-body-dementia-difficult-women.html</link>
+                    <category>Women&#039;s health</category>                    <pubDate>Fri, 11 Dec 2026 14:30:01 EST</pubDate>
+                    <guid isPermaLink="false">news716218862</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2024/dementia.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Twin study suggests relationship between hormonal contraception and depression symptoms varies by age</title>
-                    <description>The relationship between hormonal contraception and depression symptoms appears to shift as young people grow up, according to new research led by researchers at King&#039;s College London.</description>
-                    <link>https://medicalxpress.com/news/2026-12-twin-relationship-hormonal-contraception-depression.html</link>
-                    <category></category>
-                    <pubDate>Thu, 10 Dec 2026 16:00:06 EST</pubDate>
-                    <guid isPermaLink="false">news716129041</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/woman-sitting-in-bed.jpg" width="90" height="90" />
+                    <title>Discovery could prevent harmful artery narrowing after heart surgery</title>
+                    <description>University of Virginia School of Medicine researchers have discovered a biological trigger for harmful artery narrowing after heart procedures such as angioplasty and bypass surgery. The finding could open the door to new ways to prevent dangerous postsurgery artery blockages and improve patient outcomes.</description>
+                    <link>https://medicalxpress.com/news/2026-12-discovery-artery-narrowing-heart-surgery.html</link>
+                                        <pubDate>Fri, 11 Dec 2026 14:20:12 EST</pubDate>
+                    <guid isPermaLink="false">news716203468</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/discovery-could-preven.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Why support matters after a stroke or serious heart event</title>
-                    <description>A stroke, serious heart event or diagnosis can make life feel unfamiliar almost overnight. Even after the immediate crisis passes, challenges may continue at home.</description>
-                    <link>https://medicalxpress.com/news/2026-12-heart-event.html</link>
-                    <category></category>
-                    <pubDate>Thu, 10 Dec 2026 15:40:11 EST</pubDate>
-                    <guid isPermaLink="false">news716124804</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/health-support.jpg" width="90" height="90" />
+                    <title>New clues to chronic lung inflammation in cystic fibrosis point to a possible aerosol treatment</title>
+                    <description>Thousands of Canadians live with cystic fibrosis (CF), a genetic disease that attacks the lungs, the digestive system and other organs and creates potentially fatal scenarios for those struggling with chronic infection and lung mutations. Identifying the cause of damaging inflammation from infection and developing novel therapies to treat the infection are paramount.</description>
+                    <link>https://medicalxpress.com/news/2026-12-clues-chronic-lung-inflammation-cystic.html</link>
+                                        <pubDate>Fri, 11 Dec 2026 14:20:10 EST</pubDate>
+                    <guid isPermaLink="false">news716215622</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/new-research-helps-exp.jpg" width="90" height="90" />
                                     </item>
                             <item>
-                    <title>Genetic prediction tools may fail some ancestry groups</title>
-                    <description>Genetic prediction tools may be less reliable for people whose ancestry is poorly represented in genetic databases, potentially increasing their risk of misdiagnosis, a study has found. The study is published in the journal  Nature Genetics.</description>
-                    <link>https://medicalxpress.com/news/2026-12-genetic-tools-ancestry-groups.html</link>
-                    <category></category>
-                    <pubDate>Thu, 10 Dec 2026 15:40:06 EST</pubDate>
-                    <guid isPermaLink="false">news716128861</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2019/3-dna.jpg" width="90" height="90" />
+                    <title>Less binge drinking, higher alcohol death rates: What helps explain the gap for lower-income drinkers?</title>
+                    <description>People with lower income and less education have disproportionately higher rates of alcohol-attributable deaths, yet they have lower rates of drinking than people in higher socioeconomic positions do. A new study may shed some light on the reasons behind this paradox.</description>
+                    <link>https://medicalxpress.com/news/2026-12-binge-higher-alcohol-death-gap.html</link>
+                    <category>Healthy living</category>                    <pubDate>Fri, 11 Dec 2026 14:10:02 EST</pubDate>
+                    <guid isPermaLink="false">news716218621</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/young-drinker.jpg" width="90" height="90" />
                                     </item>
-                    </channel>
+                        </channel>
 </rss>
