@@ -1,16 +1,134 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
-    <channel>
+<channel>
                     <title>Medical Xpress - latest medical and health news stories</title>
             <link>https://medicalxpress.com/</link>
-            <language>en-us</language>
+            <language>en-us</language> 
             <description>Medical Xpress internet news portal provides the latest news on science including: Physics, Nanotechnology, Life Sciences, Space Science, Earth Science, Environment, Health and Medicine.</description>
 
+                            <item>
+                    <title>Study finds genetic deletion linked to gallstone disease</title>
+                    <description>Researchers from UCLA Health have uncovered new genetic clues that may explain how gallstone disease develops. In a new study published in the Journal of Clinical Investigation, they have identified a DNA deletion in the SULT2A1 gene, which encodes an enzyme involved in bile acid detoxification and steroid hormone metabolism. This deletion is more common among people with European and South Asian ancestry but is nearly absent in East Asian populations, providing important genetic clues about who may be predisposed to the disease.</description>
+                    <link>https://medicalxpress.com/news/2026-12-genetic-deletion-linked-gallstone-disease.html</link>
+                    <category></category>
+                    <pubDate>Sat, 12 Dec 2026 11:30:01 EST</pubDate>
+                    <guid isPermaLink="false">news716193539</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2019/3-genetics.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>Chemotherapy-free regimen outperforms standard first-line chemotherapy for mantle cell lymphoma</title>
+                    <description>Patients with mantle cell lymphoma (MCL) who received a chemotherapy-free combination of zanubrutinib and rituximab were significantly more likely to be alive without disease progression than those who received standard bendamustine-based chemotherapy, meeting the primary endpoint of a phase 3 trial. The results are scheduled to be presented on Dec. 13, 2026, at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition and published simultaneously in the New England Journal of Medicine.</description>
+                    <link>https://medicalxpress.com/news/2026-12-chemotherapy-free-regimen-outperforms-standard.html</link>
+                    <category></category>
+                    <pubDate>Sat, 12 Dec 2026 08:00:27 EST</pubDate>
+                    <guid isPermaLink="false">news716192974</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/medical-trial.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>Epcoritamab plus lenalidomide outperforms standard chemoimmunotherapy in phase 3 trial for hard-to-treat lymphoma</title>
+                    <description>An experimental chemotherapy-free regimen combining epcoritamab with lenalidomide (E-Len) outperformed a standard chemoimmunotherapy by reducing the risk of disease progression or death for patients with relapsed or refractory (R/R) diffuse large B-cell lymphoma (DLBCL) who were ineligible for a stem cell transplant or chimeric antigen receptor T-cell (CAR-T) therapy, according to results of a study scheduled for presentation at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition on Dec. 14 in New Orleans.</description>
+                    <link>https://medicalxpress.com/news/2026-12-epcoritamab-lenalidomide-outperforms-standard-chemoimmunotherapy.html</link>
+                    <category></category>
+                    <pubDate>Sat, 12 Dec 2026 08:00:13 EST</pubDate>
+                    <guid isPermaLink="false">news716197168</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/medical-trial-1.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>Still coughing and sniffling after a cold? Here&#039;s what&#039;s going on</title>
+                    <description>Even after the worst of your cold is over, a cough, runny nose or congestion can sometimes linger for weeks. These symptoms can be frustrating—especially when it seems like they&#039;ll never go away.</description>
+                    <link>https://medicalxpress.com/news/2026-12-sniffling-cold.html</link>
+                    <category></category>
+                    <pubDate>Sat, 12 Dec 2026 08:00:11 EST</pubDate>
+                    <guid isPermaLink="false">news715874984</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2025/runny-nose.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>How making stem cells from scratch can help patients heal from muscle injury and disease</title>
+                    <description>When you pull a muscle while exercising, your body launches a remarkable repair operation. Hidden alongside the injured muscle fibers, specialized stem cells wake up, multiply and help rebuild the damaged tissue.</description>
+                    <link>https://medicalxpress.com/news/2026-12-stem-cells-patients-muscle-injury.html</link>
+                    <category></category>
+                    <pubDate>Sat, 12 Dec 2026 08:00:09 EST</pubDate>
+                    <guid isPermaLink="false">news715874999</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2022/smooth-muscle-cells.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>Drug combination offers longer disease control for patients with hard-to-treat lymphoma</title>
+                    <description>A combination of loncastuximab tesirine-lpyl and rituximab (Lonca-R) outperformed a standard chemoimmunotherapy regimen for patients with diffuse large B-cell lymphoma (DLBCL) who did not respond to their initial therapy or relapsed after it, according to results from the phase 3 LOTIS-5 trial to be presented at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition.</description>
+                    <link>https://medicalxpress.com/news/2026-12-drug-combination-longer-disease-patients.html</link>
+                    <category></category>
+                    <pubDate>Sat, 12 Dec 2026 08:00:07 EST</pubDate>
+                    <guid isPermaLink="false">news716193089</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2024/medical-trial.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>Tiny vesicles may help Alzheimer&#039;s-linked tau clumps form, not just carry them</title>
+                    <description>Alzheimer&#039;s disease (AD) is a neurodegenerative condition that causes progressive memory loss and a decline in mental functions. This condition has been linked with the gradual and abnormal accumulation of tau aggregates. Tau is a protein that typically helps to stabilize microtubules, hollow tubes that help to maintain the shape of cells. In AD, however, this protein can aggregate, forming unusual clumps and tangles that contribute to nerve cell damage.</description>
+                    <link>https://medicalxpress.com/news/2026-12-tiny-vesicles-alzheimer-linked-tau.html</link>
+                    <category></category>
+                    <pubDate>Sat, 12 Dec 2026 08:00:04 EST</pubDate>
+                    <guid isPermaLink="false">news716205542</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/tiny-vesicles-contribu-1.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>Head-to-head leukemia trial highlights trade-offs between pills alone and pills plus infusions</title>
+                    <description>Acalabrutinib plus venetoclax (AV) and venetoclax plus obinutuzumab (VO), two drug regimens approved as first-line treatments for chronic lymphocytic leukemia (CLL) or small lymphocytic lymphoma (SLL), showed similar two-year response rates and favorable safety profiles, according to early findings from a preplanned interim analysis of MAJIC, a phase 3 trial. The findings are scheduled for presentation at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition on Dec. 13, 2026, in New Orleans. Results for the trial&#039;s primary endpoint, progression-free survival, will be reported at a later date.</description>
+                    <link>https://medicalxpress.com/news/2026-12-leukemia-trial-highlights-offs-pills.html</link>
+                    <category></category>
+                    <pubDate>Sat, 12 Dec 2026 08:00:01 EST</pubDate>
+                    <guid isPermaLink="false">news716207342</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/clinical-trial-1.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>CDC measles death tally now matches what&#039;s been reported by states</title>
+                    <description>The Centers for Disease Control and Prevention on Friday recognized all the measles-associated deaths reported by state health departments, abandoning a controversial policy that experts said undercounted the toll. The CDC posted that the current measles epidemic involves more than 7,800 confirmed cases, including 17 deaths. Earlier Friday, the agency was reporting 13 deaths.</description>
+                    <link>https://medicalxpress.com/news/2026-12-cdc-measles-death-tally-states.html</link>
+                    <category></category>
+                    <pubDate>Sat, 12 Dec 2026 05:00:04 EST</pubDate>
+                    <guid isPermaLink="false">news716271649</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/cdc-director-1.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>Florida&#039;s dengue outbreak is waning, but experts worry the disease could be taking root</title>
+                    <description>Florida&#039;s record-setting dengue outbreak seems to be winding down, but disease investigators see worrying signs that the virus may be turning from an occasional imported threat into a recurring local one.</description>
+                    <link>https://medicalxpress.com/news/2026-12-florida-dengue-outbreak-waning-experts.html</link>
+                    <category></category>
+                    <pubDate>Sat, 12 Dec 2026 04:40:01 EST</pubDate>
+                    <guid isPermaLink="false">news716271626</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/dengue-outbreak.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>Peru dengue deaths surge amid El Niño–fueled heat and rain</title>
+                    <description>Dengue has killed 193 people in Peru so far this year, more than triple last year&#039;s death toll, health officials said Friday, linking the increase to unusually high temperatures and rains brought on by the El Niño weather phenomenon.</description>
+                    <link>https://medicalxpress.com/news/2026-12-peru-dengue-deaths-surge-el.html</link>
+                    <category></category>
+                    <pubDate>Sat, 12 Dec 2026 04:15:59 EST</pubDate>
+                    <guid isPermaLink="false">news716271311</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/dengue-is-endemic-to-t.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>The next Alzheimer&#039;s breakthroughs depend on early diagnosis, broader access to clinical trials</title>
+                    <description>Not long after having a ministroke, Sean Terwilliger first noticed that he was having some memory problems. It would take over four years and visits with several doctors before he was finally given a cognitive screening, which he narrowly failed.</description>
+                    <link>https://medicalxpress.com/news/2026-12-alzheimer-breakthroughs-early-diagnosis-broader.html</link>
+                    <category></category>
+                    <pubDate>Fri, 11 Dec 2026 23:00:02 EST</pubDate>
+                    <guid isPermaLink="false">news716193579</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/alzheimers.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>Should you take creatine? Benefits, side effects and safety</title>
+                    <description>Until recently, most people who took creatine were athletes looking to build muscle and improve their performance.</description>
+                    <link>https://medicalxpress.com/news/2026-12-creatine-benefits-side-effects-safety.html</link>
+                    <category></category>
+                    <pubDate>Fri, 11 Dec 2026 22:40:01 EST</pubDate>
+                    <guid isPermaLink="false">news716218381</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/creatine-2.jpg" width="90" height="90" />
+                                    </item>
                             <item>
                     <title>Following the 4Ms: &#039;Age-friendly&#039; hospital care linked to better outcomes for older patients</title>
                     <description>When an older adult is admitted to the hospital, clinicians aim to do more than treat the illness that brought them in. Care teams also want to help patients leave the hospital as strong, sharp and independent as possible.</description>
                     <link>https://medicalxpress.com/news/2026-12-4ms-age-friendly-hospital-linked.html</link>
-                    <category>Healthy aging</category>                    <pubDate>Fri, 11 Dec 2026 22:20:01 EST</pubDate>
+                    <category></category>
+                    <pubDate>Fri, 11 Dec 2026 22:20:01 EST</pubDate>
                     <guid isPermaLink="false">news716218261</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/older-patient-hospital.jpg" width="90" height="90" />
                                     </item>
@@ -18,7 +136,8 @@
                     <title>How to talk to a loved one about substance use: Lead with support</title>
                     <description>A conversation with a family member or loved one struggling with addiction can prompt them to seek help.</description>
                     <link>https://medicalxpress.com/news/2026-12-substance.html</link>
-                    <category>Psychology &amp; Mental health</category>                    <pubDate>Fri, 11 Dec 2026 22:00:04 EST</pubDate>
+                    <category></category>
+                    <pubDate>Fri, 11 Dec 2026 22:00:04 EST</pubDate>
                     <guid isPermaLink="false">news716216639</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/family-talk-1.jpg" width="90" height="90" />
                                     </item>
@@ -26,7 +145,8 @@
                     <title>Coconut oil skin care does not reduce late-onset sepsis in extremely preterm babies, trial finds</title>
                     <description>A large Australia–New Zealand trial led by researchers at The Kids Research Institute Australia, published in JAMA Network Open, has found that applying coconut oil to the skin of babies born before 28 weeks of pregnancy did not reduce their risk of late-onset sepsis.</description>
                     <link>https://medicalxpress.com/news/2026-12-coconut-oil-skin-late-onset.html</link>
-                    <category>Children&#039;s health</category>                    <pubDate>Fri, 11 Dec 2026 21:40:04 EST</pubDate>
+                    <category></category>
+                    <pubDate>Fri, 11 Dec 2026 21:40:04 EST</pubDate>
                     <guid isPermaLink="false">news716217902</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2020/coconutoil.jpg" width="90" height="90" />
                                     </item>
@@ -34,7 +154,8 @@
                     <title>Closing gaps in health between communities could cut Australia&#039;s disease burden by 14%</title>
                     <description>Australia&#039;s total disease burden could be 14% lower if everyone experienced the same rate of disease burden as people living in the least socioeconomically disadvantaged areas, according to a new national study.</description>
                     <link>https://medicalxpress.com/news/2026-12-gaps-health-communities-australia-disease.html</link>
-                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Fri, 11 Dec 2026 21:20:01 EST</pubDate>
+                    <category></category>
+                    <pubDate>Fri, 11 Dec 2026 21:20:01 EST</pubDate>
                     <guid isPermaLink="false">news716193702</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/addressing-disadvantag.jpg" width="90" height="90" />
                                     </item>
@@ -42,7 +163,8 @@
                     <title>Routine HIV care can also help patients manage high blood pressure</title>
                     <description>In Africa, people with HIV are living much longer due to expanded access to antiretroviral therapy. However, this increase in life expectancy is accompanied by a rise in other chronic conditions, including cardiovascular disease (CVD), such as heart attack, stroke, heart failure and peripheral arterial disease.</description>
                     <link>https://medicalxpress.com/news/2026-12-routine-hiv-patients-high-blood.html</link>
-                    <category>HIV &amp; AIDS</category>                    <pubDate>Fri, 11 Dec 2026 21:00:03 EST</pubDate>
+                    <category></category>
+                    <pubDate>Fri, 11 Dec 2026 21:00:03 EST</pubDate>
                     <guid isPermaLink="false">news716217483</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2019/1-lagosnigeria.jpg" width="90" height="90" />
                                     </item>
@@ -50,7 +172,8 @@
                     <title>Florida set to avoid the cost of new federal health insurance rules—but only because it insures fewer people</title>
                     <description>More than 5 million U.S. adults could lose Medicaid coverage by 2034 because of new work requirements in the 44 expansion and waiver states. That&#039;s according to an estimate from the Congressional Budget Office.</description>
                     <link>https://medicalxpress.com/news/2026-12-florida-federal-health-people.html</link>
-                                        <pubDate>Fri, 11 Dec 2026 20:40:01 EST</pubDate>
+                    <category></category>
+                    <pubDate>Fri, 11 Dec 2026 20:40:01 EST</pubDate>
                     <guid isPermaLink="false">news716216703</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/the-gap-between-new-yo.jpg" width="90" height="90" />
                                     </item>
@@ -58,7 +181,8 @@
                     <title>Comorbidity profiles linked to increased major depression risk in psoriasis</title>
                     <description>Baseline comorbidity profiles are associated with an increased risk for major depressive disorder (MDD) in patients with psoriasis, according to a study published online Dec. 7 in the Journal of Affective Disorders.</description>
                     <link>https://medicalxpress.com/news/2026-12-comorbidity-profiles-linked-major-depression.html</link>
-                    <category>Psychology &amp; Mental health</category>                    <pubDate>Fri, 11 Dec 2026 20:20:02 EST</pubDate>
+                    <category></category>
+                    <pubDate>Fri, 11 Dec 2026 20:20:02 EST</pubDate>
                     <guid isPermaLink="false">news716216581</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2025/psoriasis.jpg" width="90" height="90" />
                                     </item>
@@ -66,7 +190,8 @@
                     <title>Cheaper diagnostic panel can reveal mosquito-borne viruses</title>
                     <description>When widespread fever breaks out in rural parts of sub-Saharan Africa, clinics rarely test for anything but malaria and sometimes typhoid fever.</description>
                     <link>https://medicalxpress.com/news/2026-12-cheaper-diagnostic-panel-reveal-mosquito.html</link>
-                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Fri, 11 Dec 2026 20:00:01 EST</pubDate>
+                    <category></category>
+                    <pubDate>Fri, 11 Dec 2026 20:00:01 EST</pubDate>
                     <guid isPermaLink="false">news716216286</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/mosquito-1.jpg" width="90" height="90" />
                                     </item>
@@ -74,7 +199,8 @@
                     <title>Fatigue measurements highlight driving risks for trainee doctors heading home after night shifts</title>
                     <description>New research from Australia shows that, in a group of young anesthesiology trainees who wore actigraphy devices to accurately estimate their alertness in real time, up to a third of overnight hospital shifts end with the trainees&#039; alertness severely impaired just as they would drive home. The impairment is similar to that caused by unsafe blood alcohol levels.</description>
                     <link>https://medicalxpress.com/news/2026-12-fatigue-highlight-trainee-doctors-home.html</link>
-                    <category>Sleep &amp; Recovery</category>                    <pubDate>Fri, 11 Dec 2026 19:40:03 EST</pubDate>
+                    <category></category>
+                    <pubDate>Fri, 11 Dec 2026 19:40:03 EST</pubDate>
                     <guid isPermaLink="false">news716215861</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/tired-doctor-1.jpg" width="90" height="90" />
                                     </item>
@@ -82,7 +208,8 @@
                     <title>The promise—and potential perils—of peptides</title>
                     <description>Peptides are the latest buzzword in health and wellness. The U.S. Department of Health and Human Services recently relaxed its enforcement rules, allowing compounding pharmacies to produce and distribute six peptides that have not been approved by the Food and Drug Administration (FDA).</description>
                     <link>https://medicalxpress.com/news/2026-12-potential-perils-peptides.html</link>
-                    <category>Healthy living</category>                    <pubDate>Fri, 11 Dec 2026 19:20:04 EST</pubDate>
+                    <category></category>
+                    <pubDate>Fri, 11 Dec 2026 19:20:04 EST</pubDate>
                     <guid isPermaLink="false">news716215082</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/peptides-1.jpg" width="90" height="90" />
                                     </item>
@@ -90,7 +217,8 @@
                     <title>CDC report captures pertussis incidence from 2010 to 2025</title>
                     <description>Following a peak in pertussis cases in 2012, incidence declined during the COVID-19 pandemic, then increased, while disease severity remained unchanged, according to research published in the U.S. Centers for Disease Control and Prevention&#039;s Morbidity and Mortality Weekly Report.</description>
                     <link>https://medicalxpress.com/news/2026-12-cdc-captures-pertussis-incidence.html</link>
-                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Fri, 11 Dec 2026 19:00:04 EST</pubDate>
+                    <category></category>
+                    <pubDate>Fri, 11 Dec 2026 19:00:04 EST</pubDate>
                     <guid isPermaLink="false">news716193096</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2016/56def3c60929b.jpg" width="90" height="90" />
                                     </item>
@@ -98,7 +226,8 @@
                     <title>Patients&#039; struggle with pain after heart failure represents a considerable additional burden in everyday life</title>
                     <description>Erlend Holthe from the Department of Public Health and Nursing at the Norwegian University of Science and Technology (NTNU) has conducted a study to investigate changes in pain levels for patients before and after attending an outpatient program following an acute heart failure event. &quot;This kind of pain can worsen the condition and should be addressed more effectively during follow-up care,&quot; says Holthe.</description>
                     <link>https://medicalxpress.com/news/2026-12-patients-struggle-pain-heart-failure.html</link>
-                                        <pubDate>Fri, 11 Dec 2026 18:40:02 EST</pubDate>
+                    <category></category>
+                    <pubDate>Fri, 11 Dec 2026 18:40:02 EST</pubDate>
                     <guid isPermaLink="false">news716214961</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/chest-pain-1.jpg" width="90" height="90" />
                                     </item>
@@ -106,7 +235,8 @@
                     <title>Researchers identify SMYD3-driven GSDMD methylation as key switch for pyroptosis and inflammatory responses</title>
                     <description>Gasdermin D (GSDMD) serves as the core executioner of pyroptosis downstream of inflammasome activation. Its activation must be tightly regulated to trigger pyroptosis efficiently while preventing excessive inflammation. Although multiple post-translational modifications (PTMs) modulate GSDMD function, the contribution of methylation to its activation remains incompletely understood.</description>
                     <link>https://medicalxpress.com/news/2026-12-smyd3-driven-gsdmd-methylation-key.html</link>
-                                        <pubDate>Fri, 11 Dec 2026 18:20:04 EST</pubDate>
+                    <category></category>
+                    <pubDate>Fri, 11 Dec 2026 18:20:04 EST</pubDate>
                     <guid isPermaLink="false">news716214904</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-identify-s-5.jpg" width="90" height="90" />
                                     </item>
@@ -114,7 +244,8 @@
                     <title>Q&amp;A: Fewer Illinois kids are ending up in the ER for mental health crises, study finds</title>
                     <description>After years of alarming headlines about the mental health of children and teens, there may finally be a bit of good news. Acute mental health–related hospital visits among Illinois youth fell 13% between 2016 and 2024, reports a new Northwestern University study published in the Western Journal of Emergency Medicine.</description>
                     <link>https://medicalxpress.com/news/2026-12-qa-illinois-kids-er-mental.html</link>
-                    <category>Children&#039;s health</category>                    <pubDate>Fri, 11 Dec 2026 18:00:04 EST</pubDate>
+                    <category></category>
+                    <pubDate>Fri, 11 Dec 2026 18:00:04 EST</pubDate>
                     <guid isPermaLink="false">news716213304</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/city-kids.jpg" width="90" height="90" />
                                     </item>
@@ -122,7 +253,8 @@
                     <title>Genetic study of idiopathic nephrotic syndrome reveals new path toward precision medicine</title>
                     <description>Genetic testing in patients with idiopathic nephrotic syndrome (INS) uncovered hidden inherited causes of disease, identified patients at higher risk of kidney failure and helped predict serious complications such as blood clots and heart disease.</description>
                     <link>https://medicalxpress.com/news/2026-12-genetic-idiopathic-nephrotic-syndrome-reveals.html</link>
-                                        <pubDate>Fri, 11 Dec 2026 17:40:06 EST</pubDate>
+                    <category></category>
+                    <pubDate>Fri, 11 Dec 2026 17:40:06 EST</pubDate>
                     <guid isPermaLink="false">news716212861</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/genetic-study-of-idiop.jpg" width="90" height="90" />
                                     </item>
@@ -130,7 +262,8 @@
                     <title>Health insurer denied your claim? Here&#039;s how to file and win your appeal</title>
                     <description>Health insurers deny about 1 in 5 claims, and while many appeals will succeed, most patients never file them, a physician who runs an insurance appeals company says. HealthDay sat down for an interview at the HLTH 2026 conference with Dr. Warris Bokhari, CEO and co-founder of the appeals company Claimable, to learn why denials happen and what patients can do about them. Bokhari is a physician who worked as an anesthesiologist in an intensive care unit in London before leaving day-to-day practice for the technology sector.</description>
                     <link>https://medicalxpress.com/news/2026-12-health-denied-appeal.html</link>
-                                        <pubDate>Fri, 11 Dec 2026 17:20:02 EST</pubDate>
+                    <category></category>
+                    <pubDate>Fri, 11 Dec 2026 17:20:02 EST</pubDate>
                     <guid isPermaLink="false">news716193107</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/health-insurance-2.jpg" width="90" height="90" />
                                     </item>
@@ -138,113 +271,10 @@
                     <title>How scientists are helping hospitals catch infections before they spread</title>
                     <description>Two hospitalized patients develop infections caused by the same kind of bacterium. They were treated in different hospital units, perhaps days apart. Their infections may seem unrelated. But what if both patients were infected by the same contaminated medical device, water source or batch of medication?</description>
                     <link>https://medicalxpress.com/news/2026-12-scientists-hospitals-infections.html</link>
-                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Fri, 11 Dec 2026 17:10:01 EST</pubDate>
+                    <category></category>
+                    <pubDate>Fri, 11 Dec 2026 17:10:01 EST</pubDate>
                     <guid isPermaLink="false">news716212117</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/infection-scientist.jpg" width="90" height="90" />
                                     </item>
-                            <item>
-                    <title>Why your holiday memories keep changing—and how misremembering together can be a gift</title>
-                    <description>The roast is carved, the green beans are making their way around the table, and your brother, with a mouthful of mashed potatoes, says, &quot;Remember the year the yams caught fire?&quot;</description>
-                    <link>https://medicalxpress.com/news/2026-12-holiday-memories-misremembering-gift.html</link>
-                    <category>Psychology &amp; Mental health</category>                    <pubDate>Fri, 11 Dec 2026 16:40:04 EST</pubDate>
-                    <guid isPermaLink="false">news716211863</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/holiday-memories.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>Nearly 1 in 5 U.S. adults report depression: Do you know the signs?</title>
-                    <description>Think you might be struggling with depression? It&#039;s not always easy to recognize, but identifying the symptoms is the first step toward getting the help you need. Depression is a common mental health condition that affects millions of people, and U.S. rates remain close to record highs.</description>
-                    <link>https://medicalxpress.com/news/2026-12-adults-depression.html</link>
-                    <category>Psychology &amp; Mental health</category>                    <pubDate>Fri, 11 Dec 2026 16:20:01 EST</pubDate>
-                    <guid isPermaLink="false">news716193113</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2019/depression.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>Financial difficulties linked to poorer sleep among students</title>
-                    <description>Students experiencing financial difficulties sleep less, are more likely to suffer from insomnia, and use sleeping medication more frequently than other students, according to a study from the Norwegian Institute of Public Health (NIPH) published in Sleep Epidemiology.</description>
-                    <link>https://medicalxpress.com/news/2026-12-financial-difficulties-linked-poorer-students.html</link>
-                    <category>Sleep &amp; Recovery</category>                    <pubDate>Fri, 11 Dec 2026 16:00:04 EST</pubDate>
-                    <guid isPermaLink="false">news716210362</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/young-person-studying.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>Neurology academy creates guidance designed to regain trust in science, medicine</title>
-                    <description>The American Academy of Neurology (AAN) has released guidance that uses the mnemonic TRUST to help clinicians restore patient confidence during visits.</description>
-                    <link>https://medicalxpress.com/news/2026-12-neurology-academy-guidance-regain-science.html</link>
-                                        <pubDate>Fri, 11 Dec 2026 15:40:03 EST</pubDate>
-                    <guid isPermaLink="false">news716210240</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/person-reading-news.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>3 in 4 US adults agree that flu shots protect against severe influenza</title>
-                    <description>Some 73% of U.S. adults say this season&#039;s influenza vaccine reduces the risk of getting a severe case of flu, compared with 53% who say the same about the updated COVID-19 vaccine, according to a poll by the Annenberg Public Policy Center at the University of Pennsylvania.</description>
-                    <link>https://medicalxpress.com/news/2026-12-adults-flu-shots-severe-influenza.html</link>
-                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Fri, 11 Dec 2026 15:20:04 EST</pubDate>
-                    <guid isPermaLink="false">news716193215</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/3-in-4-us-adults-agree.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>Kansas law enforcement faces challenges in responding to substance use disorder</title>
-                    <description>Substance use-related calls are placing increasing pressure on already limited public safety resources as law enforcement officers and other public safety professionals frequently encounter people experiencing substance use-related difficulties.</description>
-                    <link>https://medicalxpress.com/news/2026-12-kansas-law-substance-disorder.html</link>
-                    <category>Psychology &amp; Mental health</category>                    <pubDate>Fri, 11 Dec 2026 15:10:01 EST</pubDate>
-                    <guid isPermaLink="false">news716209535</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2024/police-car.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>High school senior uncovers hidden bias in AI models for brain cancer</title>
-                    <description>Samarth Khandelwal is a senior at Walnut Hills High School. His paper, &quot;Benchmarking Relational Graph Convolutional Networks for Glioblastoma Biomarker Discovery via ceRNA and Copy Number Variation Analysis,&quot; was accepted by the journal Frontiers in Bioinformatics this fall.</description>
-                    <link>https://medicalxpress.com/news/2026-12-high-school-senior-uncovers-hidden.html</link>
-                                        <pubDate>Fri, 11 Dec 2026 15:00:02 EST</pubDate>
-                    <guid isPermaLink="false">news716219986</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/high-school-senior-unc.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>Q&amp;A: Researcher discusses statistical methods for studying what health data cannot show directly</title>
-                    <description>In a new thesis from Karolinska Institutet, statistical methods have been developed for health data in which important parts of the disease process are never observed directly, such as when a cancer starts, and in which what gets recorded depends on earlier test results. The methods were applied to data from PSA testing for prostate cancer in Stockholm and to survival data in which some patients are cured. The research was completed by Ph.D. student Birzhan Akynkozhayev at the Department of Medical Epidemiology and Biostatistics.</description>
-                    <link>https://medicalxpress.com/news/2026-12-qa-discusses-statistical-methods-health.html</link>
-                    <category>Men&#039;s health</category>                    <pubDate>Fri, 11 Dec 2026 14:40:06 EST</pubDate>
-                    <guid isPermaLink="false">news716207780</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/health-data-1.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>Applying aviation lessons to safer AI in medicine</title>
-                    <description>During screening colonoscopies, physicians and polyp-spotting AI make a formidable team, finding more precancerous polyps than doctors working without AI tools. But what impact does assigning work to AI have on the doctors themselves?</description>
-                    <link>https://medicalxpress.com/news/2026-12-aviation-lessons-safer-ai-medicine.html</link>
-                    <category>Digestive health</category>                    <pubDate>Fri, 11 Dec 2026 14:40:04 EST</pubDate>
-                    <guid isPermaLink="false">news716218021</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/autopilot.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>Why Lewy body dementia is more difficult to diagnose in women</title>
-                    <description>Women are less likely to exhibit the characteristic symptoms of Lewy body dementia than men, potentially increasing their risk of misdiagnosis and inappropriate, or even harmful, treatments, according to a new study led by University of Colorado Anschutz researchers.</description>
-                    <link>https://medicalxpress.com/news/2026-12-lewy-body-dementia-difficult-women.html</link>
-                    <category>Women&#039;s health</category>                    <pubDate>Fri, 11 Dec 2026 14:30:01 EST</pubDate>
-                    <guid isPermaLink="false">news716218862</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2024/dementia.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>Discovery could prevent harmful artery narrowing after heart surgery</title>
-                    <description>University of Virginia School of Medicine researchers have discovered a biological trigger for harmful artery narrowing after heart procedures such as angioplasty and bypass surgery. The finding could open the door to new ways to prevent dangerous postsurgery artery blockages and improve patient outcomes.</description>
-                    <link>https://medicalxpress.com/news/2026-12-discovery-artery-narrowing-heart-surgery.html</link>
-                                        <pubDate>Fri, 11 Dec 2026 14:20:12 EST</pubDate>
-                    <guid isPermaLink="false">news716203468</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/discovery-could-preven.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>New clues to chronic lung inflammation in cystic fibrosis point to a possible aerosol treatment</title>
-                    <description>Thousands of Canadians live with cystic fibrosis (CF), a genetic disease that attacks the lungs, the digestive system and other organs and creates potentially fatal scenarios for those struggling with chronic infection and lung mutations. Identifying the cause of damaging inflammation from infection and developing novel therapies to treat the infection are paramount.</description>
-                    <link>https://medicalxpress.com/news/2026-12-clues-chronic-lung-inflammation-cystic.html</link>
-                                        <pubDate>Fri, 11 Dec 2026 14:20:10 EST</pubDate>
-                    <guid isPermaLink="false">news716215622</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/new-research-helps-exp.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>Less binge drinking, higher alcohol death rates: What helps explain the gap for lower-income drinkers?</title>
-                    <description>People with lower income and less education have disproportionately higher rates of alcohol-attributable deaths, yet they have lower rates of drinking than people in higher socioeconomic positions do. A new study may shed some light on the reasons behind this paradox.</description>
-                    <link>https://medicalxpress.com/news/2026-12-binge-higher-alcohol-death-gap.html</link>
-                    <category>Healthy living</category>                    <pubDate>Fri, 11 Dec 2026 14:10:02 EST</pubDate>
-                    <guid isPermaLink="false">news716218621</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/young-drinker.jpg" width="90" height="90" />
-                                    </item>
-                        </channel>
+                    </channel>
 </rss>
