@@ -1,17 +1,112 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
-<channel>
+    <channel>
                     <title>Medical Xpress - latest medical and health news stories</title>
             <link>https://medicalxpress.com/</link>
-            <language>en-us</language> 
+            <language>en-us</language>
             <description>Medical Xpress internet news portal provides the latest news on science including: Physics, Nanotechnology, Life Sciences, Space Science, Earth Science, Environment, Health and Medicine.</description>
 
+                            <item>
+                    <title>If screens are the problem, could sports be the answer?</title>
+                    <description>At a time when connection is increasingly screen-based and mental health issues are on the rise, experts argue that sport is one of the last reliable areas for genuine human contact—but not everyone has equal access to its healing properties.</description>
+                    <link>https://medicalxpress.com/news/2026-12-screens-problem-sports.html</link>
+                    <category>Fitness &amp; Physical activity</category>                    <pubDate>Thu, 17 Dec 2026 08:10:02 EST</pubDate>
+                    <guid isPermaLink="false">news716622324</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/sport.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>Weight loss success takes more than medication, study finds</title>
+                    <description>New research from the University of California, Irvine, suggests that successful weight loss involves much more than taking medication. Patients who actively participate in their treatment, build trusting relationships with health care providers and feel confident in their ability to make lifestyle changes are more likely to lose weight and be satisfied with their care.</description>
+                    <link>https://medicalxpress.com/news/2026-12-weight-loss-success-medication.html</link>
+                    <category>Weight management</category>                    <pubDate>Thu, 17 Dec 2026 07:40:01 EST</pubDate>
+                    <guid isPermaLink="false">news716707457</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/weight-management.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>Sauna bathing has positive effects on lipid metabolism</title>
+                    <description>Just 30 minutes of sauna bathing can bring about positive changes in lipid metabolism, a new study led by the University of Eastern Finland shows. For instance, sauna bathing combined with regular exercise lowered LDL cholesterol more than exercise alone did. The findings were published in Mayo Clinic Proceedings.</description>
+                    <link>https://medicalxpress.com/news/2026-12-sauna-positive-effects-lipid-metabolism.html</link>
+                    <category>Healthy living</category>                    <pubDate>Thu, 17 Dec 2026 07:30:02 EST</pubDate>
+                    <guid isPermaLink="false">news716707240</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/sauna-bathing-has-posi.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>Improving digital health access for better cardiac care</title>
+                    <description>New technology such as fitness wearables, telehealth visits and remote real-time health monitoring could soon make high-quality cardiovascular care available to more Americans, regardless of how close they live to the nearest specialist.</description>
+                    <link>https://medicalxpress.com/news/2026-12-digital-health-access-cardiac.html</link>
+                                        <pubDate>Thu, 17 Dec 2026 07:20:03 EST</pubDate>
+                    <guid isPermaLink="false">news716712843</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/digital-health-access.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>New estimates clarify the risk of placental abruption in a second pregnancy</title>
+                    <description>A study by Emily Rosenfeld, an instructor in the Division of Maternal Fetal Medicine and Biostatistics and Epidemiology in the Department of Obstetrics, Gynecology, and Reproductive Sciences at Rutgers Robert Wood Johnson Medical School, titled &quot;Modifiable Risk Factors of Recurrent Placental Abruption,&quot; has been published in JAMA Network Open.</description>
+                    <link>https://medicalxpress.com/news/2026-12-placental-abruption-pregnancy.html</link>
+                    <category>Pregnancy</category>                    <pubDate>Thu, 17 Dec 2026 07:10:04 EST</pubDate>
+                    <guid isPermaLink="false">news716706281</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2019/12-pregnant.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>Teens who experience online victimization are 4 times as likely to have self-harmed, new study finds</title>
+                    <description>Four in 10 teenagers face online victimization, according to new research led by City St George&#039;s, University of London. The study is published in the journal European Child &amp; Adolescent Psychiatry.</description>
+                    <link>https://medicalxpress.com/news/2026-12-teens-online-victimization.html</link>
+                    <category>Psychology &amp; Mental health</category>                    <pubDate>Thu, 17 Dec 2026 06:20:01 EST</pubDate>
+                    <guid isPermaLink="false">news716707402</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2023/cyberbully.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>Four-drug treatment reduces risk of myeloma progression or death, clinical trial finds</title>
+                    <description>For patients with multiple myeloma, getting cancer under control is only part of the challenge. Keeping it from returning is just as important. Now, researchers at Sylvester Comprehensive Cancer Center, part of the University of Miami Miller School of Medicine, have found that adding a fourth drug to an established treatment combination can help patients achieve deeper responses and remain free of disease progression longer.</description>
+                    <link>https://medicalxpress.com/news/2026-12-drug-treatment-myeloma-death-clinical.html</link>
+                                        <pubDate>Thu, 17 Dec 2026 06:00:01 EST</pubDate>
+                    <guid isPermaLink="false">news716707389</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/multiple-myeloma-1.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>What nearly 50,000 women reveal about the limits of exercise advice</title>
+                    <description>In the spring and summer of 2015, thousands of older women across the United States began receiving materials in the mail. There were newsletters with suggestions for becoming more active, guides to exercising at home, resistance bands and pedometers. Monthly automated phone calls offered encouragement. The women were urged to walk a little more, spend less time sitting and build strength where they could.</description>
+                    <link>https://medicalxpress.com/news/2026-12-women-reveal-limits-advice.html</link>
+                    <category>Fitness &amp; Physical activity</category>                    <pubDate>Thu, 17 Dec 2026 05:40:01 EST</pubDate>
+                    <guid isPermaLink="false">news716707379</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/older-women-exercise.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>With measles spreading, do you need a booster shot?</title>
+                    <description>Now that measles is officially back in the U.S., some Americans are asking: Do adults need a booster shot?</description>
+                    <link>https://medicalxpress.com/news/2026-12-measles-booster-shot.html</link>
+                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Thu, 17 Dec 2026 05:20:01 EST</pubDate>
+                    <guid isPermaLink="false">news716704825</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/measles-amish-country-8.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>Neuroimaging study suggests children&#039;s brains become more individualized as they age</title>
+                    <description>A study led by the University of California San Diego offers a new way to understand how the brain develops in children and reports a surprising finding: Children&#039;s functional brain networks were more similar to one another than adults&#039; networks were. The research suggests that brains develop more on an individual basis as people get older.</description>
+                    <link>https://medicalxpress.com/news/2026-12-neuroimaging-children-brains-individualized-age.html</link>
+                    <category>Children&#039;s health</category>                    <pubDate>Thu, 17 Dec 2026 05:00:05 EST</pubDate>
+                    <guid isPermaLink="false">news716658721</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/study-suggests-childre.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>New stroke guideline calls for faster diagnosis, coordinated treatment of bleeding strokes</title>
+                    <description>When bleeding occurs in brain tissue, rapid diagnosis and coordinated care can be critical to limiting further damage and improving the chance of recovery. A new guideline from the American Stroke Association, a division of the American Heart Association, recommends standardized hospital protocols, targeted blood pressure treatment and other updated approaches for treating adults with intracerebral hemorrhage, a life-threatening type of stroke.  The guideline is published in Stroke.</description>
+                    <link>https://medicalxpress.com/news/2026-12-guideline-faster-diagnosis-treatment.html</link>
+                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Thu, 17 Dec 2026 05:00:03 EST</pubDate>
+                    <guid isPermaLink="false">news716621057</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/new-stroke-guideline-c.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>3D model points to an enzyme that may help glioblastoma cells become more aggressive</title>
+                    <description>Researchers from the Keck School of Medicine of USC have developed a new 3D gel culture system to grow and study a more invasive and treatment-resistant subtype of glioblastoma, an aggressive brain cancer. The 3D culture allowed researchers to observe, in a way not possible with traditional lab cultures, how this glioblastoma subtype develops, forms networks and interacts with other cells. This led them to identify an enzyme that helps the cancer grow and survive.</description>
+                    <link>https://medicalxpress.com/news/2026-12-3d-enzyme-glioblastoma-cells-aggressive.html</link>
+                                        <pubDate>Thu, 17 Dec 2026 05:00:01 EST</pubDate>
+                    <guid isPermaLink="false">news716657641</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-develop-3d-4.jpg" width="90" height="90" />
+                                    </item>
                             <item>
                     <title>Neurological diseases account for 1 in 6 deaths in Canada, study finds</title>
                     <description>Neurological diseases account for an estimated 1 in 6 deaths in Canada, and their impact on the health of Canadians has grown substantially over the past three decades, according to a new study led by researchers at the UBC Faculty of Medicine.</description>
                     <link>https://medicalxpress.com/news/2026-12-neurological-diseases-account-deaths-canada.html</link>
-                    <category></category>
-                    <pubDate>Wed, 16 Dec 2026 22:20:04 EST</pubDate>
+                    <category>Healthy aging</category>                    <pubDate>Wed, 16 Dec 2026 22:20:04 EST</pubDate>
                     <guid isPermaLink="false">news716652062</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/brain-scan.jpg" width="90" height="90" />
                                     </item>
@@ -19,8 +114,7 @@
                     <title>Anxiety and depression during pregnancy: The potential risks of leaving them untreated for mother and child</title>
                     <description>Anxiety and depression affect approximately 1 in 5 women during the perinatal period, which encompasses pregnancy and the first year following childbirth. These conditions are often inadequately treated, partly because of lingering uncertainties among both women and their physicians about the effects of psychotropic medications on the baby. However, a new study led by Dr. Tina Montreuil at the Research Institute of the McGill University Health Center (The Institute) suggests that leaving psychological distress untreated during pregnancy may pose a greater risk to a child&#039;s emotional and behavioral development than treating it with medication.</description>
                     <link>https://medicalxpress.com/news/2026-12-anxiety-depression-pregnancy-potential-untreated.html</link>
-                    <category></category>
-                    <pubDate>Wed, 16 Dec 2026 20:20:03 EST</pubDate>
+                    <category>Psychology &amp; Mental health</category>                    <pubDate>Wed, 16 Dec 2026 20:20:03 EST</pubDate>
                     <guid isPermaLink="false">news716652031</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/pregnancy-and-pills.jpg" width="90" height="90" />
                                     </item>
@@ -28,8 +122,7 @@
                     <title>Scientists build cancer-fighting molecule to find and treat tumors</title>
                     <description>A new cancer-fighting molecule could one day help doctors find tumors and target treatment more precisely.</description>
                     <link>https://medicalxpress.com/news/2026-12-scientists-cancer-molecule-tumors.html</link>
-                    <category></category>
-                    <pubDate>Wed, 16 Dec 2026 19:20:04 EST</pubDate>
+                                        <pubDate>Wed, 16 Dec 2026 19:20:04 EST</pubDate>
                     <guid isPermaLink="false">news716649740</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-build-cance.jpg" width="90" height="90" />
                                     </item>
@@ -37,8 +130,7 @@
                     <title>Young adults face unique survivorship needs after stem cell transplantation</title>
                     <description>Young adults are often making decisions about their futures—pursuing an education, advancing their careers, building relationships or starting families—when a cancer diagnosis disrupts those plans. For those who undergo a stem cell transplant, treatment can be especially demanding, often requiring extended hospital stays, frequent appointments and months of recovery.</description>
                     <link>https://medicalxpress.com/news/2026-12-young-adults-unique-survivorship-stem.html</link>
-                    <category></category>
-                    <pubDate>Wed, 16 Dec 2026 19:00:08 EST</pubDate>
+                    <category>Psychology &amp; Mental health</category>                    <pubDate>Wed, 16 Dec 2026 19:00:08 EST</pubDate>
                     <guid isPermaLink="false">news716649677</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/young-adult-with-docto.jpg" width="90" height="90" />
                                     </item>
@@ -46,8 +138,7 @@
                     <title>Single-cell, multi-omic method reveals how brain cells change with age</title>
                     <description>As the brain ages, neurons become less effective at building new connections, communication between cells slows down and inflammation increases. Yet when scientists studied the messenger RNA (mRNA) inside aging neurons, they found surprisingly modest differences between young and old cells. A new study explains the discrepancy: Aging brain cells often change their production of proteins even when mRNA levels remain steady.</description>
                     <link>https://medicalxpress.com/news/2026-12-cell-multi-omic-method-reveals.html</link>
-                    <category></category>
-                    <pubDate>Wed, 16 Dec 2026 19:00:06 EST</pubDate>
+                    <category>Healthy aging</category>                    <pubDate>Wed, 16 Dec 2026 19:00:06 EST</pubDate>
                     <guid isPermaLink="false">news716658781</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/single-cell-multi-omic.jpg" width="90" height="90" />
                                     </item>
@@ -55,8 +146,7 @@
                     <title>Parents should &#039;think twice&#039; about AI companion toys for kids this Christmas</title>
                     <description>Parents should think twice before buying a chatty AI companion toy for their kids this Christmas, warns an expert in the Christmas issue of The BMJ. Robert Hughes at the London School of Hygiene and Tropical Medicine says these soft and cuddly robots will never tire or lose their temper, and they promise to learn exactly what to say to soothe a crying child. Yet beneath this frictionless caregiving lie profound developmental risks.</description>
                     <link>https://medicalxpress.com/news/2026-12-parents-ai-companion-toys-kids.html</link>
-                    <category></category>
-                    <pubDate>Wed, 16 Dec 2026 18:30:13 EST</pubDate>
+                    <category>Children&#039;s health</category>                    <pubDate>Wed, 16 Dec 2026 18:30:13 EST</pubDate>
                     <guid isPermaLink="false">news716632922</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/child-christmas-presen.jpg" width="90" height="90" />
                                     </item>
@@ -64,8 +154,7 @@
                     <title>England&#039;s health atlas links more than 1,000 conditions to higher risk of COVID-19 death</title>
                     <description>A team of data scientists, NHS doctors and patients, led by University College London (UCL), has mapped how thousands of pre-existing diseases shaped people&#039;s risk of COVID-19, drawing on data from the entire population of England.</description>
                     <link>https://medicalxpress.com/news/2026-12-england-health-atlas-links-conditions.html</link>
-                    <category></category>
-                    <pubDate>Wed, 16 Dec 2026 18:30:11 EST</pubDate>
+                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Wed, 16 Dec 2026 18:30:11 EST</pubDate>
                     <guid isPermaLink="false">news716657882</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/pandemic-project-creat-1.jpg" width="90" height="90" />
                                     </item>
@@ -73,8 +162,7 @@
                     <title>Is this the last Christmas together?</title>
                     <description>As loved ones gather around the table this Christmas, palliative care doctor Matthew Doré reflects on the chances of everyone returning next year.</description>
                     <link>https://medicalxpress.com/news/2026-12-christmas.html</link>
-                    <category></category>
-                    <pubDate>Wed, 16 Dec 2026 18:30:08 EST</pubDate>
+                    <category>Healthy aging</category>                    <pubDate>Wed, 16 Dec 2026 18:30:08 EST</pubDate>
                     <guid isPermaLink="false">news716619224</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2022/christmas-dinner.jpg" width="90" height="90" />
                                     </item>
@@ -82,8 +170,7 @@
                     <title>Study finds commonly used ICU flu treatment ineffective</title>
                     <description>A major international study led by researchers from Monash University has uncovered serious safety concerns over a common flu medication when used for critically ill patients. Oseltamivir, an antiviral medication commonly known by the brand name Tamiflu, has been used across the world for decades to treat critically ill patients with influenza, despite a lack of evidence around its safety for this patient cohort.</description>
                     <link>https://medicalxpress.com/news/2026-12-commonly-icu-flu-treatment-ineffective.html</link>
-                    <category></category>
-                    <pubDate>Wed, 16 Dec 2026 18:30:06 EST</pubDate>
+                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Wed, 16 Dec 2026 18:30:06 EST</pubDate>
                     <guid isPermaLink="false">news716637394</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/oseltamivir.jpg" width="90" height="90" />
                                     </item>
@@ -91,8 +178,7 @@
                     <title>FIFA rules highlight repeatedly missed signs of concussion in &#039;Home Alone&#039; bandits</title>
                     <description>Harry and Marv, the so-called Wet Bandits in the 1990 film &quot;Home Alone,&quot; showed multiple visible signs of suspected concussion under FIFA guidelines after blows to the head, but opportunities for clinical assessment and removal from criminal activity were repeatedly missed, finds a study in the Christmas issue of The BMJ.</description>
                     <link>https://medicalxpress.com/news/2026-12-fifa-highlight-concussion-home-bandits.html</link>
-                    <category></category>
-                    <pubDate>Wed, 16 Dec 2026 18:30:04 EST</pubDate>
+                                        <pubDate>Wed, 16 Dec 2026 18:30:04 EST</pubDate>
                     <guid isPermaLink="false">news716621971</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/head-impact.jpg" width="90" height="90" />
                                     </item>
@@ -100,8 +186,7 @@
                     <title>How accurate is Santa&#039;s annual classification of children?</title>
                     <description>Santa&#039;s annual classification of children into &quot;naughty&quot; or &quot;nice&quot; reproduces three statistical errors that recur throughout medical research, says a team of UK experts in the Christmas issue of The BMJ.</description>
                     <link>https://medicalxpress.com/news/2026-12-accurate-santa-annual-classification-children.html</link>
-                    <category></category>
-                    <pubDate>Wed, 16 Dec 2026 18:30:02 EST</pubDate>
+                                        <pubDate>Wed, 16 Dec 2026 18:30:02 EST</pubDate>
                     <guid isPermaLink="false">news716621809</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/santas-list.jpg" width="90" height="90" />
                                     </item>
@@ -109,8 +194,7 @@
                     <title>Overlooked molecule may help regulate fat metabolism in the liver</title>
                     <description>Our cells turn nutrients into energy with assistance from enzymes called sirtuins. Sirtuins—widely studied for their roles in metabolism and aging—use a molecule known as NAD⁺ to carry out their biological functions. Yet scientists know little about the molecular byproducts generated when sirtuins break down NAD⁺.</description>
                     <link>https://medicalxpress.com/news/2026-12-overlooked-molecule-fat-metabolism-liver.html</link>
-                    <category></category>
-                    <pubDate>Wed, 16 Dec 2026 18:20:09 EST</pubDate>
+                    <category>Nutrition &amp; Healthy eating</category>                    <pubDate>Wed, 16 Dec 2026 18:20:09 EST</pubDate>
                     <guid isPermaLink="false">news716658301</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/overlooked-molecule-ma.jpg" width="90" height="90" />
                                     </item>
@@ -118,8 +202,7 @@
                     <title>Drinking outdoors this winter? Why feeling warmer after alcohol can be misleading (and potentially dangerous)</title>
                     <description>Imagine settling into your seat at an outdoor hockey game. You have a winter coat, gloves and a beer. By the first intermission, the cold bothers you less than it did before you started drinking. Your friends are heading inside to warm up. Would you stay in your seat for another period?</description>
                     <link>https://medicalxpress.com/news/2026-12-outdoors-winter-warmer-alcohol-potentially.html</link>
-                    <category></category>
-                    <pubDate>Wed, 16 Dec 2026 18:20:04 EST</pubDate>
+                    <category>Healthy living</category>                    <pubDate>Wed, 16 Dec 2026 18:20:04 EST</pubDate>
                     <guid isPermaLink="false">news716648901</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/drinking-outdoors-this.jpg" width="90" height="90" />
                                     </item>
@@ -127,8 +210,7 @@
                     <title>Illinois becomes first state to shield biomarker data from discrimination</title>
                     <description>A law that makes Illinois the first state to extend privacy and anti-discrimination protections to patient biomarker information goes into effect in January, a landmark development that can provide an example for other states and federal policy.</description>
                     <link>https://medicalxpress.com/news/2026-12-illinois-state-shield-biomarker-discrimination.html</link>
-                    <category></category>
-                    <pubDate>Wed, 16 Dec 2026 18:00:05 EST</pubDate>
+                                        <pubDate>Wed, 16 Dec 2026 18:00:05 EST</pubDate>
                     <guid isPermaLink="false">news716646858</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/gsu-researcher-examine.jpg" width="90" height="90" />
                                     </item>
@@ -136,8 +218,7 @@
                     <title>Researchers identify immune cell population linked to memory impairment after traumatic brain injury</title>
                     <description>A new study led by Shini-chi Kano, M.D., Ph.D., a professor in the University of Alabama at Birmingham Department of Psychiatry and Behavioral Neurobiology, has uncovered a key biological mechanism that may help explain why some patients experience long-term cognitive decline following traumatic brain injury. The study&#039;s findings, published in Nature Communications, identify a unique population of immune cells in the brain that contributes to chronic inflammation and memory impairment after injury.</description>
                     <link>https://medicalxpress.com/news/2026-12-immune-cell-population-linked-memory.html</link>
-                    <category></category>
-                    <pubDate>Wed, 16 Dec 2026 18:00:01 EST</pubDate>
+                                        <pubDate>Wed, 16 Dec 2026 18:00:01 EST</pubDate>
                     <guid isPermaLink="false">news716658001</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-identify-i-2.jpg" width="90" height="90" />
                                     </item>
@@ -145,8 +226,7 @@
                     <title>Can music heal our tissues? Researchers pioneer sound as a regenerative tool</title>
                     <description>UConn&#039;s Cato T. Laurencin Institute for Regenerative Engineering recently sponsored the 15th annual Jazz on the Vineyard concert in Oak Bluffs on Martha&#039;s Vineyard, Massachusetts, through its Healing Power of Music series, bringing together community support for Connecticut youth with emerging science on how music may influence healing.</description>
                     <link>https://medicalxpress.com/news/2026-12-music-tissues-regenerative-tool.html</link>
-                    <category></category>
-                    <pubDate>Wed, 16 Dec 2026 17:40:04 EST</pubDate>
+                                        <pubDate>Wed, 16 Dec 2026 17:40:04 EST</pubDate>
                     <guid isPermaLink="false">news716644202</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/can-music-heal-our-tis.jpg" width="90" height="90" />
                                     </item>
@@ -154,8 +234,7 @@
                     <title>Exploring the role of microRNAs in epithelial tissue development and tumor suppression</title>
                     <description>A new Northwestern Medicine study published in Nature Communications has explored the role of a specific family of small, noncoding RNA molecules called miR-200 microRNAs, which are known for their potent ability to suppress tumor formation, and has for the first time detailed the family&#039;s role in regulating epithelial tissue development.</description>
                     <link>https://medicalxpress.com/news/2026-12-exploring-role-micrornas-epithelial-tissue.html</link>
-                    <category></category>
-                    <pubDate>Wed, 16 Dec 2026 17:40:01 EST</pubDate>
+                    <category>Skin &amp; Hair care</category>                    <pubDate>Wed, 16 Dec 2026 17:40:01 EST</pubDate>
                     <guid isPermaLink="false">news716657942</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/hair-follicles-with-se.jpg" width="90" height="90" />
                                     </item>
@@ -163,118 +242,9 @@
                     <title>More distinct brain networks may help some people stay mentally sharp despite Alzheimer&#039;s brain changes</title>
                     <description>Alzheimer&#039;s disease is thought to be caused by beta-amyloid and tau proteins that disrupt communication between brain cells. Yet some people who have higher levels of these proteins remain cognitively healthy, and scientists have yet to understand why.</description>
                     <link>https://medicalxpress.com/news/2026-12-distinct-brain-networks-people-stay.html</link>
-                    <category></category>
-                    <pubDate>Wed, 16 Dec 2026 17:20:08 EST</pubDate>
+                    <category>Healthy aging</category>                    <pubDate>Wed, 16 Dec 2026 17:20:08 EST</pubDate>
                     <guid isPermaLink="false">news716656922</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/study-finds-link-betwe-1.jpg" width="90" height="90" />
                                     </item>
-                            <item>
-                    <title>Nearly half of patients with cancer report a history of smoking, report finds</title>
-                    <description>Nearly half of patients with cancer treated at hospitals accredited by the American College of Surgeons (ACS) Commission on Cancer (CoC) reported a history of tobacco smoking, according to a new cancer report released by the ACS. The report also discusses how far patients travel for cancer care, with rural patients generally facing longer distances.</description>
-                    <link>https://medicalxpress.com/news/2026-12-patients-cancer-history.html</link>
-                    <category></category>
-                    <pubDate>Wed, 16 Dec 2026 17:20:05 EST</pubDate>
-                    <guid isPermaLink="false">news716644099</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/smoker-3.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>Study explores barriers to colorectal cancer screening among Black immigrants</title>
-                    <description>Researchers at the Johns Hopkins Sidney Kimmel Comprehensive Cancer Center studying colorectal cancer screening behaviors among Black immigrants and refugees in Maryland found that knowledge and awareness alone may not be enough to get people screened. Access to health care services, financial and logistical challenges, fear, misconceptions, and cultural and religious beliefs were among the factors that influenced screening decisions.</description>
-                    <link>https://medicalxpress.com/news/2026-12-explores-barriers-colorectal-cancer-screening.html</link>
-                    <category></category>
-                    <pubDate>Wed, 16 Dec 2026 17:10:04 EST</pubDate>
-                    <guid isPermaLink="false">news716643574</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/study-explores-barrier.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>Targeted therapy provides durable benefit for patients with HER2-mutant lung cancer</title>
-                    <description>The oral targeted therapy sevabertinib produced durable responses and prolonged disease control in patients with advanced HER2-mutant non-small cell lung cancer (NSCLC), according to research led by investigators at The University of Texas MD Anderson Cancer Center.</description>
-                    <link>https://medicalxpress.com/news/2026-12-therapy-durable-benefit-patients-her2.html</link>
-                    <category></category>
-                    <pubDate>Wed, 16 Dec 2026 17:00:01 EST</pubDate>
-                    <guid isPermaLink="false">news716637406</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2024/lung.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>Christmas babies: Sleep science around birth explored through a Nativity lens</title>
-                    <description>This article uses the Nativity story to explore what we know today about sleep during pregnancy and early infancy. No disrespect intended toward those for whom the Nativity is an intrinsic part of their religious beliefs.</description>
-                    <link>https://medicalxpress.com/news/2026-12-christmas-babies-science-birth-explored.html</link>
-                    <category></category>
-                    <pubDate>Wed, 16 Dec 2026 16:40:04 EST</pubDate>
-                    <guid isPermaLink="false">news716643086</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/nativity.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>How mTOR signaling helps regulate the size of the developing cerebral cortex</title>
-                    <description>Microcephaly is a condition in which the brain is smaller than expected for a person&#039;s age. It can be associated with intellectual disabilities or difficulties with motor skills. Genetic causes and malfunctioning molecular signaling pathways are major factors. New research from the Hippenmeyer group at the Institute of Science and Technology Austria (ISTA) shows how the mTOR signaling pathway helps maintain brain size during development in mice.</description>
-                    <link>https://medicalxpress.com/news/2026-12-mtor-size-cerebral-cortex.html</link>
-                    <category></category>
-                    <pubDate>Wed, 16 Dec 2026 16:40:01 EST</pubDate>
-                    <guid isPermaLink="false">news716656081</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/the-brain-size-guardia-4.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>Q&amp;A: How family support shapes mental health for cancer survivors turned caregivers</title>
-                    <description>More than 5 million Americans living with cancer or surviving cancer are also caring for children, their parents or their spouses. It&#039;s a trend that will continue to grow as people live longer, according to Natalia Babenko, who recently earned her doctoral degree from the USF School of Aging Studies in the College of Behavioral and Community Sciences.</description>
-                    <link>https://medicalxpress.com/news/2026-12-qa-family-mental-health-cancer.html</link>
-                    <category></category>
-                    <pubDate>Wed, 16 Dec 2026 16:20:08 EST</pubDate>
-                    <guid isPermaLink="false">news716642479</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/family-support.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>How neurons cope with an energy shortfall in hereditary Parkinson&#039;s disease</title>
-                    <description>A research team has uncovered the mechanism by which neurons compensate for insufficient energy production on their own in hereditary Parkinson&#039;s disease. The researchers found that neurons initially increase levels of the TSPO protein to use an alternative energy source, but as this protective capacity weakens over time, neurodegenerative changes worsen. The findings are published in the journal Nature Communications.</description>
-                    <link>https://medicalxpress.com/news/2026-12-neurons-cope-energy-shortfall-hereditary.html</link>
-                    <category></category>
-                    <pubDate>Wed, 16 Dec 2026 16:20:06 EST</pubDate>
-                    <guid isPermaLink="false">news716655662</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/the-energy-crisis-in-h.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>Study finds growing burden of multiple sclerosis across the United States</title>
-                    <description>The burden of multiple sclerosis (MS) in the United States has increased over three decades, particularly for female individuals and people living in northern and mountain states, according to a systematic analysis published in Neurology. The burden of MS includes the prevalence of the disease, health loss from disability and death rates.</description>
-                    <link>https://medicalxpress.com/news/2026-12-burden-multiple-sclerosis-states.html</link>
-                    <category></category>
-                    <pubDate>Wed, 16 Dec 2026 16:00:11 EST</pubDate>
-                    <guid isPermaLink="false">news716619801</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2023/woman-in-wheelchair-1.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>Stroke after lymphoma diagnosis associated with higher risk of early death</title>
-                    <description>People with lymphoma, a type of blood cancer, who had a stroke after their diagnosis had twice the risk of death during the study as people with lymphoma who did not have a stroke, according to a study published in Neurology. The study also found that people who had a stroke within the first six months after lymphoma diagnosis had the poorest survival, even when compared with people who had a stroke before being diagnosed.</description>
-                    <link>https://medicalxpress.com/news/2026-12-lymphoma-diagnosis-higher-early-death.html</link>
-                    <category></category>
-                    <pubDate>Wed, 16 Dec 2026 16:00:04 EST</pubDate>
-                    <guid isPermaLink="false">news716620164</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2023/diagnosis-1.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>Age-related changes in blood cells may help aggressive thyroid cancer resist treatment</title>
-                    <description>Anaplastic thyroid cancer (ATC) is a rare, aggressive cancer that is most often found in adults over 60—when age-related changes to blood cells are also happening. While ATCs account for only 2 in every 100 cases of thyroid cancer, responses to treatment rarely last. Even with targeted therapies, the median survival for ATC is around 15 months.</description>
-                    <link>https://medicalxpress.com/news/2026-12-age-blood-cells-aggressive-thyroid.html</link>
-                    <category></category>
-                    <pubDate>Wed, 16 Dec 2026 16:00:02 EST</pubDate>
-                    <guid isPermaLink="false">news716655422</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/discovery-that-aging-b.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>Researchers work with families to develop technology supporting independent living</title>
-                    <description>For parents of adults with intellectual and developmental disabilities, helping their children prepare for more independent lives can mean balancing hopes for the future with questions about the support they will need. One question, shared during a research interview, became part of the title of a paper by Oakland University researchers: &quot;What&#039;s going to happen after I&#039;m gone?&quot;</description>
-                    <link>https://medicalxpress.com/news/2026-12-families-technology-independent.html</link>
-                    <category></category>
-                    <pubDate>Wed, 16 Dec 2026 15:40:06 EST</pubDate>
-                    <guid isPermaLink="false">news716641877</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-work-with-2.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>Alternating cancer-killing viruses may help later doses get past antibodies and reach tumors</title>
-                    <description>Mayo Clinic researchers have developed an experimental approach that could help cancer-killing viruses reach tumors even after the immune system has learned to block them. In preclinical studies, changing the virus&#039;s surface proteins helped overcome an immune barrier that can limit repeated treatment.</description>
-                    <link>https://medicalxpress.com/news/2026-12-alternating-cancer-viruses-doses-antibodies.html</link>
-                    <category></category>
-                    <pubDate>Wed, 16 Dec 2026 15:40:03 EST</pubDate>
-                    <guid isPermaLink="false">news716655183</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/study-explores-immune-1.jpg" width="90" height="90" />
-                                    </item>
-                    </channel>
+                        </channel>
 </rss>
