@@ -422,7 +422,33 @@ function buildAemPageUrl(org, repo, path) {
   const normalizedPath = path.startsWith('/') ? path : `/${path}`;
   return `https://main--${repo}--${org}.aem.live${normalizedPath}`;
 }
-
+// Claude BEGIN
+// Reads the page <title> from the live site, falling back to the preview site
+// (page not yet published). Never throws: returns '' if the title can't be read.
+async function fetchPageTitle(org, repo, path) {
+  const normalizedPath = path.startsWith('/') ? path : `/${path}`;
+  const bases = [
+    `https://main--${repo}--${org}.aem.live`,
+    `https://main--${repo}--${org}.aem.page`,
+  ];
+  for (const base of bases) {
+    try {
+      // eslint-disable-next-line no-await-in-loop
+      const resp = await fetch(`${base}${normalizedPath}`);
+      if (resp.ok) {
+        // eslint-disable-next-line no-await-in-loop
+        const doc = new DOMParser().parseFromString(await resp.text(), 'text/html');
+        const title = (doc.querySelector('title')?.textContent || '').trim();
+        if (title) return title;
+      }
+    } catch (e) {
+      // eslint-disable-next-line no-console
+      console.warn('[task-management] Page title fetch failed:', base, e);
+    }
+  }
+  return '';
+}
+// Claude END
 const REVIEW_PROGRESS_SEQUENCE = [
   'Fetching page details…',
   'Collecting user details…',
@@ -483,7 +509,9 @@ async function invokeExternalService(token, context, onProgress = () => { }) {
   }
 
   resolvedPayload.aemPageUrl = buildAemPageUrl(org, repo, path);
-
+  // Claude BEGIN
+  resolvedPayload['page-title'] = await fetchPageTitle(org, repo, path);
+  // Claude END
   onProgress('Creating project in Workfront…');
   // eslint-disable-next-line no-console
   console.log('[task-management] Calling service →', resolvedUrl);
