@@ -502,7 +502,17 @@ async function invokeExternalService(token, context, onProgress = () => { }) {
   }
 
   onProgress('Creating review task…');
-  const result = await resp.json();
+  // Claude BEGIN
+  // Fusion webhooks reply with plain text ("Accepted") unless a Webhook response
+  // module is configured, so parse JSON only when the body is JSON.
+  const bodyText = await resp.text();
+  let result = bodyText;
+  try {
+    result = JSON.parse(bodyText);
+  } catch (e) {
+    // non-JSON response is fine
+  }
+  //Claude END
   onProgress('Assigning it to the user…');
   onProgress('Nearly completed…');
   return result;
