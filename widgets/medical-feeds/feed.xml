@@ -7,6 +7,22 @@
             <description>Medical Xpress internet news portal provides the latest news on science including: Physics, Nanotechnology, Life Sciences, Space Science, Earth Science, Environment, Health and Medicine.</description>
 
                             <item>
+                    <title>Natural antibiotic tackles tuberculosis bacteria by hitting a newfound target</title>
+                    <description>Tuberculosis is the deadliest bacterial infectious disease worldwide, and it is caused by mycobacteria. An international research team has discovered a promising natural antibiotic against this disease and deciphered its mechanism of action. The compound could provide a basis for the development of new drugs.</description>
+                    <link>https://medicalxpress.com/news/2026-12-natural-antibiotic-tackles-tuberculosis-bacteria.html</link>
+                                        <pubDate>Sat, 19 Dec 2026 17:00:05 EST</pubDate>
+                    <guid isPermaLink="false">news716727780</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/new-compound-found-to.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>Barriers to health care after liver transplantation may lead to more emergency room visits and hospitalizations</title>
+                    <description>Organ transplantation often is a lifesaving and increasingly long-lasting treatment. Ensuring the best possible outcome, however, requires lifelong vigilance in the form of routine checkups and testing for signs of rejection or other potential complications.</description>
+                    <link>https://medicalxpress.com/news/2026-12-barriers-health-liver-transplantation-emergency.html</link>
+                    <category>Digestive health</category>                    <pubDate>Sat, 19 Dec 2026 17:00:03 EST</pubDate>
+                    <guid isPermaLink="false">news716821915</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/barriers-to-health-car-1.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
                     <title>Global patient data helps AI spot rare genetic disorders more accurately</title>
                     <description>Artificial intelligence can assist doctors in diagnosing rare genetic diseases. However, many of the AI systems used for this purpose have so far been developed primarily using data from European or Western populations. An international research team including researchers from the University Hospital Bonn (UKB), the University of Bonn, and the University Hospital Cologne has now shown that this can compromise diagnostic accuracy for people of other ancestral backgrounds—and that more diverse patient data can significantly improve the systems&#039; performance. The findings have been published in the journal Nature Genetics.</description>
                     <link>https://medicalxpress.com/news/2026-12-global-patient-ai-rare-genetic.html</link>
@@ -229,22 +245,6 @@
                     <category>Women&#039;s health</category>                    <pubDate>Fri, 18 Dec 2026 13:20:10 EST</pubDate>
                     <guid isPermaLink="false">news716813543</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/postmenopausal-brain-m.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>New drug design helps experimental Alzheimer&#039;s treatment reach the brain</title>
-                    <description>A newly designed Alzheimer&#039;s drug improves learning and memory to healthy levels in a mouse model of the disease. In Alzheimer&#039;s disease, a brain protein called tau stops working correctly, which destabilizes important parts of brain cells&#039; internal architecture.</description>
-                    <link>https://medicalxpress.com/news/2026-12-drug-experimental-alzheimer-treatment-brain.html</link>
-                    <category>Healthy aging</category>                    <pubDate>Fri, 18 Dec 2026 13:20:05 EST</pubDate>
-                    <guid isPermaLink="false">news716817842</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/new-drug-design-helps.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>Mapping the brain&#039;s information flow shows how sensory regions feed into higher-level cognition</title>
-                    <description>Recent advances in brain imaging have allowed scientists to construct increasingly detailed maps, called connectomes, of the brain&#039;s neural connections. While these maps help scientists understand how brain regions are linked, they provide limited information about the direction in which signals travel.</description>
-                    <link>https://medicalxpress.com/news/2026-12-brain-sensory-regions-higher-cognition.html</link>
-                                        <pubDate>Fri, 18 Dec 2026 13:00:10 EST</pubDate>
-                    <guid isPermaLink="false">news716817781</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/mapping-the-direction-1.jpg" width="90" height="90" />
                                     </item>
                         </channel>
 </rss>
