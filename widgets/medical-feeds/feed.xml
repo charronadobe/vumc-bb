@@ -1,17 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
-<channel>
+    <channel>
                     <title>Medical Xpress - latest medical and health news stories</title>
             <link>https://medicalxpress.com/</link>
-            <language>en-us</language> 
+            <language>en-us</language>
             <description>Medical Xpress internet news portal provides the latest news on science including: Physics, Nanotechnology, Life Sciences, Space Science, Earth Science, Environment, Health and Medicine.</description>
 
+                            <item>
+                    <title>What are the sexual health concerns of partnered and unpartnered women with breast cancer?</title>
+                    <description>Sexual dysfunction is a common side effect of breast cancer treatment. New research reveals that unpartnered and partnered breast cancer survivors experience both similar and different sexual health concerns. The findings are published online in CANCER.</description>
+                    <link>https://medicalxpress.com/news/2026-12-sexual-health-partnered-unpartnered-women.html</link>
+                    <category>Women&#039;s health</category>                    <pubDate>Mon, 21 Dec 2026 03:10:02 EST</pubDate>
+                    <guid isPermaLink="false">news716708837</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2022/breast-cancer.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>Canada rolls out long COVID guidelines, putting infection prevention first</title>
+                    <description>A new guideline series, aimed at helping people with post-COVID-19 condition, better known as &quot;long COVID,&quot; launches in CMAJ (Canadian Medical Association Journal). Post-COVID-19 condition has been defined by the World Health Organization as occurring &quot;in individuals with a history of probable or confirmed SARS-CoV-2 infection, usually three months from the onset of COVID-19 with symptoms that last for at least two months and cannot be explained by an alternative diagnosis.&quot;</description>
+                    <link>https://medicalxpress.com/news/2026-12-canada-covid-guidelines-infection.html</link>
+                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Mon, 21 Dec 2026 00:10:03 EST</pubDate>
+                    <guid isPermaLink="false">news716709619</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2020/4-covid19.jpg" width="90" height="90" />
+                                    </item>
                             <item>
                     <title>Why kids with ADHD are more likely to get injured, and what to do about it</title>
                     <description>Is it always your child dashing onto the road or falling from a tree and breaking their arm? For parents of children with attention-deficit/hyperactivity disorder (ADHD), this might be a familiar feeling. And there is evidence to back it: Children and adolescents with ADHD are more likely to take risks, and this leads to more accidents.</description>
                     <link>https://medicalxpress.com/news/2026-12-kids-adhd.html</link>
-                    <category></category>
-                    <pubDate>Sun, 20 Dec 2026 20:30:01 EST</pubDate>
+                    <category>Children&#039;s health</category>                    <pubDate>Sun, 20 Dec 2026 20:30:01 EST</pubDate>
                     <guid isPermaLink="false">news716619574</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/kid-injury.jpg" width="90" height="90" />
                                     </item>
@@ -19,8 +34,7 @@
                     <title>Phase 3 trial shows unrelated donor transplants outperform standard care in children</title>
                     <description>Failure-free survival was markedly better for children and young adults with newly diagnosed severe aplastic anemia who received a bone marrow transplant from highly matched unrelated donors than for those who received immunosuppressive therapy, the standard of care for patients without a matched related donor. Immunosuppressive therapy has been the standard of care for four decades for this patient group, but this largest-ever prospective, randomized phase 3 trial shows that bone marrow transplant delivers superior results with a low risk of graft-versus-host disease (GVHD). The findings are published in the journal Blood.</description>
                     <link>https://medicalxpress.com/news/2026-12-phase-trial-unrelated-donor-transplants.html</link>
-                    <category></category>
-                    <pubDate>Sun, 20 Dec 2026 17:00:04 EST</pubDate>
+                    <category>Children&#039;s health</category>                    <pubDate>Sun, 20 Dec 2026 17:00:04 EST</pubDate>
                     <guid isPermaLink="false">news716561742</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/surgery-13.jpg" width="90" height="90" />
                                     </item>
@@ -28,8 +42,7 @@
                     <title>&#039;Shouldn&#039;t you be resting?&#039; Why pregnant women struggle to stay active</title>
                     <description>Most pregnant women know that physical activity is good for them, yet few get enough of it. Research in Québec suggests motivation isn&#039;t the main hurdle. Beliefs, support from those around them and whether they feel they can fit exercise into their daily lives matter just as much.</description>
                     <link>https://medicalxpress.com/news/2026-12-shouldnt-resting-pregnant-women-struggle.html</link>
-                    <category></category>
-                    <pubDate>Sun, 20 Dec 2026 14:00:04 EST</pubDate>
+                    <category>Pregnancy</category>                    <pubDate>Sun, 20 Dec 2026 14:00:04 EST</pubDate>
                     <guid isPermaLink="false">news716727894</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/shouldnt-you-be-restin.jpg" width="90" height="90" />
                                     </item>
@@ -37,8 +50,7 @@
                     <title>Could an anticancer drug serve as a new Alzheimer&#039;s treatment? Researchers identify missing link</title>
                     <description>With Alzheimer&#039;s disease affecting roughly 1 in 9 South Carolinians age 65 and older, researchers at MUSC are tackling the challenge by exploring a new approach to treatment. In a study published in EMBO Reports, the team identified a mechanism that may help to explain why aging brain cells struggle to remove damaged mitochondria, a process that appears to be disrupted in the disease.</description>
                     <link>https://medicalxpress.com/news/2026-12-anticancer-drug-alzheimer-treatment-link.html</link>
-                    <category></category>
-                    <pubDate>Sun, 20 Dec 2026 12:00:02 EST</pubDate>
+                    <category>Healthy aging</category>                    <pubDate>Sun, 20 Dec 2026 12:00:02 EST</pubDate>
                     <guid isPermaLink="false">news716809994</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/could-an-anticancer-dr.jpg" width="90" height="90" />
                                     </item>
@@ -46,8 +58,7 @@
                     <title>Heavy smartphone use linked to severe back pain and headaches</title>
                     <description>Hours of scrolling may be taking a toll on your back, according to a new study.</description>
                     <link>https://medicalxpress.com/news/2026-12-heavy-smartphone-linked-severe-pain.html</link>
-                    <category></category>
-                    <pubDate>Sun, 20 Dec 2026 09:00:04 EST</pubDate>
+                    <category>Healthy living</category>                    <pubDate>Sun, 20 Dec 2026 09:00:04 EST</pubDate>
                     <guid isPermaLink="false">news716821365</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/smartphone-use.jpg" width="90" height="90" />
                                     </item>
@@ -55,8 +66,7 @@
                     <title>Turning physical activity into power for wearable health monitoring</title>
                     <description>What if exercising could not only improve your health but also generate the electricity needed to monitor it? Researchers led by Distinguished Professor Zong-Hong Lin at National Taiwan University&#039;s Department of Biomedical Engineering have developed a wearable sensing system that brings this idea a step closer to reality. The findings are published in Advanced Science.</description>
                     <link>https://medicalxpress.com/news/2026-12-physical-power-wearable-health.html</link>
-                    <category></category>
-                    <pubDate>Sat, 19 Dec 2026 20:30:03 EST</pubDate>
+                    <category>Fitness &amp; Physical activity</category>                    <pubDate>Sat, 19 Dec 2026 20:30:03 EST</pubDate>
                     <guid isPermaLink="false">news716721650</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/turning-physical-activ.jpg" width="90" height="90" />
                                     </item>
@@ -64,8 +74,7 @@
                     <title>Natural antibiotic tackles tuberculosis bacteria by hitting a newfound target</title>
                     <description>Tuberculosis is the deadliest bacterial infectious disease worldwide, and it is caused by mycobacteria. An international research team has discovered a promising natural antibiotic against this disease and deciphered its mechanism of action. The compound could provide a basis for the development of new drugs.</description>
                     <link>https://medicalxpress.com/news/2026-12-natural-antibiotic-tackles-tuberculosis-bacteria.html</link>
-                    <category></category>
-                    <pubDate>Sat, 19 Dec 2026 17:00:05 EST</pubDate>
+                                        <pubDate>Sat, 19 Dec 2026 17:00:05 EST</pubDate>
                     <guid isPermaLink="false">news716727780</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/new-compound-found-to.jpg" width="90" height="90" />
                                     </item>
@@ -73,8 +82,7 @@
                     <title>Barriers to health care after liver transplantation may lead to more emergency room visits and hospitalizations</title>
                     <description>Organ transplantation often is a lifesaving and increasingly long-lasting treatment. Ensuring the best possible outcome, however, requires lifelong vigilance in the form of routine checkups and testing for signs of rejection or other potential complications.</description>
                     <link>https://medicalxpress.com/news/2026-12-barriers-health-liver-transplantation-emergency.html</link>
-                    <category></category>
-                    <pubDate>Sat, 19 Dec 2026 17:00:03 EST</pubDate>
+                    <category>Digestive health</category>                    <pubDate>Sat, 19 Dec 2026 17:00:03 EST</pubDate>
                     <guid isPermaLink="false">news716821915</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/barriers-to-health-car-1.jpg" width="90" height="90" />
                                     </item>
@@ -82,8 +90,7 @@
                     <title>Global patient data helps AI spot rare genetic disorders more accurately</title>
                     <description>Artificial intelligence can assist doctors in diagnosing rare genetic diseases. However, many of the AI systems used for this purpose have so far been developed primarily using data from European or Western populations. An international research team including researchers from the University Hospital Bonn (UKB), the University of Bonn, and the University Hospital Cologne has now shown that this can compromise diagnostic accuracy for people of other ancestral backgrounds—and that more diverse patient data can significantly improve the systems&#039; performance. The findings have been published in the journal Nature Genetics.</description>
                     <link>https://medicalxpress.com/news/2026-12-global-patient-ai-rare-genetic.html</link>
-                    <category></category>
-                    <pubDate>Sat, 19 Dec 2026 14:00:08 EST</pubDate>
+                                        <pubDate>Sat, 19 Dec 2026 14:00:08 EST</pubDate>
                     <guid isPermaLink="false">news716823096</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/global-patient-data-he.jpg" width="90" height="90" />
                                     </item>
@@ -91,8 +98,7 @@
                     <title>Three-state pilot study tracks in-person care after people order abortion pills online</title>
                     <description>Today, the Guttmacher Institute released findings from a pilot study that is part of a major new research initiative, the Online Medication Abortion Study (OMAS). Published as a research letter in JAMA Network Open, the study provides insights into the in-person care-seeking behavior of 2,508 people in Florida, Indiana and Louisiana who ordered medication abortion pills online in 2023 and 2024.</description>
                     <link>https://medicalxpress.com/news/2026-12-state-tracks-person-people-abortion.html</link>
-                    <category></category>
-                    <pubDate>Sat, 19 Dec 2026 14:00:04 EST</pubDate>
+                    <category>Reproductive health</category>                    <pubDate>Sat, 19 Dec 2026 14:00:04 EST</pubDate>
                     <guid isPermaLink="false">news716808565</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/pills-1.jpg" width="90" height="90" />
                                     </item>
@@ -100,8 +106,7 @@
                     <title>Scientists engineer ready-to-use T cells that recognize solid tumors in 3 distinct ways</title>
                     <description>Scientists at the UCLA Broad Stem Cell Research Center have developed an experimental, off-the-shelf T-cell therapy that can recognize cancer in three distinct ways. The approach aims to address a major challenge in treating solid tumors: Cancer cells within a single tumor can display different molecular markers, allowing some to evade targeted therapies. The study was published in the Proceedings of the National Academy of Sciences.</description>
                     <link>https://medicalxpress.com/news/2026-12-scientists-ready-cells-solid-tumors.html</link>
-                    <category></category>
-                    <pubDate>Sat, 19 Dec 2026 11:40:01 EST</pubDate>
+                                        <pubDate>Sat, 19 Dec 2026 11:40:01 EST</pubDate>
                     <guid isPermaLink="false">news716814390</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2025/t-cell.jpg" width="90" height="90" />
                                     </item>
@@ -109,8 +114,7 @@
                     <title>Seven small changes that can lead to more restful sleep</title>
                     <description>Clocking enough hours in bed doesn&#039;t guarantee you&#039;ll wake up refreshed. How well you sleep matters, too.</description>
                     <link>https://medicalxpress.com/news/2026-12-small-restful.html</link>
-                    <category></category>
-                    <pubDate>Sat, 19 Dec 2026 10:00:01 EST</pubDate>
+                    <category>Sleep &amp; Recovery</category>                    <pubDate>Sat, 19 Dec 2026 10:00:01 EST</pubDate>
                     <guid isPermaLink="false">news716821354</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/sleeper.jpg" width="90" height="90" />
                                     </item>
@@ -118,8 +122,7 @@
                     <title>New research could help tailor iron deficiency treatment to women&#039;s individual needs</title>
                     <description>Researchers have developed a machine learning model that predicts how efficiently women absorb iron, raising the possibility of tailoring iron supplementation to individual needs from the outset of treatment. The approach could help identify women who may need higher doses to replenish their iron stores, while sparing others from unnecessarily high doses and their associated side effects. In a small study, women identified as likely to absorb iron more efficiently received half the daily dose of other participants, with no significant difference detected in improvements in their iron stores.</description>
                     <link>https://medicalxpress.com/news/2026-12-tailor-iron-deficiency-treatment-women.html</link>
-                    <category></category>
-                    <pubDate>Sat, 19 Dec 2026 08:00:10 EST</pubDate>
+                    <category>Women&#039;s health</category>                    <pubDate>Sat, 19 Dec 2026 08:00:10 EST</pubDate>
                     <guid isPermaLink="false">news716558968</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/woman-taking-a-pill.jpg" width="90" height="90" />
                                     </item>
@@ -127,8 +130,7 @@
                     <title>COVID vaccine protects against new heart-related conditions, lingering symptoms, study finds</title>
                     <description>A new multinational study published in Global Heart finds that people vaccinated against COVID-19 are less likely to experience severe illness, cardiovascular complications and long COVID.</description>
                     <link>https://medicalxpress.com/news/2026-12-covid-vaccine-heart-conditions-lingering.html</link>
-                    <category></category>
-                    <pubDate>Sat, 19 Dec 2026 08:00:01 EST</pubDate>
+                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Sat, 19 Dec 2026 08:00:01 EST</pubDate>
                     <guid isPermaLink="false">news716558929</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/covid-vaccine-protects.jpg" width="90" height="90" />
                                     </item>
@@ -136,8 +138,7 @@
                     <title>When finding a hospital takes 4 or more calls</title>
                     <description>A joint research team led by Keiko Ueno, an assistant professor at the Innovative Clinical Research Center at Kanazawa University, examined factors associated with requiring four or more hospital inquiries before a hospital agreed to accept an ambulance patient, separately among children, adults and older adults.</description>
                     <link>https://medicalxpress.com/news/2026-12-hospital.html</link>
-                    <category></category>
-                    <pubDate>Fri, 18 Dec 2026 23:40:01 EST</pubDate>
+                                        <pubDate>Fri, 18 Dec 2026 23:40:01 EST</pubDate>
                     <guid isPermaLink="false">news716809947</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/when-finding-a-hospita.jpg" width="90" height="90" />
                                     </item>
@@ -145,8 +146,7 @@
                     <title>Psychedelic medicine—from trip to treatment</title>
                     <description>One of the first things that happens in Andrev Walden&#039;s acclaimed account of his childhood, &quot;Bloody Awful in Different Ways,&quot; is that his stepfather, the Plant Magician, locks himself in the outhouse and eats magic mushrooms to open doors to other worlds. Sometimes the mushrooms open the wrong doors, and the Plant Magician howls in terror, pursued by creatures that only he can see.</description>
                     <link>https://medicalxpress.com/news/2026-12-psychedelic-medicine-treatment.html</link>
-                    <category></category>
-                    <pubDate>Fri, 18 Dec 2026 23:00:02 EST</pubDate>
+                    <category>Psychology &amp; Mental health</category>                    <pubDate>Fri, 18 Dec 2026 23:00:02 EST</pubDate>
                     <guid isPermaLink="false">news716808350</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/psychedelic-medicine-1.jpg" width="90" height="90" />
                                     </item>
@@ -154,8 +154,7 @@
                     <title>Opening champagne this Christmas? Beware the risk of serious eye injuries</title>
                     <description>I enjoy the festive season as much as anyone, but, as an eye doctor, one sound at Christmas and New Year&#039;s parties makes me wince: the pop of a champagne cork.</description>
                     <link>https://medicalxpress.com/news/2026-12-champagne-christmas-beware-eye-injuries.html</link>
-                    <category></category>
-                    <pubDate>Fri, 18 Dec 2026 22:00:03 EST</pubDate>
+                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Fri, 18 Dec 2026 22:00:03 EST</pubDate>
                     <guid isPermaLink="false">news716821313</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/champagne-bottle.jpg" width="90" height="90" />
                                     </item>
@@ -163,8 +162,7 @@
                     <title>Popular asthma drug increases risk of insomnia, nightmares among preschool kids</title>
                     <description>Preschool children could suffer from insomnia, nightmares and sleepwalking if they take a widely prescribed asthma medication, a new study says. The drug montelukast (Singulair) increases the risk of sleep disorders in young children by 40%, researchers report in the journal Thorax.</description>
                     <link>https://medicalxpress.com/news/2026-12-popular-asthma-drug-insomnia-nightmares.html</link>
-                    <category></category>
-                    <pubDate>Fri, 18 Dec 2026 21:00:04 EST</pubDate>
+                    <category>Children&#039;s health</category>                    <pubDate>Fri, 18 Dec 2026 21:00:04 EST</pubDate>
                     <guid isPermaLink="false">news716800808</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/tired-toddler.jpg" width="90" height="90" />
                                     </item>
@@ -172,8 +170,7 @@
                     <title>Considerable financial burden seen for colorectal cancer deaths in people under 50</title>
                     <description>Individuals aged 16 to 49 years account for 8.9% of colorectal cancer (CRC) deaths, 18.2% of person-years of life lost (PYLL) and 38.2% of future lost earnings, according to a study published online in the Journal of the National Cancer Institute.</description>
                     <link>https://medicalxpress.com/news/2026-12-considerable-financial-burden-colorectal-cancer.html</link>
-                    <category></category>
-                    <pubDate>Fri, 18 Dec 2026 19:00:02 EST</pubDate>
+                    <category>Digestive health</category>                    <pubDate>Fri, 18 Dec 2026 19:00:02 EST</pubDate>
                     <guid isPermaLink="false">news716797801</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2022/colon-1.jpg" width="90" height="90" />
                                     </item>
@@ -181,8 +178,7 @@
                     <title>FDA approves Khondaya for severe Sjögren disease</title>
                     <description>The U.S. Food and Drug Administration has approved Khondaya (ianalumab-bdux) for adults with severe Sjögren disease. The Khondaya injection is given once every four weeks and reduces the number of B cells, helping to calm the immune system&#039;s attack on the body&#039;s tissues.</description>
                     <link>https://medicalxpress.com/news/2026-12-fda-khondaya-severe-sjgren-disease.html</link>
-                    <category></category>
-                    <pubDate>Fri, 18 Dec 2026 18:00:03 EST</pubDate>
+                                        <pubDate>Fri, 18 Dec 2026 18:00:03 EST</pubDate>
                     <guid isPermaLink="false">news716797806</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/rub-eyes.jpg" width="90" height="90" />
                                     </item>
@@ -190,8 +186,7 @@
                     <title>Extreme temperatures pose greatest danger to those with ill health and social disadvantage</title>
                     <description>People who are both chronically ill and socially disadvantaged face more than 10 times the risk of death from extremely hot or cold spells relative to other groups, finds a study led by a University College London (UCL) researcher.</description>
                     <link>https://medicalxpress.com/news/2026-12-extreme-temperatures-pose-greatest-danger.html</link>
-                    <category></category>
-                    <pubDate>Fri, 18 Dec 2026 17:40:06 EST</pubDate>
+                                        <pubDate>Fri, 18 Dec 2026 17:40:06 EST</pubDate>
                     <guid isPermaLink="false">news716823067</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/extreme-temperatures-p.jpg" width="90" height="90" />
                                     </item>
@@ -199,8 +194,7 @@
                     <title>Triple burden of malnutrition hits Ecuador&#039;s youngest children</title>
                     <description>Ecuador is facing a &quot;triple burden&quot; of malnutrition in early childhood, in which undernutrition, obesity and anemia coexist, according to a study led by researchers at City St George&#039;s and published in The Lancet Regional Health—Americas.</description>
                     <link>https://medicalxpress.com/news/2026-12-triple-burden-malnutrition-ecuador-youngest.html</link>
-                    <category></category>
-                    <pubDate>Fri, 18 Dec 2026 16:20:01 EST</pubDate>
+                    <category>Children&#039;s health</category>                    <pubDate>Fri, 18 Dec 2026 16:20:01 EST</pubDate>
                     <guid isPermaLink="false">news716814169</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/triple-burden-of-malnu.jpg" width="90" height="90" />
                                     </item>
@@ -208,8 +202,7 @@
                     <title>Molecular brake keeps prostate cancer from turning more aggressive in lab models</title>
                     <description>A team of researchers at Memorial Sloan Kettering Cancer Center (MSK) has identified what appears to be a critical biological brake that prevents common prostate cancers from transforming into one of the disease&#039;s deadliest forms. The discovery, published in Science, could eventually lead to treatments that stop or even reverse the development of neuroendocrine prostate cancer (NEPC).</description>
                     <link>https://medicalxpress.com/news/2026-12-molecular-prostate-cancer-aggressive-lab.html</link>
-                    <category></category>
-                    <pubDate>Fri, 18 Dec 2026 15:40:01 EST</pubDate>
+                    <category>Men&#039;s health</category>                    <pubDate>Fri, 18 Dec 2026 15:40:01 EST</pubDate>
                     <guid isPermaLink="false">news716823018</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-identify-n-15.jpg" width="90" height="90" />
                                     </item>
@@ -217,8 +210,7 @@
                     <title>Finding it hard to stay active because of a disability? Here are 5 things that can help</title>
                     <description>We all know being physically active is good for our health. But for the 5.5 million Australians living with disability, being active isn&#039;t as simple as following advice to &quot;move more.&quot;</description>
                     <link>https://medicalxpress.com/news/2026-12-hard-stay-disability.html</link>
-                    <category></category>
-                    <pubDate>Fri, 18 Dec 2026 15:20:06 EST</pubDate>
+                    <category>Fitness &amp; Physical activity</category>                    <pubDate>Fri, 18 Dec 2026 15:20:06 EST</pubDate>
                     <guid isPermaLink="false">news716820560</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/disability-workout.jpg" width="90" height="90" />
                                     </item>
@@ -226,8 +218,7 @@
                     <title>Large colorectal cancer study reveals warning signs in younger adults and impact of earlier screening</title>
                     <description>A new study led by researchers at The University of Texas MD Anderson Cancer Center found that lowering the recommended colorectal cancer screening age to 45 was associated with a substantial increase in cancer detection through screening, while symptoms and medical emergencies remained the primary reasons for diagnosis among younger patients.</description>
                     <link>https://medicalxpress.com/news/2026-12-large-colorectal-cancer-reveals-younger.html</link>
-                    <category></category>
-                    <pubDate>Fri, 18 Dec 2026 15:20:03 EST</pubDate>
+                    <category>Digestive health</category>                    <pubDate>Fri, 18 Dec 2026 15:20:03 EST</pubDate>
                     <guid isPermaLink="false">news716815462</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/large-colorectal-cance.jpg" width="90" height="90" />
                                     </item>
@@ -235,8 +226,7 @@
                     <title>New immune-boosting drug shows promise when paired with radiotherapy</title>
                     <description>Encouraging preclinical results indicate that a next-generation cancer immunotherapy could enhance the effectiveness of radiotherapy and help the immune system mount a stronger attack on tumors. A research team led by scientists at The Institute of Cancer Research, London, investigated a new drug known as BI-1703880, a synthetic molecule designed to stimulate the body&#039;s innate immune response against cancer. BI-1703880 works by activating the STING (stimulator of interferon genes) protein, which has a key role in immunity.</description>
                     <link>https://medicalxpress.com/news/2026-12-immune-boosting-drug-paired-radiotherapy.html</link>
-                    <category></category>
-                    <pubDate>Fri, 18 Dec 2026 15:00:06 EST</pubDate>
+                                        <pubDate>Fri, 18 Dec 2026 15:00:06 EST</pubDate>
                     <guid isPermaLink="false">news716822461</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/new-immune-boosting-dr-1.jpg" width="90" height="90" />
                                     </item>
@@ -244,8 +234,7 @@
                     <title>Number games: Why two statistics that mean the same thing can seem so different</title>
                     <description>We encounter statistics daily, from weather forecasts to personal health data. What we might not realize, however, is that two numbers with exactly the same meaning can leave us with very different impressions.</description>
                     <link>https://medicalxpress.com/news/2026-12-games-statistics.html</link>
-                    <category></category>
-                    <pubDate>Fri, 18 Dec 2026 15:00:04 EST</pubDate>
+                    <category>Psychology &amp; Mental health</category>                    <pubDate>Fri, 18 Dec 2026 15:00:04 EST</pubDate>
                     <guid isPermaLink="false">news716820445</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2023/united-states-map-1.jpg" width="90" height="90" />
                                     </item>
@@ -253,28 +242,9 @@
                     <title>Forecasting tool could flag dominant SARS-CoV-2 mutations months in advance</title>
                     <description>The Faculty of Medicine (CU Medicine) at The Chinese University of Hong Kong (CUHK) has developed Beth-2, a novel computational biology method that analyzes deep sequencing data of viral genomes from individuals infected with SARS-CoV-2 to identify mutations that may become predominant in the future.</description>
                     <link>https://medicalxpress.com/news/2026-12-tool-flag-dominant-sars-cov.html</link>
-                    <category></category>
-                    <pubDate>Fri, 18 Dec 2026 14:40:06 EST</pubDate>
+                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Fri, 18 Dec 2026 14:40:06 EST</pubDate>
                     <guid isPermaLink="false">news716820902</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/sars-cov-2-1.jpg" width="90" height="90" />
                                     </item>
-                            <item>
-                    <title>Experiences of racism are linked to depression and suicidal thoughts among Colorado teens</title>
-                    <description>Black, Asian American and Latino high school students in Colorado are far more likely than their white classmates to report experiences of racism. The more of those experiences they report, the more likely they are to report mental health concerns, such as feeling depressed and experiencing suicidal thoughts, according to our analysis of the 2023 Healthy Kids Colorado Survey.</description>
-                    <link>https://medicalxpress.com/news/2026-12-racism-linked-depression-suicidal-thoughts.html</link>
-                    <category></category>
-                    <pubDate>Fri, 18 Dec 2026 14:40:03 EST</pubDate>
-                    <guid isPermaLink="false">news716820264</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2025/upset-teen-2.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>Organoids reveal that the shape and size of developing tissues play a role in the formation of the nervous system</title>
-                    <description>How do the brain and spinal cord form in the earliest stages of life? This is a crucial question for understanding certain congenital abnormalities of the nervous system. Two studies conducted by a team in the Department of Biomedical Sciences (DSB) in the Faculty of Biology and Medicine (FBM) at the University of Lausanne (Unil) shed new light on this question.</description>
-                    <link>https://medicalxpress.com/news/2026-12-organoids-reveal-size-tissues-play.html</link>
-                    <category></category>
-                    <pubDate>Fri, 18 Dec 2026 14:20:08 EST</pubDate>
-                    <guid isPermaLink="false">news716820601</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/physical-forces-help-s.jpg" width="90" height="90" />
-                                    </item>
-                    </channel>
+                        </channel>
 </rss>
