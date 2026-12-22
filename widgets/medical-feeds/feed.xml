@@ -1,16 +1,224 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
-    <channel>
+<channel>
                     <title>Medical Xpress - latest medical and health news stories</title>
             <link>https://medicalxpress.com/</link>
-            <language>en-us</language>
+            <language>en-us</language> 
             <description>Medical Xpress internet news portal provides the latest news on science including: Physics, Nanotechnology, Life Sciences, Space Science, Earth Science, Environment, Health and Medicine.</description>
 
+                            <item>
+                    <title>Cataracts, bladders and rashes: The medical conditions named after Christmas trees</title>
+                    <description>Somewhere in a hospital, a radiologist is looking at a bladder that resembles a fir tree. Down the corridor, an eye specialist is peering at a lens that glitters like tinsel. Doctors might not be known for their festive spirit, but they have a soft spot for Christmas trees. Five conditions share the name, although only one of them involves an actual tree.</description>
+                    <link>https://medicalxpress.com/news/2026-12-cataracts-bladders-rashes-medical-conditions.html</link>
+                    <category></category>
+                    <pubDate>Tue, 22 Dec 2026 11:40:06 EST</pubDate>
+                    <guid isPermaLink="false">news717152960</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/christmas-tree-1.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>How hepatitis C evades the immune system with a decoy, shield and now a &#039;viral dial&#039;</title>
+                    <description>The hepatitis C virus mutates quickly, making it a moving target for the immune system and researchers designing vaccines. The fastest-changing part of the viral genome encodes hypervariable region 1 (HVR1), part of a sugar-coated protein on the virus&#039; surface that plays a versatile role in immune system evasion. Researchers have proposed that the protein acts as a decoy to distract the immune system and as a shield to hide other easier-to-target regions.</description>
+                    <link>https://medicalxpress.com/news/2026-12-hepatitis-evades-immune-decoy-shield.html</link>
+                    <category></category>
+                    <pubDate>Tue, 22 Dec 2026 11:20:07 EST</pubDate>
+                    <guid isPermaLink="false">news717159617</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/how-hepatitis-c-evades.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>Researchers explore exercise, miRNA therapy for ischemic stroke recovery</title>
+                    <description>Researchers from Chonnam National University have investigated whether combining exercise with miR-495–3p inhibition could improve recovery after ischemic stroke. In a rat model, the combined treatment reduced brain infarct volume, improved motor function and suppressed endoplasmic reticulum stress, autophagy and apoptosis-related signaling. It also increased markers associated with neuronal and axonal preservation. The findings suggest that pairing molecular therapy with physical rehabilitation may offer complementary neuroprotective benefits, warranting further investigation before clinical application.</description>
+                    <link>https://medicalxpress.com/news/2026-12-explore-mirna-therapy-ischemic-recovery.html</link>
+                    <category></category>
+                    <pubDate>Tue, 22 Dec 2026 11:20:04 EST</pubDate>
+                    <guid isPermaLink="false">news717151397</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-explore-ex.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>Chronic stress takes greater physical toll on women of color with familial cancer risk, study finds</title>
+                    <description>Women from racial and ethnic minority groups who have a family history of cancer experience greater biological wear and tear associated with chronic stress than their white counterparts, according to a new study by UCLA researchers.</description>
+                    <link>https://medicalxpress.com/news/2026-12-chronic-stress-greater-physical-toll.html</link>
+                    <category></category>
+                    <pubDate>Tue, 22 Dec 2026 11:00:11 EST</pubDate>
+                    <guid isPermaLink="false">news717065942</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2025/cancer-2.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>Tracking cognitive function using paradata from unrelated surveys</title>
+                    <description>A study published in PNAS Nexus investigates a method to infer people&#039;s cognitive function from how they complete surveys on any topic. Cognitive function varies throughout the day, the week and the month, but most large longitudinal studies assess cognitive function only once every few years. Stefan Schneider and colleagues tested a way to infer cognitive function from online survey data gathered frequently. The approach relies on &quot;paradata&quot;—automatically recorded information such as response times, uncertainty responses (for example, &quot;don&#039;t know&quot;), skipped items and response inconsistencies. Previous work has linked survey response times to processing speed and other response variables to cognitive load.</description>
+                    <link>https://medicalxpress.com/news/2026-12-tracking-cognitive-function-paradata-unrelated.html</link>
+                    <category></category>
+                    <pubDate>Tue, 22 Dec 2026 11:00:01 EST</pubDate>
+                    <guid isPermaLink="false">news717150796</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/cognitive-function.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>Bringing more &#039;Joy to the World&#039; through physical therapy</title>
+                    <description>This time of year, many people are thinking about bringing joy into the holiday season.</description>
+                    <link>https://medicalxpress.com/news/2026-12-joy-world-physical-therapy.html</link>
+                    <category></category>
+                    <pubDate>Tue, 22 Dec 2026 10:40:05 EST</pubDate>
+                    <guid isPermaLink="false">news717148817</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/bringing-more-joy-to-t.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>Why do some people get sick as soon as they take time off? The science behind &#039;leisure sickness&#039;</title>
+                    <description>You have spent weeks looking forward to a vacation. But as soon as it finally arrives, instead of being able to enjoy your time off, you start feeling like you&#039;re getting sick. This experience is sometimes called &quot;leisure sickness.&quot; It refers to the tendency to develop symptoms or become ill on weekends or vacations—particularly after periods of intense work or stress.</description>
+                    <link>https://medicalxpress.com/news/2026-12-people-sick-science-leisure-sickness.html</link>
+                    <category></category>
+                    <pubDate>Tue, 22 Dec 2026 10:20:08 EST</pubDate>
+                    <guid isPermaLink="false">news717148157</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/sick.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>Experimental mRNA therapy for schizophrenia shows promise</title>
+                    <description>Investigators from the Icahn School of Medicine at Mount Sinai have identified a rare genetic variant causing severe mental illness in a family and used this discovery to develop an experimental messenger RNA (mRNA) lipid nanoparticle drug. In preclinical studies, the drug successfully passed the blood-brain barrier and reversed certain behavioral abnormalities in mice, providing proof of concept for a new genetically informed treatment strategy for schizophrenia. The findings from the study in Biological Psychiatry are an important step toward bridging the gene-to-drug gap.</description>
+                    <link>https://medicalxpress.com/news/2026-12-experimental-mrna-therapy-schizophrenia.html</link>
+                    <category></category>
+                    <pubDate>Tue, 22 Dec 2026 10:20:03 EST</pubDate>
+                    <guid isPermaLink="false">news717156901</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/experimental-mrna-ther.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>Researchers develop new tool for menopause treatment recommendations</title>
+                    <description>Medical eligibility criteria (MEC) offer evidence-based clinical guidance. For instance, the MEC for Contraceptive Use provides recommendations on the safety of various birth control methods for women with specific health conditions or personal or physiological characteristics. Yale gynecologist Mary Jane Minkin said she dreamed about creating such a resource for menopausal therapies.</description>
+                    <link>https://medicalxpress.com/news/2026-12-tool-menopause-treatment.html</link>
+                    <category></category>
+                    <pubDate>Tue, 22 Dec 2026 10:00:01 EST</pubDate>
+                    <guid isPermaLink="false">news717146676</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2024/menopause-2.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>How diseases like measles are making a comeback</title>
+                    <description>Few parents have ever seen a child die from measles. They&#039;ve never watched polio leave a child paralyzed. Between 2000 and 2024, the measles vaccine alone saved nearly 59 million lives worldwide. Since 1988, polio vaccines have prevented more than 20 million cases of paralysis.</description>
+                    <link>https://medicalxpress.com/news/2026-12-diseases-measles-comeback.html</link>
+                    <category></category>
+                    <pubDate>Tue, 22 Dec 2026 09:50:01 EST</pubDate>
+                    <guid isPermaLink="false">news717145853</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2025/child-vaccine-4.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>Teaching medical imaging AI when not to trust its own readings</title>
+                    <description>How do you teach artificial intelligence to see? In the context of medical imaging, a model&#039;s accuracy in discerning visual signals can spell the difference between a timely referral and a medical crisis.</description>
+                    <link>https://medicalxpress.com/news/2026-12-medical-imaging-ai.html</link>
+                    <category></category>
+                    <pubDate>Tue, 22 Dec 2026 09:40:04 EST</pubDate>
+                    <guid isPermaLink="false">news717153601</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/teaching-medical-imagi.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>First randomized controlled trial examines whether a commercial black vinegar beverage can reduce alcohol intake</title>
+                    <description>Reducing excessive alcohol consumption is essential for mitigating its adverse effects on health and social well-being. Thus, practical strategies that can be easily integrated into everyday life are needed. Prior work by this research group demonstrated that alcohol-flavored nonalcoholic beverages designed to replicate the aroma, taste and mouthfeel of alcoholic drinks can help reduce alcohol consumption. Building on this work, the researchers investigated commercially available vinegar beverages as another accessible option. Although acetic acid, a major component of vinegar, has been linked to alcohol-related brain metabolism, the impact of consuming acetic acid-containing beverages on alcohol intake in everyday settings remains unclear.</description>
+                    <link>https://medicalxpress.com/news/2026-12-randomized-trial-commercial-black-vinegar.html</link>
+                    <category></category>
+                    <pubDate>Tue, 22 Dec 2026 09:20:05 EST</pubDate>
+                    <guid isPermaLink="false">news717145155</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/alcohol-4.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>Community pharmacies can play key role in diabetes care, study shows</title>
+                    <description>A pharmacist is sometimes the only health care provider individuals with a chronic disease such as type 2 diabetes regularly see, especially those in high-poverty or remote areas. In fact, patients visit their community pharmacist 1.5 to 2 times as often as they visit their primary care physician, and most live within 5 miles (8 kilometers) of a pharmacy, notes Christopher Daly, Pharm.D., MBA, clinical associate professor of pharmacy practice at the University at Buffalo School of Pharmacy and Pharmaceutical Sciences.</description>
+                    <link>https://medicalxpress.com/news/2026-12-community-pharmacies-play-key-role.html</link>
+                    <category></category>
+                    <pubDate>Tue, 22 Dec 2026 09:00:08 EST</pubDate>
+                    <guid isPermaLink="false">news717151187</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/study-community-pharma.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>Preventing cervical cancer: Why HPV self-tests could prove worthwhile in the long term in East Africa</title>
+                    <description>Cervical cancer is caused by persistent infections with certain types of the human papillomavirus (HPV). The condition can often be prevented or treated if it is detected at an early stage. A particularly high number of women are affected by this condition in East Africa. Reasons for this include the high prevalence of HIV, which can weaken the immune system&#039;s defenses against HPV, as well as missed vaccinations and checkups.</description>
+                    <link>https://medicalxpress.com/news/2026-12-cervical-cancer-hpv-worthwhile-term.html</link>
+                    <category></category>
+                    <pubDate>Tue, 22 Dec 2026 09:00:03 EST</pubDate>
+                    <guid isPermaLink="false">news717145097</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/why-hpv-self-tests-cou.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>A mutation linked to Nakajo-Nishimura syndrome impairs muscle regeneration</title>
+                    <description>Nakajo-Nishimura syndrome (NNS) is a rare autoinflammatory disorder caused by mutations in the PSMB8 gene, which encodes a component of the immunoproteasome, a protein-degrading complex abundant in immune cells. Patients experience recurrent fever and skin inflammation, as well as progressive loss of fat and skeletal muscle.</description>
+                    <link>https://medicalxpress.com/news/2026-12-mutation-linked-nakajo-nishimura-syndrome.html</link>
+                    <category></category>
+                    <pubDate>Tue, 22 Dec 2026 08:40:09 EST</pubDate>
+                    <guid isPermaLink="false">news717143659</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/a-mutation-linked-to-n.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>Conversations with friends, parents shape young athletes&#039; views on performance-enhancing drugs</title>
+                    <description>Young athletes may be more influenced by conversations with their friends than by the professional athletes they look up to when it comes to performance-enhancing drugs, according to a University of New Mexico researcher.</description>
+                    <link>https://medicalxpress.com/news/2026-12-conversations-friends-parents-young-athletes.html</link>
+                    <category></category>
+                    <pubDate>Tue, 22 Dec 2026 08:20:04 EST</pubDate>
+                    <guid isPermaLink="false">news717143595</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/young-athlete.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>New report calls for classifying foods by how they&#039;re made, not just what&#039;s in them</title>
+                    <description>A newly published proceedings document captures an expert roundtable discussion that addressed the lack of consensus around food classification schemes. These schemes purport to evaluate the processing level of foods and associate them with health outcomes, although they typically focus on formulation or ingredients rather than processing.</description>
+                    <link>https://medicalxpress.com/news/2026-12-foods-theyre.html</link>
+                    <category></category>
+                    <pubDate>Tue, 22 Dec 2026 08:00:04 EST</pubDate>
+                    <guid isPermaLink="false">news717142035</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/portion-size.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>Starting hormone therapy around menopause shows no clear dementia benefit</title>
+                    <description>Menopausal hormone therapy (MHT), often called hormone replacement therapy, works wonders for women experiencing hot flashes, vaginal discomfort or sleep disturbances during the menopausal transition period when natural estrogen in the body starts to drop. Beyond the physical symptoms of menopause, women often grapple with brain fog and memory lapses. Could MHT shape the long-term course of these cognitive changes and influence a woman&#039;s risk of developing dementia? That&#039;s the question a recent study in Alzheimer&#039;s &amp; Dementia explored.</description>
+                    <link>https://medicalxpress.com/news/2026-12-hormone-therapy-menopause-dementia-benefit.html</link>
+                    <category></category>
+                    <pubDate>Tue, 22 Dec 2026 08:00:01 EST</pubDate>
+                    <guid isPermaLink="false">news717063010</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/menopause-hormone-ther-1.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>Telehealth program reduces mental health symptoms of long COVID</title>
+                    <description>Long COVID often disrupts more than a person&#039;s physical health. For millions of people, it strips away the ability to work, parent, exercise and engage in daily life, eroding their sense of identity and purpose. Yet most mental health interventions focus on managing symptoms, not on rebuilding the lives that chronic illness takes away.</description>
+                    <link>https://medicalxpress.com/news/2026-12-telehealth-mental-health-symptoms-covid.html</link>
+                    <category></category>
+                    <pubDate>Tue, 22 Dec 2026 07:50:01 EST</pubDate>
+                    <guid isPermaLink="false">news717140678</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2023/telehealth.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>Using ECG only may fail to detect blocked arteries in heart attacks</title>
+                    <description>During a heart attack, part of the heart muscle receives too little oxygen due to impaired blood flow in the heart&#039;s coronary arteries. To assess the severity and acuteness of the condition, health care providers primarily use an ECG, which measures the heart&#039;s electrical activity.</description>
+                    <link>https://medicalxpress.com/news/2026-12-ecg-blocked-arteries-heart.html</link>
+                    <category></category>
+                    <pubDate>Tue, 22 Dec 2026 07:40:02 EST</pubDate>
+                    <guid isPermaLink="false">news717146601</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/ecg.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>Groceries, school supplies and vapes: Delivery of tobacco products can violate university ordinances</title>
+                    <description>Colleges and universities across the United States have implemented smoke- and tobacco-free policies to protect the health of the campus community. In California, University of California (UC) and California State University (CSU) campuses, as well as a growing number of community colleges, are 100% tobacco-free. The policies also cover e-cigarettes and vapes.</description>
+                    <link>https://medicalxpress.com/news/2026-12-groceries-school-vapes-delivery-tobacco.html</link>
+                    <category></category>
+                    <pubDate>Tue, 22 Dec 2026 07:20:03 EST</pubDate>
+                    <guid isPermaLink="false">news717138140</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2022/tobacco-products.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>Women are more resilient to age-related brain changes, study suggests</title>
+                    <description>Women are twice as likely to develop Alzheimer&#039;s disease compared to men, but emerging evidence suggests that women are less impacted by early pathological changes in the brain, potentially delaying diagnosis and care. Findings from researchers at the University of Pittsburgh, published in Alzheimer&#039;s &amp; Dementia, offer new insights into how pathological burden impacts cognitive function and how gender may influence cognitive decline.</description>
+                    <link>https://medicalxpress.com/news/2026-12-women-resilient-age-brain.html</link>
+                    <category></category>
+                    <pubDate>Tue, 22 Dec 2026 07:00:08 EST</pubDate>
+                    <guid isPermaLink="false">news717066818</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2022/old-couple-1.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>AI can make health care more efficient. But should it?</title>
+                    <description>Artificial intelligence is often promoted as a way to make health care more efficient. But researchers from Texas A&amp;M University and Henry Ford Health propose that efficiency may be the wrong goal. In a new article, they say health care faces a choice: use AI to increase throughput (moving more patients through the system faster) or use it to strengthen care.</description>
+                    <link>https://medicalxpress.com/news/2026-12-ai-health-efficient.html</link>
+                    <category></category>
+                    <pubDate>Tue, 22 Dec 2026 07:00:03 EST</pubDate>
+                    <guid isPermaLink="false">news717135674</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2025/medicaid.jpg" width="90" height="90" />
+                                    </item>
                             <item>
                     <title>Late-night snack or glass of water? What science says about eating before bed</title>
                     <description>If you suddenly find yourself craving food or drink right before bed, one expert suggests steering clear of big meals and caffeine.</description>
                     <link>https://medicalxpress.com/news/2026-12-late-night-snack-glass-science.html</link>
-                    <category>Sleep &amp; Recovery</category>                    <pubDate>Mon, 21 Dec 2026 20:20:06 EST</pubDate>
+                    <category></category>
+                    <pubDate>Mon, 21 Dec 2026 20:20:06 EST</pubDate>
                     <guid isPermaLink="false">news717078050</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/glass-of-water.jpg" width="90" height="90" />
                                     </item>
@@ -18,7 +226,8 @@
                     <title>Neurodevelopmental outcomes worse with early-onset and preterm late-onset hypertensive disorders of pregnancy</title>
                     <description>Early-onset (EO) and preterm late-onset (LO) hypertensive disorders of pregnancy (HDP) are associated with worse neurodevelopmental outcomes in offspring at 5 years of age, according to a study published online Dec. 9 in JAMA Network Open.</description>
                     <link>https://medicalxpress.com/news/2026-12-neurodevelopmental-outcomes-worse-early-onset.html</link>
-                    <category>Pregnancy</category>                    <pubDate>Mon, 21 Dec 2026 19:40:01 EST</pubDate>
+                    <category></category>
+                    <pubDate>Mon, 21 Dec 2026 19:40:01 EST</pubDate>
                     <guid isPermaLink="false">news717078065</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/pregnancy-8.jpg" width="90" height="90" />
                                     </item>
@@ -26,7 +235,8 @@
                     <title>A hangover isn&#039;t the only concern after holiday drinking</title>
                     <description>Between Thanksgiving and New Year&#039;s, the calendar fills up with parties, toasts and family dinners. For many people, it also means drinking a lot more than usual, which can be hard on the heart. Doctors have a name for it: &quot;holiday heart syndrome.&quot;</description>
                     <link>https://medicalxpress.com/news/2026-12-hangover-isnt-holiday.html</link>
-                    <category>Healthy living</category>                    <pubDate>Mon, 21 Dec 2026 19:20:03 EST</pubDate>
+                    <category></category>
+                    <pubDate>Mon, 21 Dec 2026 19:20:03 EST</pubDate>
                     <guid isPermaLink="false">news717078060</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/holiday-drink-1.jpg" width="90" height="90" />
                                     </item>
@@ -34,7 +244,8 @@
                     <title>Widespread misclassification of childhood obesity in Africa may mask millions in medical costs</title>
                     <description>The current obesity monitoring standard—body mass index, or BMI as it is more commonly known—misclassifies 70% of urban schoolchildren living with obesity in certain low- and middle-income African countries, likely costing millions of dollars and thousands of healthy life years annually, finds a data analysis published in the open-access journal BMJ Global Health.</description>
                     <link>https://medicalxpress.com/news/2026-12-widespread-misclassification-childhood-obesity-africa.html</link>
-                    <category>Children&#039;s health</category>                    <pubDate>Mon, 21 Dec 2026 18:30:03 EST</pubDate>
+                    <category></category>
+                    <pubDate>Mon, 21 Dec 2026 18:30:03 EST</pubDate>
                     <guid isPermaLink="false">news717066841</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/bmi.jpg" width="90" height="90" />
                                     </item>
@@ -42,7 +253,8 @@
                     <title>Cumulative workplace ionizing radiation exposure linked to heightened Parkinson&#039;s disease death risk</title>
                     <description>Cumulative workplace exposure to ionizing radiation is associated with a heightened risk of dying from Parkinson&#039;s disease, reveals a study of U.S. radiographers (radiologic technologists) published in Occupational and Environmental Medicine.</description>
                     <link>https://medicalxpress.com/news/2026-12-cumulative-workplace-ionizing-exposure-linked.html</link>
-                                        <pubDate>Mon, 21 Dec 2026 18:30:01 EST</pubDate>
+                    <category></category>
+                    <pubDate>Mon, 21 Dec 2026 18:30:01 EST</pubDate>
                     <guid isPermaLink="false">news717065821</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/radiographers.jpg" width="90" height="90" />
                                     </item>
@@ -50,7 +262,8 @@
                     <title>Achieving transcendence with VR</title>
                     <description>Standing at the edge of the Grand Canyon, gazing at the northern lights as they dance across the sky or watching water plunge over Niagara Falls can make everyday concerns suddenly seem much smaller. Psychologists call this feeling &quot;self-transcendence&quot;—a temporary shift away from a narrow focus on ourselves and toward something larger.</description>
                     <link>https://medicalxpress.com/news/2026-12-transcendence-vr.html</link>
-                    <category>Psychology &amp; Mental health</category>                    <pubDate>Mon, 21 Dec 2026 18:00:01 EST</pubDate>
+                    <category></category>
+                    <pubDate>Mon, 21 Dec 2026 18:00:01 EST</pubDate>
                     <guid isPermaLink="false">news717081557</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/can-we-achieve-transce.jpg" width="90" height="90" />
                                     </item>
@@ -58,193 +271,10 @@
                     <title>Weight-loss drugs trim costs and racial gaps, while surgery lasts longer</title>
                     <description>For older adults with obesity, weight-loss surgery appears to pack more value and add more healthy years of life than GLP-1 drugs, but the medication holds the advantage when it comes to narrowing racial gaps in health outcomes, a University of Michigan–led study finds.</description>
                     <link>https://medicalxpress.com/news/2026-12-weight-loss-drugs-trim-racial.html</link>
-                    <category>Weight management</category>                    <pubDate>Mon, 21 Dec 2026 17:40:06 EST</pubDate>
+                    <category></category>
+                    <pubDate>Mon, 21 Dec 2026 17:40:06 EST</pubDate>
                     <guid isPermaLink="false">news717081325</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/glp1-1.jpg" width="90" height="90" />
                                     </item>
-                            <item>
-                    <title>The limitations of using large, publicly available databases for studying delirium</title>
-                    <description>There has been a substantial rise in the use of large, publicly available databases (for example, the UK Biobank, the U.S. Health and Retirement Study and databases from the U.S. Centers for Medicare and Medicaid Services) to examine delirium risk factors, biomarkers and outcomes.</description>
-                    <link>https://medicalxpress.com/news/2026-12-limitations-large-databases-delirium.html</link>
-                    <category>Healthy aging</category>                    <pubDate>Mon, 21 Dec 2026 17:20:03 EST</pubDate>
-                    <guid isPermaLink="false">news717079681</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/biobank.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>Statin use associated with lower risk of cardiovascular disease events in high-risk young adults</title>
-                    <description>A target trial emulation found that statin use for primary prevention among young adults with high cardiovascular risk was associated with a lower short-term risk for atherosclerotic cardiovascular disease (ASCVD). These findings support consideration of statin therapy for some young adults at elevated ASCVD risk and provide evidence to inform clinical decision-making and future practice guidelines. The study is published in Annals of Internal Medicine.</description>
-                    <link>https://medicalxpress.com/news/2026-12-statin-cardiovascular-disease-events-high.html</link>
-                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Mon, 21 Dec 2026 17:00:08 EST</pubDate>
-                    <guid isPermaLink="false">news717055604</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2024/cardiovascular-disease.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>A widely used tool may underestimate heart disease risk among breast cancer survivors</title>
-                    <description>A computational model commonly used to forecast the likelihood of patients developing heart failure, coronary heart disease or stroke may underestimate risk for survivors of breast cancer. In a new study, National Institutes of Health (NIH) researchers applied the Predicting the Risk of Cardiovascular Disease EVENTs (PREVENT) tool to more than 12,000 patients previously diagnosed with breast cancer, finding its predictions to be most inaccurate among the youngest women and those who were exposed to potentially heart-damaging cancer therapies.</description>
-                    <link>https://medicalxpress.com/news/2026-12-widely-tool-underestimate-heart-disease.html</link>
-                    <category>Women&#039;s health</category>                    <pubDate>Mon, 21 Dec 2026 17:00:06 EST</pubDate>
-                    <guid isPermaLink="false">news717078361</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/breast-cancer-survivor-2.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>Electroconvulsive therapy for people under 18—new research</title>
-                    <description>&quot;My family thinks it helped me greatly, but it was extremely traumatic for me.&quot; That was one response to an international survey that I conducted with colleagues and that was published in Ethical Human Psychology and Psychiatry. It came from one of 44 adults who first had electroconvulsive therapy (ECT) at ages 10 to 17.</description>
-                    <link>https://medicalxpress.com/news/2026-12-electroconvulsive-therapy-people.html</link>
-                    <category>Psychology &amp; Mental health</category>                    <pubDate>Mon, 21 Dec 2026 16:40:01 EST</pubDate>
-                    <guid isPermaLink="false">news717079459</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/electroconvulsive-ther.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>Feeling lonely from time to time is normal—but persistent loneliness may have implications for brain health</title>
-                    <description>A breakup, the death of someone close to us or moving somewhere new can all leave us missing the people who were once part of our lives. Feeling lonely from time to time is part of being human. But what happens when that feeling doesn&#039;t go away?</description>
-                    <link>https://medicalxpress.com/news/2026-12-lonely-persistent-loneliness-implications-brain.html</link>
-                    <category>Healthy aging</category>                    <pubDate>Mon, 21 Dec 2026 16:20:01 EST</pubDate>
-                    <guid isPermaLink="false">news717079339</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/person-alone-1.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>Researchers identify racial patterns among Medicaid-covered births in South Carolina</title>
-                    <description>USC researchers investigating residence location, racial identity and postpartum trends recently published additional findings in JAMA Health Forum. The project, which wrapped up earlier this year and was led by health services policy and management associate professor Peiyin Hung and nursing assistant professor Curisa Tucker, has already revealed that Black individuals in urban areas were at the highest risk of postpartum readmission, with rural residence also increasing this risk.</description>
-                    <link>https://medicalxpress.com/news/2026-12-racial-patterns-medicaid-births-south.html</link>
-                    <category>Pregnancy</category>                    <pubDate>Mon, 21 Dec 2026 16:00:06 EST</pubDate>
-                    <guid isPermaLink="false">news716814281</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/black-mother-and-baby.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>Lifestyle guidance before treatment helps atrial fibrillation patients recover faster</title>
-                    <description>Climbing the stairs again without worries. Shopping without immediately running out of breath. Or regaining confidence in your own body. For people with atrial fibrillation, this can take time after treatment. Research at Catharina Hospital shows that patients who received personal lifestyle guidance began to feel noticeably better within just a few months.</description>
-                    <link>https://medicalxpress.com/news/2026-12-lifestyle-guidance-treatment-atrial-fibrillation.html</link>
-                    <category>Healthy living</category>                    <pubDate>Mon, 21 Dec 2026 15:40:06 EST</pubDate>
-                    <guid isPermaLink="false">news717078102</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/lifestyle-guidance-bef.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>New online tool traces tiny cell particles to source</title>
-                    <description>Australian researchers have collated information from analyzing more than 5 million individual cells to create an open-source tool identifying the likely origins of microscopic particles known as extracellular vesicles (EVs).</description>
-                    <link>https://medicalxpress.com/news/2026-12-online-tool-tiny-cell-particles.html</link>
-                                        <pubDate>Mon, 21 Dec 2026 15:20:04 EST</pubDate>
-                    <guid isPermaLink="false">news717075981</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/new-online-tool-traces-1.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>Routine blood test could help predict risk of serious pregnancy complication</title>
-                    <description>A routine blood test taken in the first months of pregnancy could help assess the risk of preeclampsia, a pregnancy-related condition characterized by high blood pressure that can cause serious complications, according to an analysis by researchers at Semmelweis University. The study, which examined data from more than 15,000 pregnant women, found that those who later developed the condition had significantly larger blood platelets than women whose blood pressure remained normal. Published in Acta Obstetricia et Gynecologica Scandinavica, the findings could eventually help identify women at risk more accurately and prevent unnecessary medication.</description>
-                    <link>https://medicalxpress.com/news/2026-12-routine-blood-pregnancy-complication.html</link>
-                    <category>Pregnancy</category>                    <pubDate>Mon, 21 Dec 2026 15:00:06 EST</pubDate>
-                    <guid isPermaLink="false">news717075923</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2025/blood-test-1.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>Is free health care really fair? New study highlights the hidden injustice in state-funded systems</title>
-                    <description>A new Northeastern University study published in Medicine, Health Care and Philosophy casts doubt on whether free access to health care, defended as a bedrock of equity in several countries, is truly a model of social equality if it operates shrouded in hidden injustices.</description>
-                    <link>https://medicalxpress.com/news/2026-12-free-health-fair-highlights-hidden.html</link>
-                                        <pubDate>Mon, 21 Dec 2026 14:40:04 EST</pubDate>
-                    <guid isPermaLink="false">news717075618</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2023/surgeons.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>Could greater adherence to national dietary guidelines extend life expectancy? Lessons from Canada</title>
-                    <description>How can we extend life expectancy and reduce premature mortality? This question has long been central to public health and biomedical research. From nutritional supplements and intermittent fasting to emerging approaches in personalized nutrition, researchers have explored a wide range of dietary strategies that may improve health and longevity.</description>
-                    <link>https://medicalxpress.com/news/2026-12-greater-adherence-national-dietary-guidelines.html</link>
-                    <category>Nutrition &amp; Healthy eating</category>                    <pubDate>Mon, 21 Dec 2026 14:20:04 EST</pubDate>
-                    <guid isPermaLink="false">news717058269</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/could-greater-adherenc.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>Living well with chronic pain: Lessons from socially active Black older adults</title>
-                    <description>People who live with chronic pain often feel depressed, but among Black older adults, feeling lonely or isolated may contribute more to their depression than the pain itself, a new University of Michigan study found. The study appears in Frontiers in Pain Research.</description>
-                    <link>https://medicalxpress.com/news/2026-12-chronic-pain-lessons-socially-black.html</link>
-                    <category>Psychology &amp; Mental health</category>                    <pubDate>Mon, 21 Dec 2026 14:00:11 EST</pubDate>
-                    <guid isPermaLink="false">news717073765</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/black-person-working-o.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>No food is good or bad, but putting morality on the dinner table can be harmful for everyone&#039;s health</title>
-                    <description>For many people, the holiday season can raise many questions about food and eating. Which food-based rituals should you participate in? Should you share a festive family meal or exchange sweets with your neighbors? What foods should you prepare? How much should you eat? Should you maintain the dietary rules you normally follow? These dilemmas are often tied up with concerns about health and weight gain, particularly in societies where thin body ideals and diet culture are pervasive.</description>
-                    <link>https://medicalxpress.com/news/2026-12-food-good-bad-morality-dinner.html</link>
-                    <category>Nutrition &amp; Healthy eating</category>                    <pubDate>Mon, 21 Dec 2026 13:40:06 EST</pubDate>
-                    <guid isPermaLink="false">news717070395</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/single-food-on-a-plate.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>New antibody turns &#039;cancer&#039;s decoys&#039; into allies of the immune system, preclinical study finds</title>
-                    <description>Like a savvy bank robber dropping false clues to throw police off track, cancer cells release molecules that trick the immune system into chasing decoys. Eventually, immune cells become so overworked that they lose their ability to fight cancer.</description>
-                    <link>https://medicalxpress.com/news/2026-12-antibody-cancer-decoys-allies-immune.html</link>
-                                        <pubDate>Mon, 21 Dec 2026 13:20:06 EST</pubDate>
-                    <guid isPermaLink="false">news717080961</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/new-antibody-turns-can.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>Abdominal fluid could be used as a liquid biopsy in stomach cancer, study suggests</title>
-                    <description>A new study by scientists at the Translational Genomics Research Institute (TGen) and City of Hope found that fluid collected from the abdomen of patients with advanced gastric cancer may offer a better way to predict survival than biopsies of the original tumor.</description>
-                    <link>https://medicalxpress.com/news/2026-12-abdominal-fluid-liquid-biopsy-stomach.html</link>
-                    <category>Digestive health</category>                    <pubDate>Mon, 21 Dec 2026 13:20:02 EST</pubDate>
-                    <guid isPermaLink="false">news717069021</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/abdominal-fluid-could.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>Mapping how the brain represents belief and disbelief</title>
-                    <description>How do beliefs organize neural activity? Led by Gabriel Braun, researchers at Tel Aviv University used fMRI to explore how human brain activity represents belief and disbelief. This work is published in a preregistered JNeurosci article.</description>
-                    <link>https://medicalxpress.com/news/2026-12-brain-belief-disbelief.html</link>
-                    <category>Psychology &amp; Mental health</category>                    <pubDate>Mon, 21 Dec 2026 13:00:04 EST</pubDate>
-                    <guid isPermaLink="false">news717053179</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2019/12-brain.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>Hidden genetic switches reveal new tumor suppressor genes in prostate cancer</title>
-                    <description>An international research consortium has uncovered a previously underexplored mechanism by which prostate cancer cells disable some of the body&#039;s natural defenses against cancer, identifying genes that may promote the initiation and progression of the disease. The Pan Prostate Cancer Group (PPCG), co-founded by scientists at The Institute of Cancer Research, London, and the University of East Anglia, used data from more than 2,000 people with prostate cancer to test its new analytical approach—a computational method called Epi2Hit that could help scientists identify cancer-driving genes that have been missed by conventional methods.</description>
-                    <link>https://medicalxpress.com/news/2026-12-hidden-genetic-reveal-tumor-suppressor.html</link>
-                    <category>Men&#039;s health</category>                    <pubDate>Mon, 21 Dec 2026 12:40:08 EST</pubDate>
-                    <guid isPermaLink="false">news717078721</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/hidden-genetic-switche-1.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>How 3D-printed guides make kneecap dislocation surgery safer and faster</title>
-                    <description>For people with chronic kneecap dislocations, simple everyday movements can feel unpredictable and painful. When physical therapy fails to resolve knee instability, orthopedic surgeons will often permanently realign the joint. Now, advanced 3D imaging and custom-engineered surgical guides are making these complex procedures safer, faster and far more accurate.</description>
-                    <link>https://medicalxpress.com/news/2026-12-3d-kneecap-dislocation-surgery-safer.html</link>
-                                        <pubDate>Mon, 21 Dec 2026 12:40:06 EST</pubDate>
-                    <guid isPermaLink="false">news717068510</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/how-3d-printed-guides.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>War makes infectious disease outbreaks more likely, but harder to spot</title>
-                    <description>Armed conflict can change not only the risk of infectious disease outbreaks but also which diseases are detected and reported, according to new research from The University of Manchester published in Conflict and Health.</description>
-                    <link>https://medicalxpress.com/news/2026-12-war-infectious-disease-outbreaks-harder.html</link>
-                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Mon, 21 Dec 2026 12:20:06 EST</pubDate>
-                    <guid isPermaLink="false">news717075594</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/child-of-war.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>Viral social media challenges are taking a toll on youth</title>
-                    <description>Viral social media challenges have been linked to at least 45 deaths and 142 injuries among children and teens worldwide, a new study led by McGill researchers has found.</description>
-                    <link>https://medicalxpress.com/news/2026-12-viral-social-media-toll-youth.html</link>
-                    <category>Children&#039;s health</category>                    <pubDate>Mon, 21 Dec 2026 12:20:04 EST</pubDate>
-                    <guid isPermaLink="false">news717068296</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/young-person-self-reco.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>Lung cancer may trigger immune attack on hormone-producing brain cells during treatment</title>
-                    <description>Cancer immunotherapy can rarely trigger arginine vasopressin deficiency, a condition that causes excessive urination and thirst. Researchers report a patient with lung adenocarcinoma who developed this condition during anti-PD-L1 treatment. The tumor showed abnormal expression of rabphilin-3A (RPH3A) alongside CD8+ T-cell infiltration, and the patient&#039;s blood contained anti-RPH3A antibodies. The findings suggest that an immune response against a tumor protein may also damage healthy hormone-producing neurons in the brain during cancer treatment.</description>
-                    <link>https://medicalxpress.com/news/2026-12-lung-cancer-trigger-immune-hormone.html</link>
-                                        <pubDate>Mon, 21 Dec 2026 12:00:06 EST</pubDate>
-                    <guid isPermaLink="false">news717066737</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/lung-cancer-may-trigge-1.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>PET tracer unmasks tumor cells that stop dividing but stay alive after treatment</title>
-                    <description>Chemotherapy, radiation therapy and other cancer treatments can trigger a stress response in tumor cells known as senescence. The cells stop dividing but remain alive. They release signaling molecules that can promote the growth of neighboring non-senescent cancer cells and weaken the immune response against the tumor.</description>
-                    <link>https://medicalxpress.com/news/2026-12-pet-tracer-unmasks-tumor-cells.html</link>
-                                        <pubDate>Mon, 21 Dec 2026 12:00:04 EST</pubDate>
-                    <guid isPermaLink="false">news717072422</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-make-previ.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>How the brain uses the body to think</title>
-                    <description>A part of the brain traditionally associated with touch and other bodily sensations may play a role in how we think, perceive and remember, according to a new theoretical paper from City St George&#039;s, University of London. It proposes that the brain actively constructs bodily representations according to what is useful for what we are trying to achieve.</description>
-                    <link>https://medicalxpress.com/news/2026-12-brain-body.html</link>
-                    <category>Psychology &amp; Mental health</category>                    <pubDate>Mon, 21 Dec 2026 11:40:05 EST</pubDate>
-                    <guid isPermaLink="false">news717065057</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/brain-drawing.jpg" width="90" height="90" />
-                                    </item>
-                        </channel>
+                    </channel>
 </rss>
