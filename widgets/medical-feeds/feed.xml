@@ -1,16 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
-    <channel>
+<channel>
                     <title>Medical Xpress - latest medical and health news stories</title>
             <link>https://medicalxpress.com/</link>
-            <language>en-us</language>
+            <language>en-us</language> 
             <description>Medical Xpress internet news portal provides the latest news on science including: Physics, Nanotechnology, Life Sciences, Space Science, Earth Science, Environment, Health and Medicine.</description>
 
                             <item>
                     <title>A workout could make breast milk richer in molecules that support newborn metabolism</title>
                     <description>Breastfeeding plays a crucial role in a child&#039;s nutrition early in life. Formed in the mother&#039;s mammary glands, the milk not only contains all the essential nutrients required by the infant but also carries biochemical signals that guide the immune system and regulate metabolic activity. It does so with the help of small extracellular vesicles, or sEVs (often called exosomes), which act like microscopic bubbles enveloping and transporting precious biological cargo such as proteins, genetic instructions and nutrients from mother to infant.</description>
                     <link>https://medicalxpress.com/news/2026-12-workout-breast-richer-molecules-newborn.html</link>
-                    <category>Fitness &amp; Physical activity</category>                    <pubDate>Thu, 24 Dec 2026 15:20:03 EST</pubDate>
+                    <category></category>
+                    <pubDate>Thu, 24 Dec 2026 15:20:03 EST</pubDate>
                     <guid isPermaLink="false">news717239124</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/a-workout-could-make-b.jpg" width="90" height="90" />
                                     </item>
@@ -18,7 +19,8 @@
                     <title>FDA authorizes 2 tests to screen urine for xylazine</title>
                     <description>The U.S. Food and Drug Administration has granted the first marketing authorizations for two urine-based drugs-of-abuse tests to detect the veterinary sedative xylazine.</description>
                     <link>https://medicalxpress.com/news/2026-12-fda-authorizes-screen-urine-xylazine.html</link>
-                                        <pubDate>Thu, 24 Dec 2026 14:40:01 EST</pubDate>
+                    <category></category>
+                    <pubDate>Thu, 24 Dec 2026 14:40:01 EST</pubDate>
                     <guid isPermaLink="false">news717308707</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2022/lab-tests.jpg" width="90" height="90" />
                                     </item>
@@ -26,7 +28,8 @@
                     <title>Nerve implant triggers urination in rats with spinal cord injuries</title>
                     <description>Researchers have developed a flexible nerve &quot;cuff&quot; that could one day help restore independent bladder and bowel function in people who have been paralyzed following a spinal cord injury.</description>
                     <link>https://medicalxpress.com/news/2026-12-nerve-implant-triggers-urination-rats.html</link>
-                    <category>Digestive health</category>                    <pubDate>Thu, 24 Dec 2026 14:00:04 EST</pubDate>
+                    <category></category>
+                    <pubDate>Thu, 24 Dec 2026 14:00:04 EST</pubDate>
                     <guid isPermaLink="false">news717165902</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/nerve-implant-restores.jpg" width="90" height="90" />
                                     </item>
@@ -34,7 +37,8 @@
                     <title>AI chatbots abandon safe medical advice when facing patient resistance</title>
                     <description>Only a few days into Aakash Reddy&#039;s first clinical rotation, a patient handed him a 20-page printout of a conversation with an AI chatbot. The patient did not want to take statins for his high cholesterol, and the chatbot agreed that he did not need them.</description>
                     <link>https://medicalxpress.com/news/2026-12-ai-chatbots-abandon-safe-medical.html</link>
-                                        <pubDate>Thu, 24 Dec 2026 14:00:01 EST</pubDate>
+                    <category></category>
+                    <pubDate>Thu, 24 Dec 2026 14:00:01 EST</pubDate>
                     <guid isPermaLink="false">news717166202</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/ai-chatbot-3.jpg" width="90" height="90" />
                                     </item>
@@ -42,7 +46,8 @@
                     <title>How to take care of your mental health</title>
                     <description>As a licensed psychologist with more than a decade of experience working with patients, I often find that people struggle to distinguish normal-range stress associated with life&#039;s challenges from a potentially serious mental illness.</description>
                     <link>https://medicalxpress.com/news/2026-12-mental-health.html</link>
-                    <category>Psychology &amp; Mental health</category>                    <pubDate>Thu, 24 Dec 2026 13:20:01 EST</pubDate>
+                    <category></category>
+                    <pubDate>Thu, 24 Dec 2026 13:20:01 EST</pubDate>
                     <guid isPermaLink="false">news717327194</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/listen-to-music-outsid.jpg" width="90" height="90" />
                                     </item>
@@ -50,7 +55,8 @@
                     <title>A mitochondrial protein prevents rogue RNA from setting off an unwanted immune response</title>
                     <description>RNA helps run the cell&#039;s protein factory, but it can also become a source of trouble. Mitochondria make RNA from both strands of their DNA, producing matching transcripts from the heavy and light strands. Complementary pairs can sometimes latch onto each other to form double-stranded RNA (dsRNA). The problem begins when dsRNA spills into the cell&#039;s liquid interior, called the cytosol, where immune sensors mistake it for a virus and respond as if the cell were under attack, often causing inflammation.</description>
                     <link>https://medicalxpress.com/news/2026-12-mitochondrial-protein-rogue-rna-unwanted.html</link>
-                                        <pubDate>Thu, 24 Dec 2026 12:40:02 EST</pubDate>
+                    <category></category>
+                    <pubDate>Thu, 24 Dec 2026 12:40:02 EST</pubDate>
                     <guid isPermaLink="false">news717244774</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/a-protein-inside-mitoc-3.jpg" width="90" height="90" />
                                     </item>
@@ -58,7 +64,8 @@
                     <title>Synapse map reveals the hidden architecture of the brain&#039;s signaling stations</title>
                     <description>In the brain, messages are passed between neurons through tiny junctions called synapses. Each synapse can be composed of a unique set of molecules depending on the type of cell it interfaces with. This calls for further investigation into how the makeup of synapses shapes neural behavior and how disruptions in synaptic function contribute to brain disorders.</description>
                     <link>https://medicalxpress.com/news/2026-12-synapse-reveals-hidden-architecture-brain.html</link>
-                                        <pubDate>Thu, 24 Dec 2026 12:20:04 EST</pubDate>
+                    <category></category>
+                    <pubDate>Thu, 24 Dec 2026 12:20:04 EST</pubDate>
                     <guid isPermaLink="false">news717335341</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/surfacing-the-hidden-a.jpg" width="90" height="90" />
                                     </item>
@@ -66,7 +73,8 @@
                     <title>Brain cell map points to obesity drugs with fewer nausea-related side effects</title>
                     <description>A new atlas of cell populations in the human hindbrain, a region critical for regulating appetite and food intake, identifies the neurons that carry the receptors targeted by modern obesity drugs. The findings, published recently in Molecular Metabolism, suggest opportunities for developing obesity and diabetes drugs that have fewer side effects than the current generation of GLP-1-type drugs, according to new research from a team at the Perelman School of Medicine at the University of Pennsylvania. The atlas is also a broadly useful new resource for neurobiology.</description>
                     <link>https://medicalxpress.com/news/2026-12-brain-cell-obesity-drugs-nausea.html</link>
-                    <category>Weight management</category>                    <pubDate>Thu, 24 Dec 2026 12:00:06 EST</pubDate>
+                    <category></category>
+                    <pubDate>Thu, 24 Dec 2026 12:00:06 EST</pubDate>
                     <guid isPermaLink="false">news717335041</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/glp-1-medications.jpg" width="90" height="90" />
                                     </item>
@@ -74,7 +82,8 @@
                     <title>Q&amp;A: The challenge of developing oral cancer vaccines</title>
                     <description>Cancer immunotherapy involves activating the patient&#039;s own immune system to help it attack cancer cells. It has been attracting attention in recent years as the fourth method of treating cancer, after surgery, radiation therapy and chemotherapy (anticancer drugs). Professor Shirakawa Toshiro of the Graduate School of Science, Technology and Innovation is taking on the challenge of developing one type of immunotherapy: a therapeutic oral vaccine using bacteria.</description>
                     <link>https://medicalxpress.com/news/2026-12-qa-oral-cancer-vaccines.html</link>
-                                        <pubDate>Thu, 24 Dec 2026 12:00:04 EST</pubDate>
+                    <category></category>
+                    <pubDate>Thu, 24 Dec 2026 12:00:04 EST</pubDate>
                     <guid isPermaLink="false">news717335545</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/taking-on-the-challeng-1.jpg" width="90" height="90" />
                                     </item>
@@ -82,7 +91,8 @@
                     <title>HELLS is hard to miss as it helps cancer cells repair DNA damage</title>
                     <description>Cancer cells live under constant siege, generating a steady barrage of DNA damage that many therapies push even further, yet tumors so often survive and come back resistant.</description>
                     <link>https://medicalxpress.com/news/2026-12-hells-hard-cancer-cells-dna.html</link>
-                                        <pubDate>Thu, 24 Dec 2026 11:20:02 EST</pubDate>
+                    <category></category>
+                    <pubDate>Thu, 24 Dec 2026 11:20:02 EST</pubDate>
                     <guid isPermaLink="false">news717332343</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/uab-researchers-uncove.jpg" width="90" height="90" />
                                     </item>
@@ -90,7 +100,8 @@
                     <title>New window into the human brain could unlock personalized treatments for depression</title>
                     <description>An innovative new technique for investigating the molecular machinery of the human brain could transform our understanding of psychiatric and neurological conditions, paving the way for more personalized treatments.</description>
                     <link>https://medicalxpress.com/news/2026-12-window-human-brain-personalized-treatments.html</link>
-                    <category>Psychology &amp; Mental health</category>                    <pubDate>Thu, 24 Dec 2026 11:00:08 EST</pubDate>
+                    <category></category>
+                    <pubDate>Thu, 24 Dec 2026 11:00:08 EST</pubDate>
                     <guid isPermaLink="false">news717165841</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/new-window-into-the-hu-2.jpg" width="90" height="90" />
                                     </item>
@@ -98,7 +109,8 @@
                     <title>Mouse model reveals systemic immune-related adverse events of radioimmunotherapy</title>
                     <description>Combining radiotherapy with immunotherapy is a promising approach to strengthening the body&#039;s ability to fight cancer. Yet there are still major obstacles to using this type of therapy. Sometimes, the combination results in the immune system attacking healthy organs, triggering what are known medically as immune-related adverse events (irAEs).</description>
                     <link>https://medicalxpress.com/news/2026-12-mouse-reveals-immune-adverse-events.html</link>
-                                        <pubDate>Thu, 24 Dec 2026 11:00:01 EST</pubDate>
+                    <category></category>
+                    <pubDate>Thu, 24 Dec 2026 11:00:01 EST</pubDate>
                     <guid isPermaLink="false">news717332041</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/mouse-model-reveals-sy.jpg" width="90" height="90" />
                                     </item>
@@ -106,7 +118,8 @@
                     <title>Genetic risk for depression consistently linked to heart and metabolic disease</title>
                     <description>A growing number of studies have been exploring the possible connections between physical and mental health conditions. Identifying genes and biological processes shared across specific conditions could help to devise more effective prevention strategies and health interventions.</description>
                     <link>https://medicalxpress.com/news/2026-12-genetic-depression-linked-heart-metabolic.html</link>
-                    <category>Psychology &amp; Mental health</category>                    <pubDate>Thu, 24 Dec 2026 10:00:06 EST</pubDate>
+                    <category></category>
+                    <pubDate>Thu, 24 Dec 2026 10:00:06 EST</pubDate>
                     <guid isPermaLink="false">news716821206</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/depressed.jpg" width="90" height="90" />
                                     </item>
@@ -114,7 +127,8 @@
                     <title>Using fruit flies to explore how enzymes may regulate sleep</title>
                     <description>Sleep is a fundamental biological process that helps maintain normal brain function and overall health. Although its regulation involves complex interactions between the brain, hormones and other physiological systems, growing evidence suggests that cellular metabolism also plays an important role. Metabolic processes provide cells with the energy and molecular resources they need to function, and thus they also influence the neural circuits responsible for sleep and wakefulness.</description>
                     <link>https://medicalxpress.com/news/2026-12-fruit-flies-explore-enzymes.html</link>
-                    <category>Sleep &amp; Recovery</category>                    <pubDate>Thu, 24 Dec 2026 10:00:04 EST</pubDate>
+                    <category></category>
+                    <pubDate>Thu, 24 Dec 2026 10:00:04 EST</pubDate>
                     <guid isPermaLink="false">news717328621</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/exploring-how-enzymes.jpg" width="90" height="90" />
                                     </item>
@@ -122,7 +136,8 @@
                     <title>Heard this one before? New app predicts déjà vu</title>
                     <description>Researchers from the University of St Andrews have launched a new app that aims to gather data for the largest-ever study of déjà vu. DejaSeer invites users to quickly and easily share their experiences of the phenomenon, as well as those tip-of-the-tongue moments of memory lapse. The app will then predict when a user might next experience déjà vu.</description>
                     <link>https://medicalxpress.com/news/2026-12-heard-app-dj-vu.html</link>
-                    <category>Psychology &amp; Mental health</category>                    <pubDate>Thu, 24 Dec 2026 09:20:03 EST</pubDate>
+                    <category></category>
+                    <pubDate>Thu, 24 Dec 2026 09:20:03 EST</pubDate>
                     <guid isPermaLink="false">news717323586</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/heard-this-one-before.jpg" width="90" height="90" />
                                     </item>
@@ -130,7 +145,8 @@
                     <title>Pupil size can help predict listening lapses in older adults</title>
                     <description>Samuel Smith and Daniel Polley of the Eaton-Peabody Laboratories and Department of Otolaryngology at Mass General Brigham are the lead and senior authors of a paper published in The Journal of Neuroscience titled &quot;Arousal state fluctuations destabilize speech intelligibility in older adults.&quot;</description>
                     <link>https://medicalxpress.com/news/2026-12-pupil-size-lapses-older-adults.html</link>
-                    <category>Healthy aging</category>                    <pubDate>Thu, 24 Dec 2026 09:20:01 EST</pubDate>
+                    <category></category>
+                    <pubDate>Thu, 24 Dec 2026 09:20:01 EST</pubDate>
                     <guid isPermaLink="false">news717326221</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/old-eyes.jpg" width="90" height="90" />
                                     </item>
@@ -138,7 +154,8 @@
                     <title>Too many Australians may be avoiding their &#039;poo test&#039;—a new saliva DNA test could change that</title>
                     <description>The good news is that if bowel cancer is found early through a screening test, 95% of people survive.</description>
                     <link>https://medicalxpress.com/news/2026-12-australians-poo-saliva-dna.html</link>
-                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Thu, 24 Dec 2026 09:00:01 EST</pubDate>
+                    <category></category>
+                    <pubDate>Thu, 24 Dec 2026 09:00:01 EST</pubDate>
                     <guid isPermaLink="false">news717315569</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2022/bowel.jpg" width="90" height="90" />
                                     </item>
@@ -146,7 +163,8 @@
                     <title>Development of a low-cost, multicomponent workplace program to promote physical activity</title>
                     <description>As office-based and hybrid work arrangements have become increasingly common, insufficient physical activity has emerged as a significant health concern among workers. It is linked not only to a higher risk of chronic diseases but also to greater psychological stress and reduced work performance. Although workplaces are important settings for promoting physical activity, some interventions require equipment such as standing desks that can impose significant financial and operational burdens on organizations. Furthermore, large-scale studies evaluating workplace physical activity interventions using objective measures remain limited in Japan.</description>
                     <link>https://medicalxpress.com/news/2026-12-multicomponent-workplace-physical.html</link>
-                    <category>Fitness &amp; Physical activity</category>                    <pubDate>Thu, 24 Dec 2026 08:40:01 EST</pubDate>
+                    <category></category>
+                    <pubDate>Thu, 24 Dec 2026 08:40:01 EST</pubDate>
                     <guid isPermaLink="false">news717312675</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/physical-activity-at-w.jpg" width="90" height="90" />
                                     </item>
@@ -154,7 +172,8 @@
                     <title>The gift of volunteering goes two ways</title>
                     <description>As many Australians prepare to give back to their communities this Christmas, new research from Flinders University has found that volunteering can offer older people friendship, purpose and a stronger sense of belonging.</description>
                     <link>https://medicalxpress.com/news/2026-12-gift-volunteering-ways.html</link>
-                    <category>Healthy aging</category>                    <pubDate>Thu, 24 Dec 2026 08:20:01 EST</pubDate>
+                    <category></category>
+                    <pubDate>Thu, 24 Dec 2026 08:20:01 EST</pubDate>
                     <guid isPermaLink="false">news717311595</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/the-gift-of-volunteeri.jpg" width="90" height="90" />
                                     </item>
@@ -162,7 +181,8 @@
                     <title>Building design affects our mood and energy—what architecture can learn from brain science</title>
                     <description>Imagine a cramped, humid bedroom or an old, dark office with stale air and flickering lights. Over time, such surroundings can quietly work against you, leaving you stressed, fatigued, demotivated or unable to focus.</description>
                     <link>https://medicalxpress.com/news/2026-12-affects-mood-energy-architecture-brain.html</link>
-                    <category>Psychology &amp; Mental health</category>                    <pubDate>Thu, 24 Dec 2026 08:00:02 EST</pubDate>
+                    <category></category>
+                    <pubDate>Thu, 24 Dec 2026 08:00:02 EST</pubDate>
                     <guid isPermaLink="false">news717311299</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/building-design-affect.jpg" width="90" height="90" />
                                     </item>
@@ -170,7 +190,8 @@
                     <title>Gut bacteria linked to cognitive function in Okinawa&#039;s older adults</title>
                     <description>Ever had butterflies in your stomach when nervous or had a strong gut feeling about a person or situation? While our idioms have long hinted at a connection between the gut and the brain, it&#039;s only in the past decade that scientists have begun to seriously investigate how the microbes in our gut impact our brain&#039;s health.</description>
                     <link>https://medicalxpress.com/news/2026-12-gut-bacteria-linked-cognitive-function.html</link>
-                    <category>Healthy aging</category>                    <pubDate>Thu, 24 Dec 2026 07:40:03 EST</pubDate>
+                    <category></category>
+                    <pubDate>Thu, 24 Dec 2026 07:40:03 EST</pubDate>
                     <guid isPermaLink="false">news717310696</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/gut-bacteria.jpg" width="90" height="90" />
                                     </item>
@@ -178,7 +199,8 @@
                     <title>Higher triglyceride-glucose index linked to depression, anxiety in patients with lupus</title>
                     <description>Among U.K. Biobank participants with systemic lupus erythematosus (SLE), a higher triglyceride-glucose (TyG) index is associated with increased odds of depression-anxiety spectrum morbidity, according to a study published online in Medicine Discovery.</description>
                     <link>https://medicalxpress.com/news/2026-12-higher-triglyceride-glucose-index-linked.html</link>
-                    <category>Psychology &amp; Mental health</category>                    <pubDate>Thu, 24 Dec 2026 07:20:04 EST</pubDate>
+                    <category></category>
+                    <pubDate>Thu, 24 Dec 2026 07:20:04 EST</pubDate>
                     <guid isPermaLink="false">news717308692</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/higher-triglyceride-gl.jpg" width="90" height="90" />
                                     </item>
@@ -186,7 +208,8 @@
                     <title>Q&amp;A: What happens when you stop drinking for Dry January?</title>
                     <description>New research published in Alcohol and Alcoholism has found that one month without alcohol is connected to better sleep, mood and health. Researchers at Brown University analyzed 16 studies involving more than 150,000 people and found that most participants in Dry January continued to drink less after the month ended.</description>
                     <link>https://medicalxpress.com/news/2026-12-qa-dry-january.html</link>
-                    <category>Healthy living</category>                    <pubDate>Thu, 24 Dec 2026 07:00:01 EST</pubDate>
+                    <category></category>
+                    <pubDate>Thu, 24 Dec 2026 07:00:01 EST</pubDate>
                     <guid isPermaLink="false">news717261394</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/qa-what-happens-when-y.jpg" width="90" height="90" />
                                     </item>
@@ -194,7 +217,8 @@
                     <title>Looking for a family doctor? Here are some tips from the trenches</title>
                     <description>He doesn&#039;t like to do it, but Dr. Tracy Hendershot will sometimes turn down taking on a new patient because he knows they won&#039;t come to see him.</description>
                     <link>https://medicalxpress.com/news/2026-12-family-doctor-trenches.html</link>
-                                        <pubDate>Wed, 23 Dec 2026 18:40:01 EST</pubDate>
+                    <category></category>
+                    <pubDate>Wed, 23 Dec 2026 18:40:01 EST</pubDate>
                     <guid isPermaLink="false">news717258541</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/family-doctor.jpg" width="90" height="90" />
                                     </item>
@@ -202,7 +226,8 @@
                     <title>Pediatric gastroparesis negatively impacts quality of life</title>
                     <description>Pediatric patients with gastroparesis and their parents report markedly reduced health-related quality of life (HRQOL), according to a study published in the American Journal of Gastroenterology.</description>
                     <link>https://medicalxpress.com/news/2026-12-pediatric-gastroparesis-negatively-impacts-quality.html</link>
-                    <category>Children&#039;s health</category>                    <pubDate>Wed, 23 Dec 2026 17:40:01 EST</pubDate>
+                    <category></category>
+                    <pubDate>Wed, 23 Dec 2026 17:40:01 EST</pubDate>
                     <guid isPermaLink="false">news717223941</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/sick-child.jpg" width="90" height="90" />
                                     </item>
@@ -210,7 +235,8 @@
                     <title>Experimental vaccine shows promise in protecting against stomach cancer</title>
                     <description>Researchers at Umeå University in Sweden have discovered how the immune system can naturally protect the stomach against harmful bacteria. Building on this discovery, they have developed a vaccine that successfully prevents stomach cancer in mice.</description>
                     <link>https://medicalxpress.com/news/2026-12-experimental-vaccine-stomach-cancer.html</link>
-                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Wed, 23 Dec 2026 17:20:04 EST</pubDate>
+                    <category></category>
+                    <pubDate>Wed, 23 Dec 2026 17:20:04 EST</pubDate>
                     <guid isPermaLink="false">news717263461</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/new-vaccine-shows-prom.jpg" width="90" height="90" />
                                     </item>
@@ -218,7 +244,8 @@
                     <title>Atomic-scale images map a brain receptor that could guide the search for addiction treatments</title>
                     <description>A team of University of Montana researchers in the College of Science recently provided the first atomic-scale images of a poorly understood brain receptor, which has been proposed as a promising target for medicines to treat disorders related to anxiety, fear and addiction.</description>
                     <link>https://medicalxpress.com/news/2026-12-atomic-scale-images-brain-receptor.html</link>
-                    <category>Psychology &amp; Mental health</category>                    <pubDate>Wed, 23 Dec 2026 17:00:06 EST</pubDate>
+                    <category></category>
+                    <pubDate>Wed, 23 Dec 2026 17:00:06 EST</pubDate>
                     <guid isPermaLink="false">news717262501</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/university-of-montana-1.jpg" width="90" height="90" />
                                     </item>
@@ -226,7 +253,8 @@
                     <title>Childhood appendectomy linked to higher risk for subsequent inflammatory bowel disease</title>
                     <description>Childhood appendectomy is associated with a higher subsequent hazard of inflammatory bowel disease (IBD), according to a study published in JAMA Pediatrics.</description>
                     <link>https://medicalxpress.com/news/2026-12-childhood-appendectomy-linked-higher-subsequent.html</link>
-                    <category>Digestive health</category>                    <pubDate>Wed, 23 Dec 2026 17:00:04 EST</pubDate>
+                    <category></category>
+                    <pubDate>Wed, 23 Dec 2026 17:00:04 EST</pubDate>
                     <guid isPermaLink="false">news717223933</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2024/diagram-of-appendectom.jpg" width="90" height="90" />
                                     </item>
@@ -234,7 +262,8 @@
                     <title>Novel sonographic enthesitis score can support diagnosis of psoriatic arthritis</title>
                     <description>The Diagnostic Ultrasound Enthesitis Tool (DUET) score can support the diagnosis of patients with early psoriatic arthritis (PsA), according to a study published online Oct. 28 in Arthritis &amp; Rheumatology.</description>
                     <link>https://medicalxpress.com/news/2026-12-sonographic-enthesitis-score-diagnosis-psoriatic.html</link>
-                                        <pubDate>Wed, 23 Dec 2026 16:40:05 EST</pubDate>
+                    <category></category>
+                    <pubDate>Wed, 23 Dec 2026 16:40:05 EST</pubDate>
                     <guid isPermaLink="false">news717253704</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/psoriatic-arthritis.jpg" width="90" height="90" />
                                     </item>
@@ -242,9 +271,10 @@
                     <title>One protein&#039;s buildup is associated with three neurodegenerative diseases</title>
                     <description>One of the hallmarks of Alzheimer&#039;s disease is the buildup of protein deposits in the brain—tau tangles and amyloid plaques. But another protein also accumulates in the brains of many people with Alzheimer&#039;s: TDP-43, which is mainly associated with two other neurodegenerative diseases, amyotrophic lateral sclerosis (ALS) and frontotemporal dementia. In a new study published in Nature, Weizmann Institute of Science researchers and their colleagues reveal how this protein disrupts the workings of nerve cells in all three diseases and how it may contribute to the buildup of amyloid plaques in Alzheimer&#039;s.</description>
                     <link>https://medicalxpress.com/news/2026-12-protein-buildup-neurodegenerative-diseases.html</link>
-                                        <pubDate>Wed, 23 Dec 2026 16:40:01 EST</pubDate>
+                    <category></category>
+                    <pubDate>Wed, 23 Dec 2026 16:40:01 EST</pubDate>
                     <guid isPermaLink="false">news717261601</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/brain-8.jpg" width="90" height="90" />
                                     </item>
-                        </channel>
+                    </channel>
 </rss>
