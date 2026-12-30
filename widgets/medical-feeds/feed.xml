@@ -1,16 +1,44 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
-    <channel>
+<channel>
                     <title>Medical Xpress - latest medical and health news stories</title>
             <link>https://medicalxpress.com/</link>
-            <language>en-us</language>
+            <language>en-us</language> 
             <description>Medical Xpress internet news portal provides the latest news on science including: Physics, Nanotechnology, Life Sciences, Space Science, Earth Science, Environment, Health and Medicine.</description>
 
+                            <item>
+                    <title>RSV vaccine effectiveness wanes but still provides protection over 2 seasons</title>
+                    <description>Despite waning effectiveness with longer time since vaccination, respiratory syncytial virus (RSV) vaccination provides protection against RSV-associated emergency department encounters, hospitalization and critical illness across two RSV seasons, according to a study published online in the Annals of Internal Medicine.</description>
+                    <link>https://medicalxpress.com/news/2026-12-rsv-vaccine-effectiveness-wanes-seasons.html</link>
+                    <category></category>
+                    <pubDate>Tue, 29 Dec 2026 18:40:01 EST</pubDate>
+                    <guid isPermaLink="false">news717748049</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2021/12-vaccine.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>Still tired after 10 hours of sleep? Here&#039;s what could be behind it</title>
+                    <description>Your eyes close and your mind shuts down the second your head hits the pillow, but you wake up 10 hours later still feeling tired. Many people complain about sleeping too little, but some struggle with the opposite problem: oversleeping.</description>
+                    <link>https://medicalxpress.com/news/2026-12-hours.html</link>
+                    <category></category>
+                    <pubDate>Tue, 29 Dec 2026 16:00:01 EST</pubDate>
+                    <guid isPermaLink="false">news717748063</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/tired-man.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>Women aren&#039;t &#039;small men,&#039; and people come in all sizes. So why does medicine use a 70kg male &#039;reference body&#039;?</title>
+                    <description>Scientists often use &quot;reference bodies&quot; to estimate things like medication doses, nutritional requirements and safe levels of radiation exposure. The problem is, the reference person is a 70kg (154-pound) white man. And what began as a mathematical reference point gradually shaped assumptions about what counted as &quot;normal&quot; and then as &quot;healthy&quot; or &quot;ideal.&quot; So how did we get here, and what does this mean for everyone else?</description>
+                    <link>https://medicalxpress.com/news/2026-12-women-small-men-people-sizes.html</link>
+                    <category></category>
+                    <pubDate>Tue, 29 Dec 2026 14:40:01 EST</pubDate>
+                    <guid isPermaLink="false">news717748295</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/men-and-women-in-gym.jpg" width="90" height="90" />
+                                    </item>
                             <item>
                     <title>Brain proteins provide new clues about alcohol use disorder</title>
                     <description>In people with alcohol use disorder, there are differences in how certain proteins are distributed within brain cells. This is shown by a study in which researchers at Karolinska Institutet, Lund University, and Columbia University mapped thousands of proteins in the brain.</description>
                     <link>https://medicalxpress.com/news/2026-12-brain-proteins-clues-alcohol-disorder.html</link>
-                    <category>Psychology &amp; Mental health</category>                    <pubDate>Tue, 29 Dec 2026 13:00:01 EST</pubDate>
+                    <category></category>
+                    <pubDate>Tue, 29 Dec 2026 13:00:01 EST</pubDate>
                     <guid isPermaLink="false">news717755622</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/alcohol-3.jpg" width="90" height="90" />
                                     </item>
@@ -18,7 +46,8 @@
                     <title>A chemistry shortcut toward personalized mRNA cancer vaccines</title>
                     <description>Nagoya University researchers have developed a way to produce and purify mRNA within one week without using DNA templates. An mRNA vaccine for colon cancer made using this technique slowed down tumor growth in mice. The findings have been published in the Journal of the American Chemical Society.</description>
                     <link>https://medicalxpress.com/news/2026-12-chemistry-shortcut-personalized-mrna-cancer.html</link>
-                                        <pubDate>Tue, 29 Dec 2026 12:00:01 EST</pubDate>
+                    <category></category>
+                    <pubDate>Tue, 29 Dec 2026 12:00:01 EST</pubDate>
                     <guid isPermaLink="false">news717755882</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/a-chemistry-shortcut-t.jpg" width="90" height="90" />
                                     </item>
@@ -26,7 +55,8 @@
                     <title>Blood stem cell discovery offers new insights into childhood blood diseases</title>
                     <description>Some of the most devastating childhood blood diseases begin before a child is even born. Now, researchers at the University of California San Diego and Rady Children&#039;s Hospital San Diego have uncovered fundamental differences in the biology of developing blood stem cells that could help explain why these cells are particularly vulnerable to disease.</description>
                     <link>https://medicalxpress.com/news/2026-12-blood-stem-cell-discovery-insights.html</link>
-                    <category>Children&#039;s health</category>                    <pubDate>Tue, 29 Dec 2026 11:00:08 EST</pubDate>
+                    <category></category>
+                    <pubDate>Tue, 29 Dec 2026 11:00:08 EST</pubDate>
                     <guid isPermaLink="false">news717257581</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2025/blood.jpg" width="90" height="90" />
                                     </item>
@@ -34,7 +64,8 @@
                     <title>Age-related macular degeneration linked with broader changes in immunity</title>
                     <description>Researchers at Trinity College Dublin have shown that age-related macular degeneration, or AMD, can be linked with broader processes of aging in the immune system. AMD is the most common cause of central vision loss in people over the age of 50.</description>
                     <link>https://medicalxpress.com/news/2026-12-age-macular-degeneration-linked-broader.html</link>
-                    <category>Healthy aging</category>                    <pubDate>Tue, 29 Dec 2026 11:00:06 EST</pubDate>
+                    <category></category>
+                    <pubDate>Tue, 29 Dec 2026 11:00:06 EST</pubDate>
                     <guid isPermaLink="false">news717258123</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/senior-eyes.jpg" width="90" height="90" />
                                     </item>
@@ -42,7 +73,8 @@
                     <title>Researchers teach AI to link brain structure and activity, improving depression classification</title>
                     <description>Depression is a complex mental health condition associated with differences in brain structure and communication between brain regions. These patterns vary considerably among individuals, making consistent brain-based patterns difficult to identify. While clinical assessments remain essential, AI and neuroimaging offer opportunities to investigate this biological diversity.</description>
                     <link>https://medicalxpress.com/news/2026-12-ai-link-brain-depression-classification.html</link>
-                    <category>Psychology &amp; Mental health</category>                    <pubDate>Tue, 29 Dec 2026 10:20:01 EST</pubDate>
+                    <category></category>
+                    <pubDate>Tue, 29 Dec 2026 10:20:01 EST</pubDate>
                     <guid isPermaLink="false">news717756542</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-from-korea.jpg" width="90" height="90" />
                                     </item>
@@ -50,7 +82,8 @@
                     <title>10 unusual ways to die in early modern London—and what they reveal about how people explained death</title>
                     <description>If we want to understand the lives of people in the past, sometimes it helps to look at the ways they died. The Bills of Mortality were records of deaths in London produced from the early 16th century to the mid-19th century.</description>
                     <link>https://medicalxpress.com/news/2026-12-unusual-ways-die-early-modern.html</link>
-                                        <pubDate>Tue, 29 Dec 2026 10:00:03 EST</pubDate>
+                    <category></category>
+                    <pubDate>Tue, 29 Dec 2026 10:00:03 EST</pubDate>
                     <guid isPermaLink="false">news717750314</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/a-drawing-depicting-ci.jpg" width="90" height="90" />
                                     </item>
@@ -58,7 +91,8 @@
                     <title>Using a video game, neuroscientists map every brain area we use to navigate the world</title>
                     <description>If you&#039;ve ever had to slam on your brakes in traffic because you were distracted by your phone, you know that navigating the world requires engaging all of your brain. Humans, animals and even autonomous vehicles have neural networks dedicated to navigation, a requirement for living in a 3D environment.</description>
                     <link>https://medicalxpress.com/news/2026-12-video-game-neuroscientists-brain-area.html</link>
-                                        <pubDate>Tue, 29 Dec 2026 09:40:08 EST</pubDate>
+                    <category></category>
+                    <pubDate>Tue, 29 Dec 2026 09:40:08 EST</pubDate>
                     <guid isPermaLink="false">news717756592</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/using-a-video-game-neu.jpg" width="90" height="90" />
                                     </item>
@@ -66,7 +100,8 @@
                     <title>Some people find new meaning after trauma, but it&#039;s not a test of recovery</title>
                     <description>&quot;What doesn&#039;t kill you makes you stronger.&quot; Have you heard this, or said it yourself, when you&#039;ve gone through something tough? Traumatic experiences are relatively common, with around 2 in 5 people experiencing a potentially traumatic event before they turn 18.</description>
                     <link>https://medicalxpress.com/news/2026-12-people-trauma-recovery.html</link>
-                    <category>Psychology &amp; Mental health</category>                    <pubDate>Tue, 29 Dec 2026 09:40:03 EST</pubDate>
+                    <category></category>
+                    <pubDate>Tue, 29 Dec 2026 09:40:03 EST</pubDate>
                     <guid isPermaLink="false">news717748633</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/therapy-2.jpg" width="90" height="90" />
                                     </item>
@@ -74,7 +109,8 @@
                     <title>Researchers develop root-inspired microneedle patch that stays attached, even inside the mouth</title>
                     <description>A research team led by Professor Sangyul Baik of the Department of Mechanical Engineering at SKKU, in collaboration with researchers from Samsung Medical Center, Pusan National University and Kyung Hee University, has developed a microneedle patch inspired by the structure of tree roots that can remain securely attached to wet and highly dynamic biological tissues. The findings were published in Advanced Science.</description>
                     <link>https://medicalxpress.com/news/2026-12-root-microneedle-patch-stays-mouth.html</link>
-                                        <pubDate>Tue, 29 Dec 2026 09:20:06 EST</pubDate>
+                    <category></category>
+                    <pubDate>Tue, 29 Dec 2026 09:20:06 EST</pubDate>
                     <guid isPermaLink="false">news717755923</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/research-figures.jpg" width="90" height="90" />
                                     </item>
@@ -82,7 +118,8 @@
                     <title>Fitness trackers substitute scores for health goals—stressing users and undermining their judgment</title>
                     <description>It is 11:48 on a Tuesday night, and you&#039;re walking laps around your kitchen. You are not restless. But your watch says 9,997 steps, and the daily goal is 10,000. Three more steps and the screen will burst into a small celebration. If you stop now, today goes down as a miss.</description>
                     <link>https://medicalxpress.com/news/2026-12-trackers-substitute-scores-health-goals.html</link>
-                    <category>Fitness &amp; Physical activity</category>                    <pubDate>Tue, 29 Dec 2026 09:20:01 EST</pubDate>
+                    <category></category>
+                    <pubDate>Tue, 29 Dec 2026 09:20:01 EST</pubDate>
                     <guid isPermaLink="false">news717748398</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/fitness-tracker.jpg" width="90" height="90" />
                                     </item>
@@ -90,7 +127,8 @@
                     <title>Researchers discover a novel mechanism that could reduce the severity of Burkholderia infections</title>
                     <description>Bacteria in the genus Burkholderia are resistant to many antibiotics, making the infections they cause difficult to treat and eradicate, particularly in people with weakened immune systems, cystic fibrosis or other chronic lung conditions. A new study published in ACS Infectious Diseases offers renewed hope, pointing to a potential way to treat these sometimes serious infections without antibiotics. Matthew M. Schaefers of Boston Children&#039;s Hospital and his colleagues focused instead on small molecules that could reduce bacterial virulence.</description>
                     <link>https://medicalxpress.com/news/2026-12-mechanism-severity-burkholderia-infections.html</link>
-                                        <pubDate>Tue, 29 Dec 2026 09:00:10 EST</pubDate>
+                    <category></category>
+                    <pubDate>Tue, 29 Dec 2026 09:00:10 EST</pubDate>
                     <guid isPermaLink="false">news717748151</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-discover-a-21.jpg" width="90" height="90" />
                                     </item>
@@ -98,7 +136,8 @@
                     <title>Is it possible to slow or reverse aging? When it comes to your heart, the answer is &#039;yes&#039;</title>
                     <description>Why do some people age faster than others? Is it possible to slow down or even reverse some aspects of aging? What does healthy aging even mean? These are some of the fundamental questions that geroscientists seek to answer. We investigate the genetic, molecular and cellular mechanisms behind biological aging to understand why our bodies change over time and why disease risk increases with age.</description>
                     <link>https://medicalxpress.com/news/2026-12-reverse-aging-heart.html</link>
-                    <category>Healthy aging</category>                    <pubDate>Tue, 29 Dec 2026 09:00:08 EST</pubDate>
+                    <category></category>
+                    <pubDate>Tue, 29 Dec 2026 09:00:08 EST</pubDate>
                     <guid isPermaLink="false">news717748343</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/diagram-depicting-a-he.jpg" width="90" height="90" />
                                     </item>
@@ -106,7 +145,8 @@
                     <title>Study identifies new strategy to overcome treatment resistance in breast cancer</title>
                     <description>Researchers at The University of Texas MD Anderson Cancer Center have discovered how some hormone receptor (HR)-positive breast cancers keep growing after becoming resistant to standard treatment, and they uncovered two gene signatures that may help identify patients most likely to benefit from a new treatment strategy that showed promise in preclinical models.</description>
                     <link>https://medicalxpress.com/news/2026-12-strategy-treatment-resistance-breast-cancer.html</link>
-                    <category>Women&#039;s health</category>                    <pubDate>Tue, 29 Dec 2026 08:40:06 EST</pubDate>
+                    <category></category>
+                    <pubDate>Tue, 29 Dec 2026 08:40:06 EST</pubDate>
                     <guid isPermaLink="false">news717748092</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/study-identifies-new-s-1.jpg" width="90" height="90" />
                                     </item>
@@ -114,7 +154,8 @@
                     <title>What we know (and don&#039;t know) about the neurobiological origins of autism</title>
                     <description>The brain is not built solely from instructions set out in our genes. Its development depends on many interrelated things, including when those genes are activated, how cells get their energy and how neurons and immune cells communicate with one another.</description>
                     <link>https://medicalxpress.com/news/2026-12-dont-neurobiological-autism.html</link>
-                    <category>Psychology &amp; Mental health</category>                    <pubDate>Tue, 29 Dec 2026 08:40:04 EST</pubDate>
+                    <category></category>
+                    <pubDate>Tue, 29 Dec 2026 08:40:04 EST</pubDate>
                     <guid isPermaLink="false">news717748094</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/neurodiverse.jpg" width="90" height="90" />
                                     </item>
@@ -122,7 +163,8 @@
                     <title>Shoulder arthritis is often found on X-rays even in adults without pain</title>
                     <description>A population-based study found that radiographic glenohumeral osteoarthritis, or shoulder arthritis found on X-rays, is common among middle-aged and older adults, but most adults with the condition do not have shoulder pain. Researchers found that 85% of shoulders with radiographic evidence of osteoarthritis had no current symptoms, suggesting that age-related changes seen on imaging may not necessarily be the cause of shoulder pain. The study is published in Annals of Internal Medicine.</description>
                     <link>https://medicalxpress.com/news/2026-12-shoulder-arthritis-rays-adults-pain.html</link>
-                    <category>Healthy aging</category>                    <pubDate>Tue, 29 Dec 2026 08:20:04 EST</pubDate>
+                    <category></category>
+                    <pubDate>Tue, 29 Dec 2026 08:20:04 EST</pubDate>
                     <guid isPermaLink="false">news717746775</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/shoulder-x-ray-1.jpg" width="90" height="90" />
                                     </item>
@@ -130,7 +172,8 @@
                     <title>Insulin resistance accelerates during the transition into menopause, new study shows</title>
                     <description>Doctors have long known that insulin resistance, a precursor to developing type 2 diabetes, amps up in midlife. A new study led by physician researchers at UCLA Health has found for the first time that the increase actually accelerates during a woman&#039;s menopause transition.</description>
                     <link>https://medicalxpress.com/news/2026-12-insulin-resistance-transition-menopause.html</link>
-                    <category>Women&#039;s health</category>                    <pubDate>Tue, 29 Dec 2026 08:00:04 EST</pubDate>
+                    <category></category>
+                    <pubDate>Tue, 29 Dec 2026 08:00:04 EST</pubDate>
                     <guid isPermaLink="false">news717745396</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2024/menopause-1.jpg" width="90" height="90" />
                                     </item>
@@ -138,7 +181,8 @@
                     <title>Preclinical study explores a drug target for obesity-related atrial fibrillation</title>
                     <description>Obesity is a known risk factor for atrial fibrillation (AFib), a common type of heart arrhythmia that can lead to stroke or heart failure if left untreated. However, there are no drugs that target the pathways through which obesity impacts AFib risk.</description>
                     <link>https://medicalxpress.com/news/2026-12-preclinical-explores-drug-obesity-atrial.html</link>
-                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Tue, 29 Dec 2026 07:40:01 EST</pubDate>
+                    <category></category>
+                    <pubDate>Tue, 29 Dec 2026 07:40:01 EST</pubDate>
                     <guid isPermaLink="false">news717745276</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/atrial-fibrillation.jpg" width="90" height="90" />
                                     </item>
@@ -146,7 +190,8 @@
                     <title>AI measures fat around the heart to uncover signs of cardiovascular risk</title>
                     <description>Traditional methods of assessing cardiovascular disease risk don&#039;t always capture the full picture. Measuring the fat enveloping the heart and its arteries can offer another useful layer of insight into cardiometabolic health, but it&#039;s not yet a routine part of clinical workflows. There are a few reasons for this, including the time and expertise it takes to quantify cardiac fat manually and the limitations of existing automated tools.</description>
                     <link>https://medicalxpress.com/news/2026-12-ai-fat-heart-uncover-cardiovascular.html</link>
-                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Tue, 29 Dec 2026 07:20:06 EST</pubDate>
+                    <category></category>
+                    <pubDate>Tue, 29 Dec 2026 07:20:06 EST</pubDate>
                     <guid isPermaLink="false">news717745096</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2024/cardiovascular-disease.jpg" width="90" height="90" />
                                     </item>
@@ -154,7 +199,8 @@
                     <title>Mouse brain map unveils connections between specialized circuits</title>
                     <description>To fulfill its many functions, including the processing of sensory information, emotional responses, movement, perception and decision-making, the brain relies on many interconnected regions. Neuroscientists have long been trying to map the connections between different brain regions and understand how they contribute to different functions.</description>
                     <link>https://medicalxpress.com/news/2026-12-mouse-brain-unveils-specialized-circuits.html</link>
-                                        <pubDate>Tue, 29 Dec 2026 07:20:01 EST</pubDate>
+                    <category></category>
+                    <pubDate>Tue, 29 Dec 2026 07:20:01 EST</pubDate>
                     <guid isPermaLink="false">news717674252</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/mouse-brain-map-unveil.jpg" width="90" height="90" />
                                     </item>
@@ -162,7 +208,8 @@
                     <title>New tool assesses older adults&#039; protein intake</title>
                     <description>As we age, our protein needs increase as muscle mass naturally decreases, posing a risk for loss of function and injury. A new tool developed by UConn researchers provides a convenient way to estimate whether older adults are getting enough protein in their diets before elective joint replacement surgery.</description>
                     <link>https://medicalxpress.com/news/2026-12-tool-older-adults-protein-intake.html</link>
-                    <category>Nutrition &amp; Healthy eating</category>                    <pubDate>Tue, 29 Dec 2026 07:00:03 EST</pubDate>
+                    <category></category>
+                    <pubDate>Tue, 29 Dec 2026 07:00:03 EST</pubDate>
                     <guid isPermaLink="false">news717744017</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/older-person-eating-fo.jpg" width="90" height="90" />
                                     </item>
@@ -170,7 +217,8 @@
                     <title>Cannabis-linked psychosis shows a distinct pattern of symptoms</title>
                     <description>The high that comes with cannabis has made it the most widely used illicit substance globally. An estimated 256 million people ages 15–64, or 4.8% of the global population in that age group, used cannabis in 2024. This widespread use also brings concerns about its effects on mental health. Cannabis-associated psychosis (CAP) is one such concern, since cannabis use is a well-established, dose-dependent risk factor for psychotic disorders.</description>
                     <link>https://medicalxpress.com/news/2026-12-cannabis-linked-psychosis-distinct-pattern.html</link>
-                    <category>Psychology &amp; Mental health</category>                    <pubDate>Tue, 29 Dec 2026 06:20:02 EST</pubDate>
+                    <category></category>
+                    <pubDate>Tue, 29 Dec 2026 06:20:02 EST</pubDate>
                     <guid isPermaLink="false">news717744809</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/cannabis-linked-psycho.jpg" width="90" height="90" />
                                     </item>
@@ -178,7 +226,8 @@
                     <title>Can your body warn you before you start making more mistakes?</title>
                     <description>One of the digits from 1 to 8 is missing. Read the line once, cover it with your hand and try to name the missing digit.</description>
                     <link>https://medicalxpress.com/news/2026-12-body.html</link>
-                    <category>Psychology &amp; Mental health</category>                    <pubDate>Tue, 29 Dec 2026 05:40:01 EST</pubDate>
+                    <category></category>
+                    <pubDate>Tue, 29 Dec 2026 05:40:01 EST</pubDate>
                     <guid isPermaLink="false">news717744793</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/can-your-body-warn-you.jpg" width="90" height="90" />
                                     </item>
@@ -186,7 +235,8 @@
                     <title>Burns, vision problems reported with popular LED face masks</title>
                     <description>Popular at-home face masks that use light to treat wrinkles and acne are under federal review after reports of burns and vision problems. The U.S. Food and Drug Administration (FDA) announced Dec. 22 that it is looking into injuries tied to two products: the Shark CryoGlow and the Shark CryoGlow Plus LED face masks.</description>
                     <link>https://medicalxpress.com/news/2026-12-vision-problems-popular-masks.html</link>
-                    <category>Skin &amp; Hair care</category>                    <pubDate>Mon, 28 Dec 2026 18:20:02 EST</pubDate>
+                    <category></category>
+                    <pubDate>Mon, 28 Dec 2026 18:20:02 EST</pubDate>
                     <guid isPermaLink="false">news717682591</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/led-face-masks.jpg" width="90" height="90" />
                                     </item>
@@ -194,7 +244,8 @@
                     <title>Organized prostate cancer testing cuts MRI and biopsy waits by more than half in Stockholm</title>
                     <description>Men in Stockholm&#039;s organized prostate cancer testing program received important follow-up examinations sooner when prostate cancer was suspected than men tested outside the program, according to a study from Karolinska Institutet.</description>
                     <link>https://medicalxpress.com/news/2026-12-prostate-cancer-mri-biopsy-stockholm.html</link>
-                    <category>Men&#039;s health</category>                    <pubDate>Mon, 28 Dec 2026 16:00:03 EST</pubDate>
+                    <category></category>
+                    <pubDate>Mon, 28 Dec 2026 16:00:03 EST</pubDate>
                     <guid isPermaLink="false">news717694071</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/prostate-cancer-4.jpg" width="90" height="90" />
                                     </item>
@@ -202,7 +253,8 @@
                     <title>CAR T-cell therapy: New insights into processes in the bone marrow</title>
                     <description>CAR T-cell therapy has achieved remarkable success, even in patients with cancers that are difficult to treat. However, some patients experience a serious and persistent side effect: their bone marrow fails to fully recover, leaving blood cell production impaired over the long term.</description>
                     <link>https://medicalxpress.com/news/2026-12-car-cell-therapy-insights-bone.html</link>
-                                        <pubDate>Mon, 28 Dec 2026 15:27:45 EST</pubDate>
+                    <category></category>
+                    <pubDate>Mon, 28 Dec 2026 15:27:45 EST</pubDate>
                     <guid isPermaLink="false">news717694018</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/t-cells-2.jpg" width="90" height="90" />
                                     </item>
@@ -210,7 +262,8 @@
                     <title>School phone bans help curb cyberbullying and boost mental health, principals say</title>
                     <description>Can cellphone bans at school help curb cyberbullying and improve students&#039; well-being?</description>
                     <link>https://medicalxpress.com/news/2026-12-school-curb-cyberbullying-boost-mental.html</link>
-                    <category>Psychology &amp; Mental health</category>                    <pubDate>Mon, 28 Dec 2026 13:00:02 EST</pubDate>
+                    <category></category>
+                    <pubDate>Mon, 28 Dec 2026 13:00:02 EST</pubDate>
                     <guid isPermaLink="false">news717682671</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/school-3.jpg" width="90" height="90" />
                                     </item>
@@ -218,33 +271,10 @@
                     <title>Scientists uncover natural safety mechanism in cancer-fighting immune cells</title>
                     <description>UCLA scientists have uncovered a biological mechanism that helps explain why a promising type of cancer immunotherapy may be safer than conventional CAR T cell therapy without sacrificing its ability to fight cancer. The researchers found that genetically engineered natural killer T cells, known as CAR-NKT cells, have a natural ability to recognize and eliminate overactive immune cells called macrophages that drive cytokine release syndrome, a potentially life-threatening inflammatory response associated with cellular immunotherapy. The findings are published in Nature Progress Oncology.</description>
                     <link>https://medicalxpress.com/news/2026-12-scientists-uncover-natural-safety-mechanism.html</link>
-                                        <pubDate>Mon, 28 Dec 2026 12:40:04 EST</pubDate>
+                    <category></category>
+                    <pubDate>Mon, 28 Dec 2026 12:40:04 EST</pubDate>
                     <guid isPermaLink="false">news717682406</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/three-colorful-immune.jpg" width="90" height="90" />
                                     </item>
-                            <item>
-                    <title>New bioprinting method builds skeletal muscle models with tiny blood vessels</title>
-                    <description>Regenerative medicine has become an increasingly important field of modern health care. When a substantial portion of skeletal muscle is lost due to injury or surgery, the body cannot fully repair the damage on its own. Scientists have been exploring the use of lab-grown skeletal muscle tissue to repair such damage, yet these engineered tissues still face significant biological challenges. This is because skeletal muscle requires large amounts of energy and relies on a dense, well-organized network of microscopic blood vessels to supply oxygen and nutrients. Creating living replacement tissues for patients in the laboratory that replicate the structure and function of natural tissues remains an enormous challenge. Overcoming this challenge requires looking far beyond muscle fibers alone.</description>
-                    <link>https://medicalxpress.com/news/2026-12-bioprinting-method-skeletal-muscle-tiny.html</link>
-                                        <pubDate>Mon, 28 Dec 2026 12:02:17 EST</pubDate>
-                    <guid isPermaLink="false">news717681688</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/new-bioprinting-method.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>Scientists develop nanoparticle treatment to activate immune attack on cancer</title>
-                    <description>Researchers from the National University of Singapore have developed a novel approach to overcome cancer&#039;s immune defenses while attacking tumors directly. The breakthrough could enhance cancer immunotherapy, an emerging treatment that harnesses the body&#039;s immune system to fight cancer. By overcoming the mechanisms that cancer cells use to evade immune detection, the new approach could help the immune system mount a stronger attack against tumors.</description>
-                    <link>https://medicalxpress.com/news/2026-12-scientists-nanoparticle-treatment-immune-cancer.html</link>
-                                        <pubDate>Mon, 28 Dec 2026 11:20:06 EST</pubDate>
-                    <guid isPermaLink="false">news717678107</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-develop-nan-2.jpg" width="90" height="90" />
-                                    </item>
-                            <item>
-                    <title>Gamma-linolenic acid may help suppress excessive intestinal motility</title>
-                    <description>A research team from the Faculty of Pharmaceutical Sciences at Toho University has found that gamma-linolenic acid (GLA), an omega-6 fatty acid found in evening primrose oil and other plant oils, inhibits contraction of smooth muscle isolated from the guinea pig ileum, the final section of the small intestine.</description>
-                    <link>https://medicalxpress.com/news/2026-12-gamma-linolenic-acid-suppress-excessive.html</link>
-                    <category>Digestive health</category>                    <pubDate>Mon, 28 Dec 2026 11:20:01 EST</pubDate>
-                    <guid isPermaLink="false">news717678554</guid>
-                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/gamma-linolenic-acid-m.jpg" width="90" height="90" />
-                                    </item>
-                        </channel>
+                    </channel>
 </rss>
