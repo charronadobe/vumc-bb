@@ -1,17 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
-<channel>
+    <channel>
                     <title>Medical Xpress - latest medical and health news stories</title>
             <link>https://medicalxpress.com/</link>
-            <language>en-us</language> 
+            <language>en-us</language>
             <description>Medical Xpress internet news portal provides the latest news on science including: Physics, Nanotechnology, Life Sciences, Space Science, Earth Science, Environment, Health and Medicine.</description>
 
                             <item>
                     <title>South Africa confirms Zika virus in traveler from Vietnam</title>
                     <description>South Africa has said a traveler returning from Vietnam was confirmed as having the Zika virus, but there was no evidence of local transmission.</description>
                     <link>https://medicalxpress.com/news/2026-12-south-africa-zika-virus-vietnam.html</link>
-                    <category></category>
-                    <pubDate>Thu, 31 Dec 2026 12:20:01 EST</pubDate>
+                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Thu, 31 Dec 2026 12:20:01 EST</pubDate>
                     <guid isPermaLink="false">news717940166</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2017/zika.jpg" width="90" height="90" />
                                     </item>
@@ -19,8 +18,7 @@
                     <title>New study reveals how key genes help shape the developing human spine</title>
                     <description>HOX genes are a family of 39 genes that help cells determine where they belong along the developing body, such as the neck, chest or lower back. They are among the most well-known genes in biology. Their discovery, which contributed to the 1995 Nobel Prize in Physiology or Medicine, revolutionized our understanding of how the body takes shape during early development.</description>
                     <link>https://medicalxpress.com/news/2026-12-reveals-key-genes-human-spine.html</link>
-                    <category></category>
-                    <pubDate>Thu, 31 Dec 2026 12:00:02 EST</pubDate>
+                                        <pubDate>Thu, 31 Dec 2026 12:00:02 EST</pubDate>
                     <guid isPermaLink="false">news717836290</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2022/xray-spine.jpg" width="90" height="90" />
                                     </item>
@@ -28,8 +26,7 @@
                     <title>Brain cooling during stroke treatment shows mixed results in clinical trials</title>
                     <description>A blood clot blocking a large artery in the brain can lead to a stroke whose outcomes range from weakness or paralysis to death. Endovascular thrombectomy (EVT) is a standard minimally invasive surgical procedure that uses a thin tube inside the blood vessels to remove such blood clots in eligible patients. Even when EVT is successful and blood flow is restored, many patients continue to struggle with everyday activities and depend on others for care. They need additional treatments that could give a boost to their recovery.</description>
                     <link>https://medicalxpress.com/news/2026-12-brain-cooling-treatment-results-clinical.html</link>
-                    <category></category>
-                    <pubDate>Thu, 31 Dec 2026 10:20:01 EST</pubDate>
+                                        <pubDate>Thu, 31 Dec 2026 10:20:01 EST</pubDate>
                     <guid isPermaLink="false">news717835565</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/brain-cooling-during-s.jpg" width="90" height="90" />
                                     </item>
@@ -37,8 +34,7 @@
                     <title>Finding where breast cancer has spread: AI scans medical records to spot metastatic disease</title>
                     <description>One of the first things I noticed while working with oncology data at Mayo Clinic was how difficult it can be to answer what seems like a simple question: Where did a patient&#039;s cancer spread?</description>
                     <link>https://medicalxpress.com/news/2026-06-breast-cancer-ai-scans-medical.html</link>
-                    <category></category>
-                    <pubDate>Thu, 31 Dec 2026 08:50:01 EST</pubDate>
+                                        <pubDate>Thu, 31 Dec 2026 08:50:01 EST</pubDate>
                     <guid isPermaLink="false">news700818376</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/finding-where-breast-c.jpg" width="90" height="90" />
                                     </item>
@@ -46,8 +42,7 @@
                     <title>Study links overlooked RNA sequences to ALS onset and progression</title>
                     <description>Amyotrophic lateral sclerosis (ALS) is a neurodegenerative condition associated with progressive damage to motor neurons, the nerve cells involved in voluntary movements. This condition is characterized by a gradual decline in the ability to move, speak, swallow and even breathe.</description>
                     <link>https://medicalxpress.com/news/2026-12-links-overlooked-rna-sequences-als.html</link>
-                    <category></category>
-                    <pubDate>Thu, 31 Dec 2026 07:40:01 EST</pubDate>
+                                        <pubDate>Thu, 31 Dec 2026 07:40:01 EST</pubDate>
                     <guid isPermaLink="false">news717745140</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/rna.jpg" width="90" height="90" />
                                     </item>
@@ -55,8 +50,7 @@
                     <title>Building your own exercise playlist is sound advice, research shows</title>
                     <description>Austin Head set two Guinness World Records this year for the most lunges within one and three minutes while wearing a 20-pound (9-kilogram) weighted vest. And he has Beyoncé to thank.</description>
                     <link>https://medicalxpress.com/news/2026-12-playlist-advice.html</link>
-                    <category></category>
-                    <pubDate>Thu, 31 Dec 2026 06:13:12 EST</pubDate>
+                    <category>Fitness &amp; Physical activity</category>                    <pubDate>Thu, 31 Dec 2026 06:13:12 EST</pubDate>
                     <guid isPermaLink="false">news717919948</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/be-well-exercise-playl.jpg" width="90" height="90" />
                                     </item>
@@ -64,8 +58,7 @@
                     <title>Adjuvant chemo use above 4-cm threshold does not improve survival in early-stage node-negative NSCLC</title>
                     <description>For node-negative, surgically resected non-small cell lung cancer (NSCLC), an observed increase in use of adjuvant chemotherapy above the 4.0-cm threshold does not yield a meaningful survival difference, according to a study published in the Annals of Internal Medicine.</description>
                     <link>https://medicalxpress.com/news/2026-12-adjuvant-chemo-cm-threshold-survival.html</link>
-                    <category></category>
-                    <pubDate>Wed, 30 Dec 2026 18:40:01 EST</pubDate>
+                                        <pubDate>Wed, 30 Dec 2026 18:40:01 EST</pubDate>
                     <guid isPermaLink="false">news717835460</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2024/lung-1.jpg" width="90" height="90" />
                                     </item>
@@ -73,8 +66,7 @@
                     <title>High-intensity exercise improves young adults&#039; mood and helps reduce symptoms of depression</title>
                     <description>High-intensity interval training has beneficial effects on mood. It reduces anger and hostility, anxiety, sadness, and symptoms of depression. Furthermore, this type of exercise, known as HIIT, can be combined with moderate alcohol consumption, although experts warn that drinking alcohol may have other negative health consequences.</description>
                     <link>https://medicalxpress.com/news/2026-12-high-intensity-young-adults-mood.html</link>
-                    <category></category>
-                    <pubDate>Wed, 30 Dec 2026 14:20:02 EST</pubDate>
+                    <category>Psychology &amp; Mental health</category>                    <pubDate>Wed, 30 Dec 2026 14:20:02 EST</pubDate>
                     <guid isPermaLink="false">news717835591</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/high-intensity-exercis-1.jpg" width="90" height="90" />
                                     </item>
@@ -82,8 +74,7 @@
                     <title>New study could help bring therapeutic singing to more people living with Parkinson&#039;s disease</title>
                     <description>On a chilly weekday afternoon, cheerful music drifts down the hallway of a church near the Iowa State University campus, where a group of singers has gathered to rehearse. Near the front of a cozy community room, Elizabeth Stegemoller sits at a piano, leading the group through a lineup of holiday favorites. But this is no ordinary choir rehearsal.</description>
                     <link>https://medicalxpress.com/news/2026-12-therapeutic-people-parkinson-disease.html</link>
-                    <category></category>
-                    <pubDate>Wed, 30 Dec 2026 13:20:04 EST</pubDate>
+                    <category>Healthy living</category>                    <pubDate>Wed, 30 Dec 2026 13:20:04 EST</pubDate>
                     <guid isPermaLink="false">news717836157</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/old-choir.jpg" width="90" height="90" />
                                     </item>
@@ -91,8 +82,7 @@
                     <title>Physical health-related quality of life linked to infection outcomes in patients undergoing hemodialysis</title>
                     <description>The physical component summary (PCS) score of the Medical Outcomes Study Short Form 36 questionnaire predicts death from infection and subsequent death after hospitalization for infection among patients undergoing hemodialysis (HD), according to a study published in Kidney Medicine.</description>
                     <link>https://medicalxpress.com/news/2026-12-physical-health-quality-life-linked.html</link>
-                    <category></category>
-                    <pubDate>Wed, 30 Dec 2026 12:20:01 EST</pubDate>
+                                        <pubDate>Wed, 30 Dec 2026 12:20:01 EST</pubDate>
                     <guid isPermaLink="false">news717835402</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/dialysis-equipment.jpg" width="90" height="90" />
                                     </item>
@@ -100,8 +90,7 @@
                     <title>Rare &#039;eye stroke&#039; behind GLP-1 warning linked to common eye trait</title>
                     <description>A common eye trait may help show who is more likely to have a rare type of sudden vision loss, a new study suggests. The trait is called a crowded optic disk. The disk sits at the front of the optic nerve that connects the eye to the brain, and in about 1 in 10 people, the nerve fibers there have less space than usual.</description>
                     <link>https://medicalxpress.com/news/2026-12-rare-eye-glp-linked-common.html</link>
-                    <category></category>
-                    <pubDate>Wed, 30 Dec 2026 11:00:01 EST</pubDate>
+                                        <pubDate>Wed, 30 Dec 2026 11:00:01 EST</pubDate>
                     <guid isPermaLink="false">news717835468</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/vision-1.jpg" width="90" height="90" />
                                     </item>
@@ -109,8 +98,7 @@
                     <title>Don&#039;t let New Year&#039;s Eve become an unsafe celebration</title>
                     <description>New Year&#039;s Eve marks the last burst of holiday fun, but it can be marred by an emergency room visit, experts warn. There are some easy steps people can take to keep their kids, families and friends safe through the New Year, experts at Johns Hopkins Children&#039;s Center in Baltimore say.</description>
                     <link>https://medicalxpress.com/news/2026-12-dont-year-eve-unsafe-celebration.html</link>
-                    <category></category>
-                    <pubDate>Wed, 30 Dec 2026 09:40:02 EST</pubDate>
+                    <category>Children&#039;s health</category>                    <pubDate>Wed, 30 Dec 2026 09:40:02 EST</pubDate>
                     <guid isPermaLink="false">news717835478</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/new-years-party.jpg" width="90" height="90" />
                                     </item>
@@ -118,8 +106,7 @@
                     <title>Doctors&#039; phone habits reveal a more nuanced story about the effects of screen time</title>
                     <description>A call from your best friend and a cute puppy video on social media can make your day, but an influencer&#039;s problematic take on something you care about can easily derail your mood for the entire day. This is the kind of power smartphone use has over our lives. Smartphone use has become a linchpin for social connections that are key to human mental health and well-being.</description>
                     <link>https://medicalxpress.com/news/2026-12-doctors-habits-reveal-nuanced-story.html</link>
-                    <category></category>
-                    <pubDate>Wed, 30 Dec 2026 08:40:06 EST</pubDate>
+                    <category>Psychology &amp; Mental health</category>                    <pubDate>Wed, 30 Dec 2026 08:40:06 EST</pubDate>
                     <guid isPermaLink="false">news717835552</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/doctors-phone-habits-r.jpg" width="90" height="90" />
                                     </item>
@@ -127,8 +114,7 @@
                     <title>Patients of high-performing endoscopists have lower colorectal cancer risk</title>
                     <description>A retrospective cohort study found that patients whose colonoscopies were performed by endoscopists with higher adenoma detection rates (ADRs), a key measure of colonoscopy quality, were significantly less likely to develop colorectal cancer over the following decade than those treated by physicians with lower detection rates.</description>
                     <link>https://medicalxpress.com/news/2026-12-patients-high-endoscopists-colorectal-cancer.html</link>
-                    <category></category>
-                    <pubDate>Wed, 30 Dec 2026 08:20:07 EST</pubDate>
+                    <category>Digestive health</category>                    <pubDate>Wed, 30 Dec 2026 08:20:07 EST</pubDate>
                     <guid isPermaLink="false">news717835414</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/colorectal-cancer.jpg" width="90" height="90" />
                                     </item>
@@ -136,8 +122,7 @@
                     <title>Is AI good for our mental health, or is it making it worse?</title>
                     <description>In July 2025, Zane Shamblin began a conversation with ChatGPT. He disclosed he was planning to end his life later that night and asked the chatbot to keep him company. Court documents allege the chatbot willingly played this role, affirmed Shamblin&#039;s decision to end his life, complimented him on his plan and reassured him he would be reunited with his childhood cat once he was dead.</description>
                     <link>https://medicalxpress.com/news/2026-12-ai-good-mental-health-worse.html</link>
-                    <category></category>
-                    <pubDate>Wed, 30 Dec 2026 08:00:04 EST</pubDate>
+                    <category>Psychology &amp; Mental health</category>                    <pubDate>Wed, 30 Dec 2026 08:00:04 EST</pubDate>
                     <guid isPermaLink="false">news717834561</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/woman-with-back-turned.jpg" width="90" height="90" />
                                     </item>
@@ -145,8 +130,7 @@
                     <title>Waist circumference decreased among users of a weight management app</title>
                     <description>Participants using the Onnikka weight management app in a University of Oulu study published in BMC Medicine lost weight, and some maintained their weight loss through the end of the 18-month follow-up. Weight changes varied widely from person to person, however. By the end of follow-up, participants&#039; waist circumference was smaller on average than at the start of the study, and researchers also observed favorable long-term changes in blood pressure.</description>
                     <link>https://medicalxpress.com/news/2026-12-waist-circumference-decreased-users-weight.html</link>
-                    <category></category>
-                    <pubDate>Wed, 30 Dec 2026 07:40:01 EST</pubDate>
+                    <category>Weight management</category>                    <pubDate>Wed, 30 Dec 2026 07:40:01 EST</pubDate>
                     <guid isPermaLink="false">news717833897</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2025/bmi-2.jpg" width="90" height="90" />
                                     </item>
@@ -154,8 +138,7 @@
                     <title>New study highlights potential connection between hospital closures and medical debt</title>
                     <description>Medical debt and access to medical care are two of the biggest challenges facing the American health care system today. A recent study from the University of Alabama at Birmingham School of Public Health suggests that hospital closures in Alabama may have contributed to an increase in medical debt.</description>
                     <link>https://medicalxpress.com/news/2026-12-highlights-potential-hospital-closures-medical.html</link>
-                    <category></category>
-                    <pubDate>Wed, 30 Dec 2026 07:20:06 EST</pubDate>
+                                        <pubDate>Wed, 30 Dec 2026 07:20:06 EST</pubDate>
                     <guid isPermaLink="false">news717833242</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/medical-debt.jpg" width="90" height="90" />
                                     </item>
@@ -163,8 +146,7 @@
                     <title>Indigenous cultural practices shape new approach to heart health</title>
                     <description>A University of Hawaiʻi at Mānoa researcher has co-led a study showing positive initial findings on how Indigenous languages, cultural teachings and mindfulness practices can help lower blood pressure and improve heart health in Indigenous communities.</description>
                     <link>https://medicalxpress.com/news/2026-12-indigenous-cultural-approach-heart-health.html</link>
-                    <category></category>
-                    <pubDate>Wed, 30 Dec 2026 07:00:06 EST</pubDate>
+                    <category>Healthy living</category>                    <pubDate>Wed, 30 Dec 2026 07:00:06 EST</pubDate>
                     <guid isPermaLink="false">news717832523</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2023/blood-pressure.jpg" width="90" height="90" />
                                     </item>
@@ -172,8 +154,7 @@
                     <title>Ask your doctor: How prescription drug ads took over the US airwaves</title>
                     <description>The familiar rhythms are instantly recognizable to just about every American with a television or computer.</description>
                     <link>https://medicalxpress.com/news/2026-12-doctor-prescription-drug-ads-airwaves.html</link>
-                    <category></category>
-                    <pubDate>Wed, 30 Dec 2026 06:00:06 EST</pubDate>
+                                        <pubDate>Wed, 30 Dec 2026 06:00:06 EST</pubDate>
                     <guid isPermaLink="false">news717831617</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/america-250-objects-dr.jpg" width="90" height="90" />
                                     </item>
@@ -181,8 +162,7 @@
                     <title>Measles surges toward 10,000 US cases</title>
                     <description>Measles continues to surge in the United States, with cases now approaching 10,000 this year.</description>
                     <link>https://medicalxpress.com/news/2026-12-measles-surges-cases.html</link>
-                    <category></category>
-                    <pubDate>Wed, 30 Dec 2026 05:39:33 EST</pubDate>
+                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Wed, 30 Dec 2026 05:39:33 EST</pubDate>
                     <guid isPermaLink="false">news717831510</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/measles-infants-2.jpg" width="90" height="90" />
                                     </item>
@@ -190,8 +170,7 @@
                     <title>RSV vaccine effectiveness wanes but still provides protection over 2 seasons</title>
                     <description>Despite waning effectiveness with longer time since vaccination, respiratory syncytial virus (RSV) vaccination provides protection against RSV-associated emergency department encounters, hospitalization and critical illness across two RSV seasons, according to a study published online in the Annals of Internal Medicine.</description>
                     <link>https://medicalxpress.com/news/2026-12-rsv-vaccine-effectiveness-wanes-seasons.html</link>
-                    <category></category>
-                    <pubDate>Tue, 29 Dec 2026 18:40:01 EST</pubDate>
+                    <category>Common illnesses &amp; Prevention</category>                    <pubDate>Tue, 29 Dec 2026 18:40:01 EST</pubDate>
                     <guid isPermaLink="false">news717748049</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2021/12-vaccine.jpg" width="90" height="90" />
                                     </item>
@@ -199,8 +178,7 @@
                     <title>Still tired after 10 hours of sleep? Here&#039;s what could be behind it</title>
                     <description>Your eyes close and your mind shuts down the second your head hits the pillow, but you wake up 10 hours later still feeling tired. Many people complain about sleeping too little, but some struggle with the opposite problem: oversleeping.</description>
                     <link>https://medicalxpress.com/news/2026-12-hours.html</link>
-                    <category></category>
-                    <pubDate>Tue, 29 Dec 2026 16:00:01 EST</pubDate>
+                    <category>Sleep &amp; Recovery</category>                    <pubDate>Tue, 29 Dec 2026 16:00:01 EST</pubDate>
                     <guid isPermaLink="false">news717748063</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/tired-man.jpg" width="90" height="90" />
                                     </item>
@@ -208,8 +186,7 @@
                     <title>Women aren&#039;t &#039;small men,&#039; and people come in all sizes. So why does medicine use a 70kg male &#039;reference body&#039;?</title>
                     <description>Scientists often use &quot;reference bodies&quot; to estimate things like medication doses, nutritional requirements and safe levels of radiation exposure. The problem is, the reference person is a 70kg (154-pound) white man. And what began as a mathematical reference point gradually shaped assumptions about what counted as &quot;normal&quot; and then as &quot;healthy&quot; or &quot;ideal.&quot; So how did we get here, and what does this mean for everyone else?</description>
                     <link>https://medicalxpress.com/news/2026-12-women-small-men-people-sizes.html</link>
-                    <category></category>
-                    <pubDate>Tue, 29 Dec 2026 14:40:01 EST</pubDate>
+                    <category>Women&#039;s health</category>                    <pubDate>Tue, 29 Dec 2026 14:40:01 EST</pubDate>
                     <guid isPermaLink="false">news717748295</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/men-and-women-in-gym.jpg" width="90" height="90" />
                                     </item>
@@ -217,8 +194,7 @@
                     <title>Brain proteins provide new clues about alcohol use disorder</title>
                     <description>In people with alcohol use disorder, there are differences in how certain proteins are distributed within brain cells. This is shown by a study in which researchers at Karolinska Institutet, Lund University, and Columbia University mapped thousands of proteins in the brain.</description>
                     <link>https://medicalxpress.com/news/2026-12-brain-proteins-clues-alcohol-disorder.html</link>
-                    <category></category>
-                    <pubDate>Tue, 29 Dec 2026 13:00:01 EST</pubDate>
+                    <category>Psychology &amp; Mental health</category>                    <pubDate>Tue, 29 Dec 2026 13:00:01 EST</pubDate>
                     <guid isPermaLink="false">news717755622</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/alcohol-3.jpg" width="90" height="90" />
                                     </item>
@@ -226,8 +202,7 @@
                     <title>A chemistry shortcut toward personalized mRNA cancer vaccines</title>
                     <description>Nagoya University researchers have developed a way to produce and purify mRNA within one week without using DNA templates. An mRNA vaccine for colon cancer made using this technique slowed down tumor growth in mice. The findings have been published in the Journal of the American Chemical Society.</description>
                     <link>https://medicalxpress.com/news/2026-12-chemistry-shortcut-personalized-mrna-cancer.html</link>
-                    <category></category>
-                    <pubDate>Tue, 29 Dec 2026 12:00:01 EST</pubDate>
+                                        <pubDate>Tue, 29 Dec 2026 12:00:01 EST</pubDate>
                     <guid isPermaLink="false">news717755882</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/a-chemistry-shortcut-t.jpg" width="90" height="90" />
                                     </item>
@@ -235,8 +210,7 @@
                     <title>Blood stem cell discovery offers new insights into childhood blood diseases</title>
                     <description>Some of the most devastating childhood blood diseases begin before a child is even born. Now, researchers at the University of California San Diego and Rady Children&#039;s Hospital San Diego have uncovered fundamental differences in the biology of developing blood stem cells that could help explain why these cells are particularly vulnerable to disease.</description>
                     <link>https://medicalxpress.com/news/2026-12-blood-stem-cell-discovery-insights.html</link>
-                    <category></category>
-                    <pubDate>Tue, 29 Dec 2026 11:00:08 EST</pubDate>
+                    <category>Children&#039;s health</category>                    <pubDate>Tue, 29 Dec 2026 11:00:08 EST</pubDate>
                     <guid isPermaLink="false">news717257581</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2025/blood.jpg" width="90" height="90" />
                                     </item>
@@ -244,8 +218,7 @@
                     <title>Age-related macular degeneration linked with broader changes in immunity</title>
                     <description>Researchers at Trinity College Dublin have shown that age-related macular degeneration, or AMD, can be linked with broader processes of aging in the immune system. AMD is the most common cause of central vision loss in people over the age of 50.</description>
                     <link>https://medicalxpress.com/news/2026-12-age-macular-degeneration-linked-broader.html</link>
-                    <category></category>
-                    <pubDate>Tue, 29 Dec 2026 11:00:06 EST</pubDate>
+                    <category>Healthy aging</category>                    <pubDate>Tue, 29 Dec 2026 11:00:06 EST</pubDate>
                     <guid isPermaLink="false">news717258123</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/senior-eyes.jpg" width="90" height="90" />
                                     </item>
@@ -253,8 +226,7 @@
                     <title>Researchers teach AI to link brain structure and activity, improving depression classification</title>
                     <description>Depression is a complex mental health condition associated with differences in brain structure and communication between brain regions. These patterns vary considerably among individuals, making consistent brain-based patterns difficult to identify. While clinical assessments remain essential, AI and neuroimaging offer opportunities to investigate this biological diversity.</description>
                     <link>https://medicalxpress.com/news/2026-12-ai-link-brain-depression-classification.html</link>
-                    <category></category>
-                    <pubDate>Tue, 29 Dec 2026 10:20:01 EST</pubDate>
+                    <category>Psychology &amp; Mental health</category>                    <pubDate>Tue, 29 Dec 2026 10:20:01 EST</pubDate>
                     <guid isPermaLink="false">news717756542</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-from-korea.jpg" width="90" height="90" />
                                     </item>
@@ -262,8 +234,7 @@
                     <title>10 unusual ways to die in early modern London—and what they reveal about how people explained death</title>
                     <description>If we want to understand the lives of people in the past, sometimes it helps to look at the ways they died. The Bills of Mortality were records of deaths in London produced from the early 16th century to the mid-19th century.</description>
                     <link>https://medicalxpress.com/news/2026-12-unusual-ways-die-early-modern.html</link>
-                    <category></category>
-                    <pubDate>Tue, 29 Dec 2026 10:00:03 EST</pubDate>
+                                        <pubDate>Tue, 29 Dec 2026 10:00:03 EST</pubDate>
                     <guid isPermaLink="false">news717750314</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/a-drawing-depicting-ci.jpg" width="90" height="90" />
                                     </item>
@@ -271,10 +242,9 @@
                     <title>Using a video game, neuroscientists map every brain area we use to navigate the world</title>
                     <description>If you&#039;ve ever had to slam on your brakes in traffic because you were distracted by your phone, you know that navigating the world requires engaging all of your brain. Humans, animals and even autonomous vehicles have neural networks dedicated to navigation, a requirement for living in a 3D environment.</description>
                     <link>https://medicalxpress.com/news/2026-12-video-game-neuroscientists-brain-area.html</link>
-                    <category></category>
-                    <pubDate>Tue, 29 Dec 2026 09:40:08 EST</pubDate>
+                                        <pubDate>Tue, 29 Dec 2026 09:40:08 EST</pubDate>
                     <guid isPermaLink="false">news717756592</guid>
                                             <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/using-a-video-game-neu.jpg" width="90" height="90" />
                                     </item>
-                    </channel>
+                        </channel>
 </rss>
